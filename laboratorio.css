@@ -120,7 +120,7 @@ body.lab-paused *, body.lab-paused *::before, body.lab-paused *::after { animati
 .lab-notebook-mark { min-width: 86px; height: 74px; display: grid; place-items: center; background: linear-gradient(135deg, #eef7ff, #e8f9ee); color: var(--navy); border-radius: 18px; font: 800 20px 'Manrope',sans-serif; }
 .lab-note-field { display: flex; flex-direction: column; gap: 11px; }
 .lab-note-field > span, .lab-capture-heading strong { color: #345877; font-size: 13px; letter-spacing: .06em; font-weight: 800; }
-.lab-note-field textarea { resize: vertical; width: 100%; min-height: 95px; padding: 15px 17px; border: 1px solid #cddfea; border-radius: 12px; font-size: 16px; color: var(--ink); background: #fbfdff; line-height: 1.6; }
+.lab-note-field textarea { resize: vertical; width: 100%; min-height: 95px; padding: 15px 17px; border: 1px solid #cddfea; border-radius: 12px; font: inherit; font-size: 16px; color: var(--ink); background: #fbfdff; line-height: 1.6; }
 .lab-note-field textarea::placeholder { color: #758fa1; }
 .lab-note-field textarea:focus { background: white; border-color: var(--blue); }
 .lab-capture-heading { margin: 29px 0 16px; }

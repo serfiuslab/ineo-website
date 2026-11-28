@@ -245,7 +245,7 @@ function notebookComparison(type, a, b) {
     const changed = scenarioParameters(type, b.values)[index];
     explanation = `${labText('notebookSingleChange')} ${changed?.[0] ?? changeKeys[0]}.`;
   }
-  return `${labText('notebookComparison')} ${delta < -0.000001 ? '−' : delta > 0.000001 ? '+' : ''}${magnitude} ${units}. ${explanation}`;
+  return `${labText('notebookComparison')} ${delta < -0.000001 ? '−' : delta > 0.000001 ? '+' : ''}${magnitude} ${units}${units.endsWith('.') ? '' : '.'} ${explanation}`;
 }
 
 function renderNotebook(type) {
