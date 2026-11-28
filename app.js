@@ -54,6 +54,16 @@ const translations = {
     networkDetailDesc: 'O polo integra o modelo de articulação proposto para o novo INEO. A composição atualizada de pesquisadores e coordenações será publicada após verificação institucional.',
     publicationsKicker: 'CONHECIMENTO COMPARTILHADO', publicationsTitle: 'A produção científica <em>em um só lugar.</em>',
     publicationsLead: 'Explore artigos e revisões publicados desde 1º de maio de 2025, início previsto da nova fase do INEO, recuperados pelo OpenAlex e organizados por ano. O vínculo de cada trabalho com o projeto requer validação.',
+    trendKicker: '2000 ATÉ HOJE · OPENALEX', trendTitle: 'A trajetória da produção científica',
+    trendLead: 'Explore os artigos e revisões dos pesquisadores consultados, ano a ano. Os marcos históricos mostram as fases do IMMP e do INEO.',
+    trendViewLabel: 'Visualização do gráfico', trendAnnual: 'Por ano', trendCumulative: 'Acumulado', trendReplay: 'Reproduzir evolução', trendStop: 'Parar animação',
+    trendYearLabel: 'Ano selecionado', trendAnnualLabel: 'Publicações no ano', trendSumLabel: 'Acumulado até o ano',
+    trendLoading: 'Carregando histórico bibliográfico...', trendUnavailable: 'Série histórica indisponível nesta atualização. Tente novamente após a próxima sincronização.', trendReady: '{count} artigos e revisões únicos desde 2000 · OpenAlex',
+    trendScrollLabel: 'Gráfico de publicações por ano, deslize horizontalmente para explorar', trendChartLabel: 'Selecionar ano de publicação',
+    trendMilestonesLabel: 'Marcos históricos da rede', trendMarkImmp: 'IMMP selecionado', trendMarkIneo: 'INEO',
+    trendMarkRenewal: 'Edital do INEO', trendMarkNew: 'Nova fase prevista (maio)',
+    trendCountLabel: '{count} publicações em {year}', trendCumulativeCountLabel: '{count} publicações acumuladas até {year}',
+    trendDisclaimer: 'Série exploratória do OpenAlex: artigos e revisões de 16 pesquisadores selecionados, sem atribuição institucional verificada. Inclui trabalhos anteriores à formação do IMMP/INEO e não mede, isoladamente, resultados da rede. Contagens únicas por DOI ou identificador OpenAlex; o ano atual ainda está incompleto. A lista detalhada abaixo permanece restrita à fase prevista a partir de 01/05/2025.',
     catalogTitle: 'Publicações dos pesquisadores', catalogStatus: 'ATUALIZAÇÃO AUTOMÁTICA', catalogPeriod: 'desde 01/05/2025',
     catalogSearchLabel: 'Buscar publicações', catalogPlaceholder: 'Buscar título, autor ou DOI...',
     filterYear: 'Filtrar por ano', filterResearcher: 'Filtrar por pesquisador', catalogAllYears: 'Todos os anos', catalogAllResearchers: 'Todos os pesquisadores',
@@ -90,6 +100,21 @@ const translations = {
     storyFutureTitle: 'Uma nova etapa: orgânica e sustentável',
     storyFutureDesc: 'A proposta contemplada do novo INEO amplia o horizonte para energia, saúde, agricultura e eletrônica sustentável, unindo sete polos regionais e diferentes competências científicas. A memória da rede anterior permanece como parte dessa continuidade.',
     storyGalleryCta: 'Explore a galeria histórica', storyBackHome: 'Voltar à página inicial',
+    historyMotionKicker: 'MEMÓRIA DAS ATIVIDADES · ACERVO ANTERIOR', historyMotionTitle: 'INEO em Movimento',
+    historyMotionLead: 'Notícias, encontros, formação, divulgação e iniciativas de inovação preservadas como registro da rede anterior. Os links apontam para fontes históricas e não representam uma agenda atualizada.',
+    historyMotionNewsTag: 'NOTÍCIAS E DEBATE · 2024', historyMotionNewsTitle: 'A ciência no debate público',
+    historyMotionNewsDesc: 'O acervo registra a Conferência Livre de CT&I de 2024, dedicada ao papel dos semicondutores na transição energética, e notícias de outras ações do período.',
+    historyMotionConferenceLink: 'Conferência de CT&I de 2024', historyMotionNewsLink: 'Notícias do acervo',
+    historyMotionEventsTag: 'ENCONTROS DA REDE', historyMotionEventsTitle: 'Workshops e seminários',
+    historyMotionEventsDesc: 'Os workshops e as apresentações científicas mantiveram o diálogo entre grupos. A memória do evento de 2023 também está disponível em fotografias.',
+    historyMotionEventsLink: 'Histórico dos workshops', historyMotionPhotosLink: 'Galeria do Workshop 2023',
+    historyMotionTrainingTag: 'FORMAÇÃO E EXTENSÃO', historyMotionTrainingTitle: 'Ciência que se compartilha',
+    historyMotionTrainingDesc: 'A página histórica de minicursos inclui uma atividade sobre caracterização e princípios físicos de células solares de terceira geração.',
+    historyMotionTrainingLink: 'Minicursos do acervo', historyMotionInnovationTag: 'INOVAÇÃO · REGISTROS HISTÓRICOS',
+    historyMotionInnovationTitle: 'Do laboratório à aplicação',
+    historyMotionInnovationDesc: 'O site anterior destacava as iniciativas Blade Innovation/Autocoat e Blatron Tecnologia. Os links preservam esses registros, sem inferir vínculos ou situações empresariais atuais.',
+    historyMotionVideoTag: 'VÍDEO DA REDE · ACERVO', historyMotionVideoTitle: 'Assista ao vídeo institucional do INEO',
+    historyMotionVideoDesc: 'Um registro audiovisual da rede anterior, disponível no YouTube.', historyMotionVideoCta: 'Abrir vídeo',
     storyDopingCaption: 'Dopagem e condutividade: uma ilustração conceitual', storyDopingOff: 'Sem dopagem', storyDopingOn: 'Com dopagem',
     storyDopingNotice: 'Esquema educacional, não corresponde a uma medida experimental nem a uma simulação quantitativa.',
     storyDopingOffText: 'Em sua forma não dopada, o poliacetileno apresenta comportamento muito menos condutor.',
@@ -157,6 +182,16 @@ const translations = {
     networkDetailDesc: 'This hub is part of the proposed network structure. Updated researcher and leadership rosters will be published after institutional verification.',
     publicationsKicker: 'KNOWLEDGE SHARED', publicationsTitle: 'Scientific output <em>in one place.</em>',
     publicationsLead: 'Explore articles and reviews published since May 1, 2025, the planned start of the renewed INEO, retrieved from OpenAlex and grouped by year. Project attribution for each work requires verification.',
+    trendKicker: '2000 TO TODAY · OPENALEX', trendTitle: 'The journey of scientific publishing',
+    trendLead: 'Explore articles and reviews by the queried researchers, year by year. Historical markers identify the IMMP and INEO phases.',
+    trendViewLabel: 'Chart display', trendAnnual: 'Yearly', trendCumulative: 'Cumulative', trendReplay: 'Replay evolution', trendStop: 'Stop animation',
+    trendYearLabel: 'Selected year', trendAnnualLabel: 'Publications that year', trendSumLabel: 'Cumulative through year',
+    trendLoading: 'Loading the publication history...', trendUnavailable: 'Historical series is unavailable in this update. Please try again after the next sync.', trendReady: '{count} unique articles and reviews since 2000 · OpenAlex',
+    trendScrollLabel: 'Publication chart by year; scroll horizontally to explore', trendChartLabel: 'Select publication year',
+    trendMilestonesLabel: 'Historical network milestones', trendMarkImmp: 'IMMP selected', trendMarkIneo: 'INEO',
+    trendMarkRenewal: 'INEO funding call', trendMarkNew: 'Planned new phase (May)',
+    trendCountLabel: '{count} publications in {year}', trendCumulativeCountLabel: '{count} publications accumulated through {year}',
+    trendDisclaimer: 'Exploratory OpenAlex trend: articles and reviews by 16 selected researchers, without verified project attribution. Includes work predating IMMP/INEO and does not, by itself, measure the network’s output. Works are deduplicated by DOI or OpenAlex ID; the current year is incomplete. The detailed catalogue below remains restricted to the planned new phase beginning May 1, 2025.',
     catalogTitle: 'Researcher publications', catalogStatus: 'AUTOMATIC UPDATES', catalogPeriod: 'since May 1, 2025',
     catalogSearchLabel: 'Search publications', catalogPlaceholder: 'Search title, author or DOI...',
     filterYear: 'Filter by year', filterResearcher: 'Filter by researcher', catalogAllYears: 'All years', catalogAllResearchers: 'All researchers',
@@ -193,6 +228,21 @@ const translations = {
     storyFutureTitle: 'A new chapter: organic and sustainable',
     storyFutureDesc: 'The approved proposal for the renewed INEO brings energy, health, agriculture and sustainable electronics into focus, connecting seven regional hubs and complementary scientific expertise. The earlier network’s history remains central to this continuity.',
     storyGalleryCta: 'Explore the historical gallery', storyBackHome: 'Return to homepage',
+    historyMotionKicker: 'ACTIVITY ARCHIVE · EARLIER NETWORK', historyMotionTitle: 'INEO in Motion',
+    historyMotionLead: 'News, meetings, education, outreach and innovation initiatives preserved as records of the earlier network. These links lead to historical sources, not an up-to-date events calendar.',
+    historyMotionNewsTag: 'NEWS AND DISCUSSION · 2024', historyMotionNewsTitle: 'Science in public debate',
+    historyMotionNewsDesc: 'The archive documents the 2024 Free Conference on Science, Technology and Innovation, focused on semiconductors in the energy transition, alongside other news from that period.',
+    historyMotionConferenceLink: '2024 Science and Technology Conference', historyMotionNewsLink: 'Archived news',
+    historyMotionEventsTag: 'NETWORK MEETINGS', historyMotionEventsTitle: 'Workshops and seminars',
+    historyMotionEventsDesc: 'Workshops and scientific presentations fostered discussion between groups. The 2023 event is also preserved in a photographic archive.',
+    historyMotionEventsLink: 'Workshop history', historyMotionPhotosLink: '2023 Workshop gallery',
+    historyMotionTrainingTag: 'EDUCATION AND OUTREACH', historyMotionTrainingTitle: 'Sharing scientific knowledge',
+    historyMotionTrainingDesc: 'The historic short-course archive includes a session on the characterization and physical principles of third-generation solar cells.',
+    historyMotionTrainingLink: 'Archived short courses', historyMotionInnovationTag: 'INNOVATION · HISTORICAL RECORDS',
+    historyMotionInnovationTitle: 'From laboratory to application',
+    historyMotionInnovationDesc: 'The previous website featured Blade Innovation/Autocoat and Blatron Tecnologia. These links preserve that record without claiming any current institutional or business status.',
+    historyMotionVideoTag: 'NETWORK VIDEO · ARCHIVE', historyMotionVideoTitle: 'Watch the historical INEO institutional video',
+    historyMotionVideoDesc: 'An audiovisual record of the earlier network, available on YouTube.', historyMotionVideoCta: 'Watch video',
     storyDopingCaption: 'Doping and conductivity: a conceptual illustration', storyDopingOff: 'Undoped', storyDopingOn: 'Doped',
     storyDopingNotice: 'Educational schematic, not an experimental measurement or a quantitative simulation.',
     storyDopingOffText: 'In its undoped form, polyacetylene shows substantially lower conductivity.',
@@ -234,7 +284,10 @@ const state = {
   researchers: [],
   syncGeneratedAt: null,
   syncUnresolved: [],
-  shownPublications: 16
+  shownPublications: 16,
+  historicalTrend: null,
+  trendMode: 'annual',
+  trendSelectedYear: null
 };
 
 const $ = (selector) => document.querySelector(selector);
@@ -265,6 +318,7 @@ function setLanguage(lang) {
   if ($('#science-visual')) { updateStage(state.stage); updateMotionLabel(); }
   if ($('#network-list')) renderRegions();
   if ($('#publication-results')) renderPublications();
+  if ($('#trend-chart')) renderTrend();
   window.dispatchEvent(new CustomEvent('ineo:language', { detail: { lang } }));
 }
 
@@ -443,6 +497,114 @@ function renderPublications() {
   }
 }
 
+const trendMilestoneYears = new Set([2001, 2010, 2014, 2025]);
+let trendLoadingComplete = false;
+let trendPlayback = null;
+
+function trendFormat(key, fields) {
+  return t(key).replace(/\{(\w+)\}/g, (_, name) => String(fields[name] ?? ''));
+}
+
+function stopTrendPlayback() {
+  if (trendPlayback !== null) window.clearInterval(trendPlayback);
+  trendPlayback = null;
+  $('#trend-chart')?.classList.remove('is-playing');
+  document.querySelectorAll('.trend-year-bar.is-future').forEach(button => button.classList.remove('is-future'));
+  const button = $('#trend-replay');
+  if (button) {
+    button.textContent = t('trendReplay');
+    button.setAttribute('aria-pressed', 'false');
+  }
+}
+
+function focusTrendYear(year, { announce = false, follow = false } = {}) {
+  if (!state.historicalTrend) return;
+  const item = state.historicalTrend.years.find(row => row.year === year);
+  if (!item) return;
+  state.trendSelectedYear = year;
+  const formatter = new Intl.NumberFormat(state.lang === 'pt' ? 'pt-BR' : 'en-US');
+  $('#trend-focus-year').textContent = String(year);
+  $('#trend-focus-annual').textContent = formatter.format(item.count);
+  $('#trend-focus-total').textContent = formatter.format(item.cumulative);
+  document.querySelectorAll('.trend-year-bar').forEach(button => {
+    const selected = Number(button.dataset.year) === year;
+    button.classList.toggle('is-selected', selected);
+    button.setAttribute('aria-pressed', String(selected));
+    button.classList.toggle('is-future', $('#trend-chart').classList.contains('is-playing') && Number(button.dataset.year) > year);
+    if (selected && follow) {
+      const scroll = $('.trend-chart-scroll');
+      if (scroll.scrollWidth > scroll.clientWidth) {
+        scroll.scrollTo({ left: Math.max(0, button.offsetLeft - scroll.clientWidth / 2), behavior: 'auto' });
+      }
+    }
+  });
+  if (announce) $('#trend-feedback').textContent = trendFormat('trendCountLabel', { count: formatter.format(item.count), year });
+}
+
+function renderTrend() {
+  const chart = $('#trend-chart');
+  if (!chart) return;
+  chart.replaceChildren();
+  const historical = state.historicalTrend;
+  $('#trend-feedback').textContent = t(trendLoadingComplete ? 'trendUnavailable' : 'trendLoading');
+  document.querySelectorAll('[data-trend-mode]').forEach(button => {
+    const selected = button.dataset.trendMode === state.trendMode;
+    button.classList.toggle('is-selected', selected);
+    button.setAttribute('aria-pressed', String(selected));
+  });
+  $('#trend-replay').disabled = !historical;
+  $('#trend-replay').textContent = t(trendPlayback ? 'trendStop' : 'trendReplay');
+  if (!historical) return;
+
+  const values = historical.years.map(item => state.trendMode === 'annual' ? item.count : item.cumulative);
+  const max = Math.max(1, ...values);
+  const formatter = new Intl.NumberFormat(state.lang === 'pt' ? 'pt-BR' : 'en-US');
+  historical.years.forEach((item, index) => {
+    const value = values[index];
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.className = 'trend-year-bar' + (trendMilestoneYears.has(item.year) ? ' is-milestone' : '');
+    button.dataset.year = String(item.year);
+    button.setAttribute('aria-label', trendFormat(state.trendMode === 'annual' ? 'trendCountLabel' : 'trendCumulativeCountLabel', { count: formatter.format(value), year: item.year }));
+    button.setAttribute('aria-pressed', 'false');
+    const track = document.createElement('span'); track.className = 'trend-bar-track';
+    const bar = document.createElement('span'); bar.className = 'trend-bar-fill';
+    bar.style.height = `${value ? Math.max(2, value / max * 100) : 0}%`;
+    bar.style.transitionDelay = `${Math.min(index * 24, 450)}ms`;
+    track.append(bar);
+    const label = document.createElement('span'); label.className = 'trend-bar-year'; label.textContent = String(item.year);
+    const number = document.createElement('span'); number.className = 'trend-bar-number'; number.textContent = formatter.format(value);
+    button.append(number, track, label);
+    button.addEventListener('click', () => { stopTrendPlayback(); focusTrendYear(item.year, { announce: true }); });
+    chart.append(button);
+  });
+  $('#trend-feedback').textContent = trendFormat('trendReady', { count: formatter.format(historical.total) });
+  const selected = historical.years.some(row => row.year === state.trendSelectedYear)
+    ? state.trendSelectedYear : historical.years.at(-1).year;
+  focusTrendYear(selected);
+}
+
+function toggleTrendPlayback() {
+  if (trendPlayback !== null) { stopTrendPlayback(); return; }
+  if (!state.historicalTrend) return;
+  const years = state.historicalTrend.years.map(item => item.year);
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    focusTrendYear(years.at(-1), { announce: true });
+    return;
+  }
+  let index = 0;
+  $('#trend-chart').classList.add('is-playing');
+  focusTrendYear(years[index], { follow: true });
+  const button = $('#trend-replay');
+  button.textContent = t('trendStop');
+  button.setAttribute('aria-pressed', 'true');
+  trendPlayback = window.setInterval(() => {
+    index++;
+    if (index >= years.length) { stopTrendPlayback(); return; }
+    focusTrendYear(years[index], { follow: true });
+  }, 320);
+}
+
 async function loadPublications() {
   const inRenewedPeriod = item => {
     const year = Number(item.year);
@@ -467,6 +629,18 @@ async function loadPublications() {
   state.researchers = Array.isArray(openalex.researchers) ? openalex.researchers : [];
   state.syncGeneratedAt = openalex.generatedAt ?? null;
   state.syncUnresolved = Array.isArray(openalex.unresolved) ? openalex.unresolved : [];
+  const historical = openalex.historicalTrend;
+  const years = Array.isArray(historical?.years) ? historical.years : [];
+  let historicalSum = 0;
+  const saneSeries = historical?.periodStart === '2000-01-01' && years.length > 0 &&
+    years[0]?.year === 2000 && years.every((row, index) => {
+      if (!Number.isInteger(row.count) || row.count < 0) return false;
+      historicalSum += row.count;
+      return Number.isInteger(row.year) && row.year === 2000 + index && row.cumulative === historicalSum;
+    }) && historical.total === historicalSum;
+  state.historicalTrend = saneSeries ? historical : null;
+  trendLoadingComplete = true;
+  if ($('#trend-chart')) renderTrend();
   const curatedKeys = new Set(curated.map(item => item.doi ? `doi:${item.doi.toLowerCase()}` : `openalex:${item.openalexId}`));
   state.publications = [...curated, ...candidates.filter(item => !curatedKeys.has(item.doi ? `doi:${item.doi.toLowerCase()}` : `openalex:${item.openalexId}`))];
   renderPublications();
@@ -536,6 +710,18 @@ function initInteractions() {
     state.shownPublications += 16;
     renderPublications();
   });
+  document.querySelectorAll('[data-trend-mode]').forEach(button => button.addEventListener('click', () => {
+    stopTrendPlayback();
+    state.trendMode = button.dataset.trendMode;
+    renderTrend();
+  }));
+  if ($('#trend-replay')) $('#trend-replay').addEventListener('click', toggleTrendPlayback);
+  if ($('#trend-chart')) {
+    const observer = new IntersectionObserver(entries => {
+      if (entries.some(entry => entry.isIntersecting)) $('#trend-chart').classList.add('is-visible');
+    }, { threshold: 0.12 });
+    observer.observe($('#trend-chart'));
+  }
   document.querySelectorAll('.discovery-step').forEach((link, index) => {
     link.addEventListener('click', () => updateStage(stages[index]));
   });

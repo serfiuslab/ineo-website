@@ -40,10 +40,16 @@ assert.equal(new Set(researchers.researchers.map(person => person.orcid)).size, 
 assert.equal(openalex.schemaVersion, 1, 'Unknown OpenAlex cache schema version');
 assert.equal(openalex.periodStart, '2025-05-01', 'Renewed INEO project cutoff must be documented');
 assert.ok(Array.isArray(openalex.publications), 'OpenAlex cache must contain a publications array');
+assert.equal(openalex.historicalTrend?.periodStart, '2000-01-01', 'Historical trend must begin in 2000');
+assert.ok(Array.isArray(openalex.historicalTrend.years), 'Historical trend must have an annual series');
 assert.ok(html.includes('id="publication-researcher"'), 'Researcher filter is missing');
 assert.ok(html.includes('id="publication-load-more"'), 'Publication pagination is missing');
 assert.ok(html.includes('data-i18n="catalogPeriod"'), 'Catalogue date range must be visible');
 assert.ok(js.includes("renewedIneoStartDate = '2025-05-01'"), 'Browser must enforce the project-period cutoff');
+assert.ok(html.includes('id="trend-chart"') && html.includes('data-trend-mode="cumulative"'), 'Interactive historical publication trend must exist');
+assert.ok(js.includes("historical?.periodStart === '2000-01-01'"), 'Historical cohort series must be validated before rendering');
+assert.ok(htmlSources['historia.html'].includes('id="ineo-em-movimento"'), 'Historical INEO in Motion section is missing');
+assert.ok(htmlSources['historia.html'].includes('https://www.youtube.com/watch?v=fW6gGqI6kvk'), 'Historical INEO institutional video must have its verified original URL');
 
 const match = js.match(/const translations = ([\s\S]+?);\s+const stages =/);
 assert.ok(match, 'Cannot locate translations');

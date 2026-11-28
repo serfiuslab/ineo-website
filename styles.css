@@ -210,6 +210,44 @@ p { line-height: 1.75; }
 .network-detail h3 { margin: 8px 0 5px; font-size: 18px; letter-spacing: -.025em; }
 .network-detail p { font-size: 14px; line-height: 1.65; color: #6a8497; margin: 0; }
 
+.publication-trend { margin: 0 0 34px; padding: clamp(24px, 3.3vw, 42px); border: 1px solid #d9eaf4; border-radius: 23px; background: radial-gradient(circle at 88% -30%, #e8f8ee 0, transparent 36%), linear-gradient(165deg, #f7fbff 0, #fff 58%); overflow: hidden; }
+.trend-heading { display: flex; justify-content: space-between; align-items: flex-end; gap: 24px; }
+.trend-heading h3 { font-size: clamp(24px, 3vw, 36px); line-height: 1.2; letter-spacing: -.045em; color: var(--navy); margin: 11px 0 12px; }
+.trend-heading p:not(.section-kicker) { max-width: 650px; color: #607b8f; font-size: 15px; line-height: 1.7; margin-bottom: 0; }
+.trend-actions { display: flex; flex-direction: column; flex: 0 0 auto; gap: 9px; }
+.trend-view { display: flex; padding: 4px; border: 1px solid #dbe9f2; border-radius: 12px; background: #fff; gap: 4px; }
+.trend-view button { border: 0; background: transparent; color: #5c7890; font-weight: 800; font-size: 13px; padding: 12px 15px; border-radius: 8px; }
+.trend-view button.is-selected { color: #fff; background: #075bb7; box-shadow: 0 4px 12px rgb(7 91 183 / 20%); }
+.trend-replay { border: 1px solid #badacc; background: #eef9f3; border-radius: 9px; color: #147a50; font-weight: 800; font-size: 13px; padding: 12px 14px; }
+.trend-replay:disabled { opacity: .5; cursor: default; }
+.trend-replay:hover:not(:disabled) { background: #ddf3e7; }
+.trend-highlights { display: flex; flex-wrap: wrap; gap: clamp(14px, 4vw, 50px); padding: 28px 0 14px; border-bottom: 1px solid #dceaf2; }
+.trend-highlight { display: grid; gap: 5px; min-width: 110px; }
+.trend-highlight > span { color: #698296; font-weight: 700; font-size: 13px; }
+.trend-highlight strong { color: #124777; font: 800 clamp(27px, 3.3vw, 42px)/1.2 'Manrope', sans-serif; letter-spacing: -.05em; font-variant-numeric: tabular-nums; }
+.trend-highlight:last-child strong { color: #14875b; }
+.trend-feedback { min-height: 22px; color: #5f7e91; font-size: 13px; margin: 13px 0 0; }
+.trend-chart-scroll { max-width: 100%; overflow-x: auto; overscroll-behavior-inline: contain; scrollbar-color: #b4cede #f1f7fb; scrollbar-width: thin; padding-bottom: 10px; }
+.trend-chart { display: flex; justify-content: space-between; align-items: stretch; gap: 6px; min-width: 900px; padding: 26px 2px 9px; border-bottom: 1px solid #b9cedb; }
+.trend-year-bar { position: relative; width: 38px; flex: 1 0 28px; min-width: 0; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; gap: 7px; padding: 0 1px; border: 0; background: transparent; color: #607e92; }
+.trend-year-bar::before { content: ''; position: absolute; pointer-events: none; inset: 15px auto 25px -6px; border-left: 1px dashed transparent; }
+.trend-year-bar.is-milestone::before { border-color: #7daecb; }
+.trend-bar-number { color: #5e8097; font-size: 10px; font-weight: 800; line-height: 1.2; font-variant-numeric: tabular-nums; }
+.trend-bar-track { display: block; position: relative; height: 200px; width: 100%; background: repeating-linear-gradient(to top, #e8f1f7 0 1px, transparent 1px 50px); border-bottom: 1px solid #b7cdd9; }
+.trend-bar-fill { display: block; position: absolute; bottom: 0; left: 4px; right: 4px; border-radius: 5px 5px 0 0; background: linear-gradient(to top,#1260b5,#47a8f0); transform: scaleY(0); transform-origin: bottom; transition: height .56s ease, transform .75s cubic-bezier(.22,.65,.27,1), opacity .26s, background .3s; }
+.trend-chart.is-visible .trend-bar-fill { transform: scaleY(1); }
+.trend-chart.is-playing .trend-year-bar.is-future .trend-bar-fill { opacity: .07; }
+.trend-chart.is-playing .trend-year-bar.is-future .trend-bar-number { opacity: .25; }
+.trend-year-bar:hover .trend-bar-fill, .trend-year-bar.is-selected .trend-bar-fill { background: linear-gradient(to top,#167a52,#3ed39a); }
+.trend-year-bar.is-selected .trend-bar-number, .trend-year-bar.is-selected .trend-bar-year { color: #0a794d; }
+.trend-year-bar:focus-visible { outline-offset: 2px; }
+.trend-bar-year { display: block; font-size: 10px; font-weight: 800; letter-spacing: -.025em; }
+.trend-milestones { display: flex; flex-wrap: wrap; gap: 14px 29px; margin: 19px 0 12px; }
+.trend-milestones > span { display: flex; align-items: baseline; gap: 8px; color: #52758b; font-size: 12px; line-height: 1.5; border-left: 2px solid #95cde8; padding-left: 10px; }
+.trend-milestones b { color: var(--blue); font-size: 13px; }
+.trend-milestones > span:last-child { border-color: #42b88a; }
+.trend-milestones > span:last-child b { color: #147e55; }
+.trend-disclaimer { margin: 23px 0 0; padding-top: 18px; border-top: 1px solid #dceaf2; color: #678293; font-size: 13px; line-height: 1.7; }
 .catalog-shell { border: 1px solid #dce8ef; border-radius: 20px; overflow: hidden; box-shadow: 0 15px 50px rgb(30 81 123 / 4%); }
 .catalog-top { display: flex; justify-content: space-between; flex-wrap: wrap; align-items: center; gap: 16px; border-bottom: 1px solid #e9f0f4; padding: 22px 29px; }
 .catalog-title { display: flex; align-items: center; flex-wrap: wrap; gap: 12px; font-size: 14px; font-weight: 800; }
@@ -392,6 +430,17 @@ p { line-height: 1.75; }
   .catalog-title { gap: 6px; }
   .catalog-source { display: none; }
 }
+@media (max-width: 730px) {
+  .publication-trend { padding: 23px 16px; }
+  .trend-heading { flex-direction: column; align-items: stretch; }
+  .trend-actions { flex-direction: row; flex-wrap: wrap; }
+  .trend-view { flex: 1; }
+  .trend-view button { flex: 1; }
+  .trend-highlights { display: grid; grid-template-columns: 1fr 1fr; gap: 19px; }
+  .trend-highlight:first-child { grid-column: span 2; }
+  .trend-bar-track { height: 178px; }
+  .trend-milestones { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+}
 @media (prefers-reduced-motion: reduce) {
-  *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+  *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; transition-delay: 0ms !important; }
 }
