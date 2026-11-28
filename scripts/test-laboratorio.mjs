@@ -6,7 +6,7 @@ import vm from 'node:vm';
 const file = fs.readFileSync(path.resolve(import.meta.dirname, '../laboratorio.js'), 'utf8');
 const models = file.slice(file.indexOf('const clamp ='), file.indexOf('const number ='));
 assert.ok(models.includes('function oledIntensity'), 'Model source missing');
-const { oledIntensity, oledOnset, oledPhotonEnergy, oledCarrierActivity, solarSignal, sensorSignal, labScenario } = vm.runInNewContext(`${models}\n({ oledIntensity, oledOnset, oledPhotonEnergy, oledCarrierActivity, solarSignal, sensorSignal, labScenario })`);
+const { oledIntensity, oledOnset, oledPhotonEnergy, oledCarrierActivity, solarSignal, sensorSignal, conjugationModel, labScenario } = vm.runInNewContext(`${models}\n({ oledIntensity, oledOnset, oledPhotonEnergy, oledCarrierActivity, solarSignal, sensorSignal, conjugationModel, labScenario })`);
 
 assert.equal(oledIntensity(0), 0, 'OLED should show no modeled emission with no voltage');
 assert.equal(oledCarrierActivity(0, 'blue', 'standard'), 0, 'No OLED carriers should be visible at zero applied bias');
@@ -35,5 +35,18 @@ assert.equal(firstOledTrial.values.oledColor, 'blue', 'Notebook should retain th
 assert.equal(labScenario('solar', startingState).score, solarSignal(70, 75), 'Notebook should report the actual solar simulation score');
 assert.equal(labScenario('sensor', startingState).score, sensorSignal(50, true), 'Notebook should report the actual sensor simulation score');
 assert.equal(labScenario('sensor', { ...startingState, sensorSpecificity: 'nonmatching' }).score, sensorSignal(50, false), 'Recorded sensor selectivity must match the model');
+const trans = conjugationModel(8, 'trans', 'sp2', 0);
+const cis = conjugationModel(8, 'cis', 'sp2', 0);
+const broken = conjugationModel(8, 'trans', 'sp3', 0);
+const twisted = conjugationModel(8, 'trans', 'sp2', 90);
+assert.equal(trans.score, cis.score, 'Cis/trans labels alone must not claim a universal electronic-gap ranking');
+assert.equal(trans.longestSp2, 8, 'An all-sp2 chain should retain a full sequence of p sites');
+assert.equal(broken.longestSp2, 4, 'An interior sp3 site should split the contiguous p-orbital sequence');
+assert.ok(broken.score < trans.score, 'A saturated sp3 interruption should shorten this illustrative conjugated segment');
+assert.ok(twisted.score < trans.score, 'A central ninety-degree torsion should attenuate interfragment pi overlap');
+assert.ok(twisted.score > 0, 'Two untwisted fragments retain internal conjugation even when the central link is orthogonal');
+assert.equal(conjugationModel(8, 'cis', 'sp3', 90).score, broken.score, 'Twisting an already disconnected link should not destroy the remaining fragments');
+assert.ok(conjugationModel(10, 'trans', 'sp2', 0).score > conjugationModel(4, 'trans', 'sp2', 0).score, 'Extending an aligned conjugated segment should raise the teaching index');
+assert.equal(labScenario('conj', { conjLength: 8, conjGeometry: 'cis', conjHybrid: 'sp3', conjTwist: 0 }).score, broken.score, 'Scenario capture must preserve conjugation model results');
 
-console.log('Virtual Laboratory models passed: OLED emitters, injection barriers, onset, carriers, solar collection, biosensor specificity, saturation and scenario capture.');
+console.log('Virtual Laboratory models passed: OLED injection/emission, OPV collection, biosensor selectivity, cis/trans equivalence, sp2/sp3 interruption, torsional overlap, and four investigation notebooks.');

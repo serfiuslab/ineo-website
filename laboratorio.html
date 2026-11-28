@@ -4,16 +4,16 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#ffffff" />
-    <meta name="description" content="Laboratório Virtual do INEO: investigue OLEDs, células solares orgânicas e biossensores em simulações interativas bilíngues." />
+    <meta name="description" content="Laboratório Virtual do INEO: investigue OLEDs, células solares, biossensores e conjugação molecular em experiências interativas bilíngues." />
     <title>Laboratório Virtual | INEO</title>
     <link rel="icon" href="assets/ineo-logo.png" type="image/png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="styles.css" />
-    <link rel="stylesheet" href="laboratorio.css?v=20261128-inquiry-v2" />
+    <link rel="stylesheet" href="laboratorio.css?v=20261128-conjugation" />
     <script src="app.js?v=20261128-virtual-lab" defer></script>
-    <script src="laboratorio.js?v=20261128-inquiry-v2" defer></script>
+    <script src="laboratorio.js?v=20261128-conjugation" defer></script>
   </head>
   <body data-page="lab">
     <a class="skip-link" href="#main" data-i18n="skip">Pular para o conteúdo</a>
@@ -34,7 +34,7 @@
         <div class="lab-hero-copy">
           <p class="section-kicker" data-lab="eyebrow">INEO · LABORATÓRIO VIRTUAL</p>
           <h1 id="lab-heading" data-lab-html="heroTitle">A ciência fica mais clara <em>quando você experimenta.</em></h1>
-          <p class="lab-lead" data-lab="heroLead">Acenda um OLED, investigue uma célula solar e observe como um biossensor responde. Mude os parâmetros, faça previsões e descubra a física por trás de cada fenômeno.</p>
+          <p class="lab-lead" data-lab="heroLead">Explore orbitais e conjugação, acenda um OLED, investigue uma célula solar e observe como um biossensor responde. Mude os parâmetros, faça previsões e descubra a física por trás de cada fenômeno.</p>
           <div class="lab-hero-actions"><a href="#experimentos" class="button button-primary" data-lab="start">Começar a investigar</a><a href="index.html#pesquisa" class="button button-outline" data-lab="backResearch">Conhecer a pesquisa do INEO</a></div>
           <p class="lab-hero-note" data-lab="heroNote">Experiências educativas e qualitativas. Nenhum resultado é uma medição ou diagnóstico real.</p>
           <button id="lab-motion" class="lab-motion-toggle" type="button" aria-pressed="false" data-lab="pauseMotion">Pausar animações</button>
@@ -43,11 +43,12 @@
       </section>
 
       <section id="experimentos" class="lab-directory container" aria-labelledby="lab-directory-heading">
-        <div class="lab-section-intro"><div><p class="section-kicker" data-lab="chooseLabel">ESCOLHA SUA INVESTIGAÇÃO</p><h2 id="lab-directory-heading" data-lab="chooseTitle">Três fenômenos. Muitas perguntas.</h2></div><p data-lab="chooseDescription">Cada experimento possui controles, uma pergunta para testar e uma explicação para aprofundar.</p></div>
+        <div class="lab-section-intro"><div><p class="section-kicker" data-lab="chooseLabel">ESCOLHA SUA INVESTIGAÇÃO</p><h2 id="lab-directory-heading" data-lab="chooseTitle">Quatro fenômenos. Muitas perguntas.</h2></div><p data-lab="chooseDescription">Cada experimento possui controles, uma pergunta para testar e uma explicação para aprofundar.</p></div>
         <div class="lab-directory-cards">
           <a href="#oled" class="lab-directory-card"><span class="lab-card-symbol light-symbol" aria-hidden="true">✳</span><span class="lab-directory-index">01 · OLED</span><strong data-lab="oledShort">Produzir luz</strong><span data-lab="openExperiment">Abrir experimento</span></a>
           <a href="#solar" class="lab-directory-card"><span class="lab-card-symbol solar-symbol" aria-hidden="true">☀</span><span class="lab-directory-index">02 · OPV</span><strong data-lab="solarShort">Captar luz</strong><span data-lab="openExperiment">Abrir experimento</span></a>
           <a href="#biossensor" class="lab-directory-card"><span class="lab-card-symbol sensor-symbol" aria-hidden="true">◉</span><span class="lab-directory-index">03 · SENSOR</span><strong data-lab="sensorShort">Detectar moléculas</strong><span data-lab="openExperiment">Abrir experimento</span></a>
+          <a href="#conjugacao" class="lab-directory-card"><span class="lab-card-symbol orbital-symbol" aria-hidden="true">ψ</span><span class="lab-directory-index">04 · π / σ</span><strong data-lab="conjShort">Explorar orbitais</strong><span data-lab="openExperiment">Abrir experimento</span></a>
         </div>
       </section>
 
@@ -122,6 +123,28 @@
           </div>
         </div>
         <div class="investigation-strip"><div><small data-lab="challenge">DESAFIO PARA INVESTIGAR</small><p data-lab="sensorChallenge">O que acontece quando aumentamos a concentração, mas o receptor não reconhece o alvo? Compare os dois casos.</p></div><details><summary data-lab="understand">Entenda o fenômeno</summary><p data-lab="sensorExplanation">A curva didática usa uma função saturante simples, inspirada em modelos de ocupação de sítios. A resposta de sensores reais depende de afinidade, interferentes, ruído, arquitetura e calibração. O gráfico não representa limite de detecção nem desempenho de diagnóstico.</p></details></div>
+      </section>
+
+      <section id="conjugacao" class="experiment-section container" aria-labelledby="conj-title">
+        <div class="experiment-heading"><div><span class="experiment-index" data-lab="conjIndex">EXPERIMENTO 04 · CONJUGAÇÃO</span><h2 id="conj-title" data-lab="conjTitle">Como a geometria muda a comunicação entre orbitais?</h2><p data-lab="conjIntro">Em uma cadeia conjugada, carbonos sp² possuem orbitais p não hibridizados que podem se sobrepor. Explore o tamanho do segmento, a geometria cis/trans, a torção e o efeito de um sítio sp³.</p></div><span class="experiment-chip" data-lab="conjChip">ESTRUTURA ELETRÔNICA</span></div>
+        <div class="experiment-workbench">
+          <div class="experiment-view conj-view">
+            <div class="experiment-view-top"><span data-lab="conjView">CADEIA E ORBITAIS</span><span class="illustration-tag" data-lab="schematic">ESQUEMA CONCEITUAL</span></div>
+            <div class="conj-scene"><svg id="conj-svg" class="experiment-svg conj-svg" viewBox="0 0 580 330" role="img" aria-labelledby="conj-visual-title conj-visual-desc"><title id="conj-visual-title" data-lab="conjVisualTitle">Cadeia de carbonos e orbitais p</title><desc id="conj-visual-desc" data-lab="conjVisualDesc">Os lobos azuis e verdes representam fases opostas de orbitais p; pontes luminosas ilustram sobreposição entre sítios sp². Um carbono sp³ aparece com orbitais sigma de geometria tetraédrica projetada.</desc><defs><linearGradient id="conj-p-blue" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#b4e6ff"/><stop offset="1" stop-color="#177dde"/></linearGradient><linearGradient id="conj-p-green" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#a5edc7"/><stop offset="1" stop-color="#15945c"/></linearGradient><radialGradient id="conj-sp3-gradient"><stop stop-color="#ffe4aa"/><stop offset="1" stop-color="#efa947"/></radialGradient></defs><g id="conj-guides"></g><g id="conj-overlap"></g><g id="conj-bonds"></g><g id="conj-orbitals"></g><g id="conj-isomer"></g><text x="290" y="320" text-anchor="middle" class="experiment-svg-note" data-lab="conjScaleNote">Representação orbital esquemática · sem escala</text></svg></div>
+            <div class="conj-legend"><span><i class="conj-legend-p"></i><span data-lab="conjLegendP">Fases do orbital p (sp²)</span></span><span><i class="conj-legend-sigma"></i><span data-lab="conjLegendSigma">Orbitais σ (sp³)</span></span><span><i class="conj-legend-overlap"></i><span data-lab="conjLegendOverlap">Sobreposição π ilustrativa</span></span></div>
+            <div class="conj-levels"><div><strong data-lab="conjLevelsTitle">SEPARAÇÃO ENTRE NÍVEIS π / π*</strong><p data-lab="conjLevelsNote">Diagrama qualitativo: a distância não corresponde a um gap medido.</p></div><svg viewBox="0 0 235 135" role="img" aria-label="Separação qualitativa entre níveis ocupados e desocupados" data-lab-aria="conjLevelsAria"><path d="M30 16 V119" stroke="#bad1df" stroke-width="2"/><path d="M24 23 L30 12 L36 23" stroke="#bad1df" stroke-width="2" fill="none"/><line id="conj-upper-level" x1="69" x2="185" y1="32" y2="32" stroke="#0b72c7" stroke-width="5" stroke-linecap="round"/><line id="conj-lower-level" x1="69" x2="185" y1="105" y2="105" stroke="#20966d" stroke-width="5" stroke-linecap="round"/><text id="conj-upper-label" x="192" y="36" class="conj-level-label">π*</text><text id="conj-lower-label" x="192" y="109" class="conj-level-label">π</text><path id="conj-gap-line" stroke="#98b4c7" stroke-dasharray="3 4" stroke-width="2"/></svg></div>
+            <div class="experiment-indicator"><div><small data-lab="conjScoreLabel">Indicador didático de conjugação relativa</small><strong id="conj-status" aria-live="polite">Contínua</strong></div><div class="level-track" role="img" aria-label="Índice didático de conjugação" data-lab-aria="conjMeterAria"><span id="conj-meter"></span></div></div>
+          </div>
+          <div class="experiment-controls"><span class="control-kicker" data-lab="controlPanel">PAINEL DE CONTROLE</span>
+            <label class="lab-control-label" for="conj-length"><span data-lab="conjLengthLabel">Carbonos no segmento</span><output id="conj-length-output" for="conj-length">8</output></label><input type="range" id="conj-length" min="4" max="10" step="1" value="8"/><div class="range-labels"><span>4</span><span>10</span></div>
+            <label class="lab-control-label" for="conj-geometry" data-lab="conjGeometryLabel">Geometria da cadeia</label><select id="conj-geometry"><option value="trans" data-lab="conjTrans">Trans</option><option value="cis" data-lab="conjCis">Cis</option></select>
+            <label class="lab-control-label" for="conj-hybrid" data-lab="conjHybridLabel">Hibridização no segmento</label><select id="conj-hybrid"><option value="sp2" data-lab="conjAllSp2">Todos os sítios sp²</option><option value="sp3" data-lab="conjOneSp3">Um sítio sp³ (interrupção)</option></select>
+            <label class="lab-control-label" for="conj-twist"><span data-lab="conjTwistLabel">Torção entre fragmentos</span><output id="conj-twist-output" for="conj-twist">0°</output></label><input type="range" id="conj-twist" min="0" max="90" step="5" value="0"/><div class="range-labels"><span>0°</span><span>90°</span></div>
+            <div class="conj-science-readout"><div><small data-lab="conjSegmentLabel">Maior sequência sp²</small><strong id="conj-segment">8</strong></div><div><small data-lab="conjIndexLabel">Índice didático</small><strong id="conj-index-readout">78%</strong></div></div>
+            <div class="observation-box"><small data-lab="observation">O QUE VOCÊ OBSERVA</small><p id="conj-observation" aria-live="polite"></p></div><button class="lab-reset" type="button" data-reset="conj" data-lab="reset">Reiniciar experimento</button>
+          </div>
+        </div>
+        <div class="investigation-strip"><div><small data-lab="challenge">DESAFIO PARA INVESTIGAR</small><p data-lab="conjChallenge">Compare cis e trans sem tocar nos outros controles. Depois acrescente um carbono sp³ ou torça a cadeia. Qual mudança realmente interrompe os orbitais p contíguos?</p></div><details><summary data-lab="understand">Entenda o fenômeno</summary><p data-lab="conjExplanation">Um carbono sp² forma ligações σ com orbitais híbridos no plano e mantém um orbital p não hibridizado, que pode participar da conjugação π. Um carbono saturado sp³ apresenta ligações σ aproximadamente tetraédricas e interrompe esse caminho π simples. A geometria cis/trans descreve a disposição ao redor de uma dupla ligação: ambas as formas podem ser conjugadas. A torção tende a reduzir a sobreposição de orbitais p vizinhos, mas os efeitos reais dependem da estrutura e do material. O indicador e a distância π/π* são analogias qualitativas, não cálculos de orbitais moleculares, gaps ou espectros. Os controles comparam estruturas hipotéticas, não simulam uma reação de isomerização.</p><a href="https://publications.iupac.org/pac/1985/pdf/5702x0235.pdf" target="_blank" rel="noopener noreferrer" class="text-link" data-lab="conjReadMore">Leitura científica: polímeros conjugados e isomeria</a></details></div>
       </section>
 
       <template id="lab-notebook-template">

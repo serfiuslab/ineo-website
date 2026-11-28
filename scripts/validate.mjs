@@ -74,6 +74,13 @@ const labKeys = new Set([...htmlSources['laboratorio.html'].matchAll(/data-lab(?
 for (const key of labKeys) assert.ok(labPt.includes(key), `Missing Virtual Laboratory translation for ${key}`);
 assert.ok(html.includes('href="laboratorio.html"'), 'Virtual Laboratory should be reachable from the homepage');
 assert.ok(htmlSources['laboratorio.html'].includes('id="sensor-plot-point"'), 'Sensor response visualization missing');
+assert.ok(htmlSources['laboratorio.html'].includes('id="lab-notebook-template"'), 'Guided student notebook template missing');
+assert.ok(htmlSources['laboratorio.html'].includes('id="conjugacao"') && htmlSources['laboratorio.html'].includes('href="#conjugacao"'), 'Conjugation experiment must be discoverable in the Virtual Lab');
+assert.ok(htmlSources['laboratorio.html'].includes('id="conj-svg"') && laboratoryJs.includes('function renderConjugationOrbitals('), 'Dynamic conjugated-chain orbital visualization missing');
+assert.ok(laboratoryJs.includes("['conjugacao', 'conj']"), 'Fourth investigation must have a student notebook');
+assert.ok(laboratoryJs.includes('function notebookReport(') && laboratoryJs.includes('function initLabNotebooks('), 'Student experiment notes/report workflow missing');
+assert.ok(laboratoryJs.includes("node.querySelectorAll('textarea').forEach"), 'Student notebook needs a clear-notes action');
+assert.ok(laboratoryCss.includes('.lab-mobile-feedback') && laboratoryCss.includes('order: -1'), 'Mobile-first control ordering and live responses missing');
 
 const ids = new Set([...html.matchAll(/\bid="([^"]+)"/g)].map(item => item[1]));
 

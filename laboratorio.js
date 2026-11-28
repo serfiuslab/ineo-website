@@ -1,19 +1,19 @@
 /* Educational simulations for the INEO Virtual Laboratory.
- * All three models are qualitative and intentionally not calibrated to real devices.
+ * All four models are qualitative and intentionally not calibrated to real devices.
  */
 
 const labTranslations = {
   pt: {
     eyebrow: 'INEO · LABORATÓRIO VIRTUAL',
     heroTitle: 'A ciência fica mais clara <em>quando você experimenta.</em>',
-    heroLead: 'Acenda um OLED, investigue uma célula solar e observe como um biossensor responde. Mude os parâmetros, faça previsões e descubra a física por trás de cada fenômeno.',
+    heroLead: 'Explore orbitais e conjugação, acenda um OLED, investigue uma célula solar e observe como um biossensor responde. Mude os parâmetros, faça previsões e descubra a física por trás de cada fenômeno.',
     start: 'Começar a investigar', backResearch: 'Conhecer a pesquisa do INEO',
     heroNote: 'Experiências educativas e qualitativas. Nenhum resultado é uma medição ou diagnóstico real.',
     pauseMotion: 'Pausar animações', resumeMotion: 'Retomar animações',
     artCaption: 'MOLÉCULAS · DISPOSITIVOS · IMPACTO', oledIndex: 'EXPERIMENTO 01 · OLED', solarIndex: 'EXPERIMENTO 02 · OPV', sensorIndex: 'EXPERIMENTO 03 · BIOSENSOR',
-    chooseLabel: 'ESCOLHA SUA INVESTIGAÇÃO', chooseTitle: 'Três fenômenos. Muitas perguntas.',
+    chooseLabel: 'ESCOLHA SUA INVESTIGAÇÃO', chooseTitle: 'Quatro fenômenos. Muitas perguntas.',
     chooseDescription: 'Cada experimento possui controles, uma pergunta para testar e uma explicação para aprofundar.',
-    oledShort: 'Produzir luz', solarShort: 'Captar luz', sensorShort: 'Detectar moléculas', openExperiment: 'Abrir experimento',
+    oledShort: 'Produzir luz', solarShort: 'Captar luz', sensorShort: 'Detectar moléculas', conjShort: 'Explorar orbitais', openExperiment: 'Abrir experimento',
     oledTitle: 'Como eletricidade pode produzir luz?',
     oledIntro: 'Em um OLED, cargas elétricas injetadas nas camadas orgânicas podem se recombinar e formar estados excitados que emitem luz.',
     optoelectronics: 'OPTOELETRÔNICA', deviceView: 'VISUALIZAÇÃO DO DISPOSITIVO', schematic: 'ESQUEMA CONCEITUAL',
@@ -51,6 +51,26 @@ const labTranslations = {
     responseSignal: 'Sinal relativo (unidades arbitrárias)',
     sensorChallenge: 'O que acontece quando aumentamos a concentração, mas o receptor não reconhece o alvo? Compare os dois casos.',
     sensorExplanation: 'A curva didática usa uma função saturante simples, inspirada em modelos de ocupação de sítios. A resposta de sensores reais depende de afinidade, interferentes, ruído, arquitetura e calibração. O gráfico não representa limite de detecção nem desempenho de diagnóstico.',
+    conjIndex: 'EXPERIMENTO 04 · CONJUGAÇÃO', conjTitle: 'Como a geometria muda a comunicação entre orbitais?',
+    conjIntro: 'Em uma cadeia conjugada, carbonos sp² possuem orbitais p não hibridizados que podem se sobrepor. Explore o tamanho do segmento, a geometria cis/trans, a torção e o efeito de um sítio sp³.',
+    conjChip: 'ESTRUTURA ELETRÔNICA', conjView: 'CADEIA E ORBITAIS',
+    conjVisualTitle: 'Cadeia de carbonos e orbitais p',
+    conjVisualDesc: 'Os lobos azuis e verdes representam fases opostas de orbitais p; pontes luminosas ilustram sobreposição entre sítios sp². Um carbono sp³ aparece com orbitais sigma de geometria tetraédrica projetada.',
+    conjScaleNote: 'Representação orbital esquemática · sem escala',
+    conjLegendP: 'Fases do orbital p (sp²)', conjLegendSigma: 'Orbitais σ (sp³)', conjLegendOverlap: 'Sobreposição π ilustrativa',
+    conjLevelsTitle: 'SEPARAÇÃO ENTRE NÍVEIS π / π*', conjLevelsNote: 'Diagrama qualitativo: a distância não corresponde a um gap medido.', conjLevelsAria: 'Separação qualitativa entre níveis ocupados e desocupados',
+    conjScoreLabel: 'Indicador didático de conjugação relativa', conjMeterAria: 'Índice didático de conjugação',
+    conjLengthLabel: 'Carbonos no segmento', conjGeometryLabel: 'Geometria da cadeia', conjTrans: 'Trans', conjCis: 'Cis',
+    conjHybridLabel: 'Hibridização no segmento', conjAllSp2: 'Todos os sítios sp²', conjOneSp3: 'Um sítio sp³ (interrupção)',
+    conjTwistLabel: 'Torção entre fragmentos', conjSegmentLabel: 'Maior sequência sp²', conjIndexLabel: 'Índice didático',
+    conjStatusLow: 'Fragmentada', conjStatusMedium: 'Parcial', conjStatusHigh: 'Estendida',
+    conjObsSp3: 'O carbono sp³ interrompe a sequência de orbitais p contíguos. Os lobos orbitais deste sítio são substituídos por uma representação σ tetraédrica.',
+    conjObsTwist: 'A torção reduz a sobreposição π na projeção didática. Em materiais reais, a relação entre torção e conjugação depende de outros detalhes eletrônicos e estruturais.',
+    conjObsPlanar: 'Com sítios sp² vizinhos e pouca torção, os orbitais p conseguem se sobrepor ao longo da cadeia. A extensão de conjugação ilustrativa aumenta com o segmento.',
+    conjObsIsomer: 'A geometria cis/trans muda a disposição dos substituintes, mas não recebe uma classificação universal de maior ou menor conjugação neste modelo.',
+    conjChallenge: 'Compare cis e trans sem tocar nos outros controles. Depois acrescente um carbono sp³ ou torça a cadeia. Qual mudança realmente interrompe os orbitais p contíguos?',
+    conjExplanation: 'Um carbono sp² forma ligações σ com orbitais híbridos no plano e mantém um orbital p não hibridizado, que pode participar da conjugação π. Um carbono saturado sp³ apresenta ligações σ aproximadamente tetraédricas e interrompe esse caminho π simples. A geometria cis/trans descreve a disposição ao redor de uma dupla ligação: ambas as formas podem ser conjugadas. A torção tende a reduzir a sobreposição de orbitais p vizinhos, mas os efeitos reais dependem da estrutura e do material. O indicador e a distância π/π* são analogias qualitativas, não cálculos de orbitais moleculares, gaps ou espectros. Os controles comparam estruturas hipotéticas, não simulam uma reação de isomerização.',
+    conjReadMore: 'Leitura científica: polímeros conjugados e isomeria',
     notebookKicker: 'MODO INVESTIGAÇÃO', notebookTitle: 'Seu caderno de cientista',
     notebookLead: 'Escreva uma hipótese, registre dois cenários e compare os resultados antes de concluir.',
     notebookHypothesis: 'MINHA HIPÓTESE', notebookHypothesisHint: 'O que eu acho que vai acontecer?',
@@ -87,14 +107,14 @@ const labTranslations = {
   en: {
     eyebrow: 'INEO · VIRTUAL LABORATORY',
     heroTitle: 'Science makes more sense <em>when you experiment.</em>',
-    heroLead: 'Light up an OLED, investigate a solar cell and observe how a biosensor responds. Change parameters, make predictions and uncover the physics of each phenomenon.',
+    heroLead: 'Explore orbitals and conjugation, light up an OLED, investigate a solar cell and observe how a biosensor responds. Change parameters, make predictions and uncover the physics of each phenomenon.',
     start: 'Start investigating', backResearch: 'Explore INEO research',
     heroNote: 'Educational, qualitative experiences. No result is a real measurement or diagnosis.',
     pauseMotion: 'Pause animations', resumeMotion: 'Resume animations',
     artCaption: 'MOLECULES · DEVICES · IMPACT', oledIndex: 'EXPERIMENT 01 · OLED', solarIndex: 'EXPERIMENT 02 · OPV', sensorIndex: 'EXPERIMENT 03 · BIOSENSOR',
-    chooseLabel: 'CHOOSE AN INVESTIGATION', chooseTitle: 'Three phenomena. Many questions.',
+    chooseLabel: 'CHOOSE AN INVESTIGATION', chooseTitle: 'Four phenomena. Many questions.',
     chooseDescription: 'Each experiment includes controls, a testable question and an explanation for deeper learning.',
-    oledShort: 'Make light', solarShort: 'Harvest light', sensorShort: 'Detect molecules', openExperiment: 'Open experiment',
+    oledShort: 'Make light', solarShort: 'Harvest light', sensorShort: 'Detect molecules', conjShort: 'Explore orbitals', openExperiment: 'Open experiment',
     oledTitle: 'How can electricity produce light?',
     oledIntro: 'In an OLED, electrical charges injected into organic layers may recombine to form excited states that emit light.',
     optoelectronics: 'OPTOELECTRONICS', deviceView: 'DEVICE VIEW', schematic: 'CONCEPTUAL SCHEMATIC',
@@ -132,6 +152,26 @@ const labTranslations = {
     responseSignal: 'Relative signal (arbitrary units)',
     sensorChallenge: 'What happens when concentration increases but the receptor does not recognize the target? Compare both cases.',
     sensorExplanation: 'The educational curve uses a simple saturating function inspired by site-occupancy models. Real sensor responses depend on affinity, interferents, noise, architecture and calibration. The curve does not represent detection limits or diagnostic performance.',
+    conjIndex: 'EXPERIMENT 04 · CONJUGATION', conjTitle: 'How does molecular geometry change orbital communication?',
+    conjIntro: 'In a conjugated chain, sp² carbon atoms retain unhybridized p orbitals that may overlap. Explore chain length, cis/trans geometry, twist and the effect of an sp³ site.',
+    conjChip: 'ELECTRONIC STRUCTURE', conjView: 'CHAIN AND ORBITALS',
+    conjVisualTitle: 'Carbon chain and p orbitals',
+    conjVisualDesc: 'Blue and green lobes indicate opposite phases of p orbitals. Glowing bridges illustrate overlap between sp² sites; one sp³ carbon is shown using a projected tetrahedral sigma-bond arrangement.',
+    conjScaleNote: 'Schematic orbital representation · not to scale',
+    conjLegendP: 'p orbital phases (sp²)', conjLegendSigma: 'σ orbitals (sp³)', conjLegendOverlap: 'Illustrative π overlap',
+    conjLevelsTitle: 'SEPARATION BETWEEN π / π* LEVELS', conjLevelsNote: 'Qualitative diagram: the spacing is not a measured gap.', conjLevelsAria: 'Qualitative separation between occupied and unoccupied levels',
+    conjScoreLabel: 'Illustrative relative conjugation indicator', conjMeterAria: 'Illustrative conjugation index',
+    conjLengthLabel: 'Carbons in the segment', conjGeometryLabel: 'Chain geometry', conjTrans: 'Trans', conjCis: 'Cis',
+    conjHybridLabel: 'Hybridization along the segment', conjAllSp2: 'All sp² sites', conjOneSp3: 'One sp³ site (interruption)',
+    conjTwistLabel: 'Twist between fragments', conjSegmentLabel: 'Longest sp² sequence', conjIndexLabel: 'Teaching index',
+    conjStatusLow: 'Fragmented', conjStatusMedium: 'Partial', conjStatusHigh: 'Extended',
+    conjObsSp3: 'The sp³ carbon interrupts contiguous p orbitals. At this site the p lobes are replaced by a projected tetrahedral σ-bond representation.',
+    conjObsTwist: 'Twisting reduces π overlap in this teaching projection. In real materials, the relationship between twist and conjugation depends on further structural and electronic details.',
+    conjObsPlanar: 'Neighboring sp² sites with little twist allow p orbitals to overlap along the chain. Illustrative delocalization extends with the segment.',
+    conjObsIsomer: 'Cis/trans geometry changes substituent arrangement, but the model assigns neither geometry a universal conjugation advantage.',
+    conjChallenge: 'Compare cis and trans without moving the other controls. Then add an sp³ carbon or twist the chain. Which change truly interrupts a contiguous set of p orbitals?',
+    conjExplanation: 'An sp² carbon forms in-plane σ bonds with hybrid orbitals and retains an unhybridized p orbital that can contribute to π conjugation. A saturated sp³ carbon has approximately tetrahedral σ bonds and interrupts this simple π pathway. Cis/trans describes substituent arrangement around a double bond, and both forms can remain conjugated. Twist often reduces neighboring p-orbital overlap, although the actual impact depends on the material and its structure. The index and π/π* spacing are qualitative analogies, not molecular-orbital calculations, gaps or spectra. Controls compare hypothetical structures rather than simulating a spontaneous isomerization reaction.',
+    conjReadMore: 'Scientific reading: conjugated polymers and isomerism',
     notebookKicker: 'INVESTIGATION MODE', notebookTitle: 'Your scientist’s notebook',
     notebookLead: 'Write a hypothesis, record two setups and compare the results before drawing a conclusion.',
     notebookHypothesis: 'MY HYPOTHESIS', notebookHypothesisHint: 'What do I think will happen?',
@@ -167,7 +207,7 @@ const labTranslations = {
   }
 };
 
-const labDefaults = Object.freeze({ oledVoltage: 3.5, oledColor: 'blue', oledContact: 'standard', solarLight: 70, solarCollection: 75, sensorConcentration: 50, sensorSpecificity: 'matching' });
+const labDefaults = Object.freeze({ oledVoltage: 3.5, oledColor: 'blue', oledContact: 'standard', solarLight: 70, solarCollection: 75, sensorConcentration: 50, sensorSpecificity: 'matching', conjLength: 8, conjGeometry: 'trans', conjHybrid: 'sp2', conjTwist: 0 });
 const labState = { ...labDefaults, lang: localStorage.getItem('ineo-language') === 'en' ? 'en' : 'pt', paused: matchMedia('(prefers-reduced-motion: reduce)').matches };
 const labText = key => labTranslations[labState.lang][key] ?? key;
 const labElement = id => document.getElementById(id);
@@ -202,10 +242,29 @@ function sensorSignal(concentration, matching) {
   const occupancy = concentration / (concentration + 30);
   return 0.04 + occupancy * (matching ? 0.95 : 0.065);
 }
+/* Teaching heuristic, not a tight-binding, DFT, absorption or conductivity model.
+ * Both cis and trans polyene arrangements can support pi conjugation. The cis/trans
+ * choice changes only the projected geometry, never the score or orbital count.
+ * A saturated sp3 site breaks the simple contiguous p-orbital chain, whereas a
+ * central torsion in the all-sp2 chain attenuates only interfragment overlap.
+ */
+function conjugationModel(length, geometry, hybrid, twist) {
+  const sites = Math.round(clamp(length, 4, 10));
+  const isomer = geometry === 'cis' ? 'cis' : 'trans';
+  const interrupted = hybrid === 'sp3';
+  const angle = clamp(twist, 0, 90);
+  const defectIndex = Math.floor(sites / 2);
+  const longestSp2 = interrupted ? Math.max(defectIndex, sites - defectIndex - 1) : sites;
+  const largestFragment = Math.ceil(sites / 2);
+  const alignment = Math.cos(angle * Math.PI / 180) ** 2;
+  const effectiveSites = interrupted ? longestSp2 : largestFragment + (sites - largestFragment) * alignment;
+  return { sites, geometry: isomer, interrupted, angle, defectIndex, longestSp2, alignment, effectiveSites, score: clamp((effectiveSites - 1) / 9, 0, 1) };
+}
 function labScenario(type, values) {
   if (type === 'oled') return { values: { oledVoltage: values.oledVoltage, oledColor: values.oledColor, oledContact: values.oledContact }, score: oledIntensity(values.oledVoltage, values.oledColor, values.oledContact) };
   if (type === 'solar') return { values: { solarLight: values.solarLight, solarCollection: values.solarCollection }, score: solarSignal(values.solarLight, values.solarCollection) };
   if (type === 'sensor') return { values: { sensorConcentration: values.sensorConcentration, sensorSpecificity: values.sensorSpecificity }, score: sensorSignal(values.sensorConcentration, values.sensorSpecificity === 'matching') };
+  if (type === 'conj') return { values: { conjLength: values.conjLength, conjGeometry: values.conjGeometry, conjHybrid: values.conjHybrid, conjTwist: values.conjTwist }, score: conjugationModel(values.conjLength, values.conjGeometry, values.conjHybrid, values.conjTwist).score };
   throw new Error('Unknown laboratory experiment');
 }
 
@@ -221,6 +280,12 @@ function scenarioParameters(type, values) {
   if (type === 'solar') return [
     [labText('illumination'), `${values.solarLight}%`],
     [labText('collection'), `${values.solarCollection}%`]
+  ];
+  if (type === 'conj') return [
+    [labText('conjLengthLabel'), String(values.conjLength)],
+    [labText('conjGeometryLabel'), labText(values.conjGeometry === 'cis' ? 'conjCis' : 'conjTrans')],
+    [labText('conjHybridLabel'), labText(values.conjHybrid === 'sp3' ? 'conjOneSp3' : 'conjAllSp2')],
+    [labText('conjTwistLabel'), `${values.conjTwist}°`]
   ];
   return [
     [labText('concentration'), String(values.sensorConcentration)],
@@ -292,7 +357,7 @@ function notebookReport(type) {
 
 function initLabNotebooks() {
   const template = labElement('lab-notebook-template');
-  for (const [sectionId, type] of [['oled', 'oled'], ['solar', 'solar'], ['biossensor', 'sensor']]) {
+  for (const [sectionId, type] of [['oled', 'oled'], ['solar', 'solar'], ['biossensor', 'sensor'], ['conjugacao', 'conj']]) {
     const section = labElement(sectionId);
     const node = template.content.firstElementChild.cloneNode(true);
     section.append(node);
@@ -323,7 +388,7 @@ function initLabNotebooks() {
 }
 
 function initLabMobileFeedback() {
-  for (const [type, sectionId] of [['oled', 'oled'], ['solar', 'solar'], ['sensor', 'biossensor']]) {
+  for (const [type, sectionId] of [['oled', 'oled'], ['solar', 'solar'], ['sensor', 'biossensor'], ['conj', 'conjugacao']]) {
     const controls = labElement(sectionId).querySelector('.experiment-controls');
     const feedback = document.createElement('div');
     feedback.className = 'lab-mobile-feedback';
@@ -415,7 +480,130 @@ function updateSensor() {
   labElement('sensor-observation').textContent = concentration === 0 ? labText('sensorAbsent') : !matching ? labText('sensorWrong') : labText('sensorCorrect');
 }
 
-function updateAllExperiments() { updateOled(); updateSolar(); updateSensor(); }
+const svgNamespace = 'http://www.w3.org/2000/svg';
+function conjSvgNode(parent, tag, attributes = {}, textContent) {
+  const node = document.createElementNS(svgNamespace, tag);
+  for (const [name, value] of Object.entries(attributes)) node.setAttribute(name, String(value));
+  if (textContent !== undefined) node.textContent = textContent;
+  parent.append(node);
+  return node;
+}
+
+function renderConjugationOrbitals(model) {
+  const guides = labElement('conj-guides');
+  const bonds = labElement('conj-bonds');
+  const overlaps = labElement('conj-overlap');
+  const orbitals = labElement('conj-orbitals');
+  const isomer = labElement('conj-isomer');
+  [guides, bonds, overlaps, orbitals, isomer].forEach(group => group.replaceChildren());
+
+  const middleBond = Math.floor((model.sites - 1) / 2);
+  const points = Array.from({ length: model.sites }, (_, index) => ({
+    x: 42 + index * 496 / (model.sites - 1),
+    y: model.geometry === 'trans' ? 151 + (index % 2 ? 16 : -16) : 151 + Math.sin(index * Math.PI / 2) * 25
+  }));
+
+  // Alternating short/long skeletal bonds: a polyene teaching sketch, not
+  // optimized cis-/trans-polyacetylene atomic coordinates or molecular orbitals.
+  for (let index = 0; index < points.length - 1; index++) {
+    const a = points[index];
+    const b = points[index + 1];
+    const touchesDefect = model.interrupted && (index === model.defectIndex || index + 1 === model.defectIndex);
+    const double = index % 2 === 0 && !touchesDefect;
+    const dx = b.x - a.x;
+    const dy = b.y - a.y;
+    const distance = Math.hypot(dx, dy);
+    const normalX = -dy / distance;
+    const normalY = dx / distance;
+    for (const offset of (double ? [-3, 3] : [0])) {
+      conjSvgNode(bonds, 'line', {
+        x1: a.x + normalX * offset, y1: a.y + normalY * offset,
+        x2: b.x + normalX * offset, y2: b.y + normalY * offset,
+        stroke: touchesDefect ? '#d5a15f' : '#7496a9', 'stroke-width': double ? 2.8 : 3.6, 'stroke-linecap': 'round'
+      });
+    }
+    if (!touchesDefect) {
+      const weight = index === middleBond ? model.alignment : 1;
+      const opacity = .1 + .67 * weight;
+      const path = `M${a.x} ${a.y - 37} Q${(a.x + b.x) / 2} ${(a.y + b.y) / 2 - 48} ${b.x} ${b.y - 37}`;
+      conjSvgNode(overlaps, 'path', { d: path, stroke: '#46c8a4', 'stroke-width': 17, opacity: opacity * .3, fill: 'none', 'stroke-linecap': 'round' });
+      conjSvgNode(overlaps, 'path', { d: path, stroke: '#39aeca', 'stroke-width': 3.5, opacity, fill: 'none', 'stroke-dasharray': '5 9', class: weight > .05 ? 'conj-overlap-flow' : '' });
+    }
+  }
+
+  for (let index = 0; index < points.length; index++) {
+    const { x, y } = points[index];
+    const isSp3 = model.interrupted && index === model.defectIndex;
+    if (isSp3) {
+      conjSvgNode(orbitals, 'circle', { cx: x, cy: y, r: 36, fill: '#ffe8b9', opacity: .35 });
+      // Four equivalent sp3 hybrid lobes in a 2D projection of tetrahedral axes.
+      for (const angle of [35, 145, 225, 315]) {
+        const radians = angle * Math.PI / 180;
+        conjSvgNode(orbitals, 'ellipse', { cx: x + Math.cos(radians) * 22, cy: y + Math.sin(radians) * 22,
+          rx: 10, ry: 21, transform: `rotate(${angle - 90} ${x + Math.cos(radians) * 22} ${y + Math.sin(radians) * 22})`,
+          fill: 'url(#conj-sp3-gradient)', stroke: '#d89434', 'stroke-width': 1.1, opacity: .9 });
+      }
+    } else {
+      // A torsional change is visualized as a projection of the p lobes on
+      // the right fragment, not as a change in p-orbital radial wavefunction.
+      const projected = index >= Math.ceil(model.sites / 2) ? model.alignment : 1;
+      const width = 7 + 8 * Math.sqrt(projected);
+      const tilt = index >= Math.ceil(model.sites / 2) ? model.angle * .27 : 0;
+      const group = conjSvgNode(orbitals, 'g', { transform: `rotate(${tilt} ${x} ${y})` });
+      conjSvgNode(group, 'ellipse', { cx: x, cy: y - 36, rx: width, ry: 32, fill: 'url(#conj-p-blue)', stroke: '#1869ae', 'stroke-width': 1.3, opacity: .92 });
+      conjSvgNode(group, 'ellipse', { cx: x, cy: y + 36, rx: width, ry: 32, fill: 'url(#conj-p-green)', stroke: '#18825e', 'stroke-width': 1.3, opacity: .92 });
+      conjSvgNode(group, 'ellipse', { cx: x - 3, cy: y - 46, rx: Math.max(2, width / 4), ry: 10, fill: '#fff', opacity: .35 });
+    }
+    conjSvgNode(orbitals, 'circle', { cx: x, cy: y, r: 15, fill: isSp3 ? '#f6c67c' : '#f5fbff', stroke: isSp3 ? '#be8033' : '#3d89b4', 'stroke-width': 2.3 });
+    conjSvgNode(orbitals, 'text', { x, y: y + 5, 'text-anchor': 'middle', 'font-size': 15, 'font-weight': 800, fill: '#164c72' }, 'C');
+    if (isSp3) conjSvgNode(orbitals, 'text', { x, y: y + 59, 'text-anchor': 'middle', 'font-size': 15, 'font-weight': 800, fill: '#ad742a' }, 'sp³');
+  }
+
+  // Separate stereochemical inset: substituents R lie on the same side (cis)
+  // or opposite sides (trans) of a C=C bond. Cis/trans alone changes no score.
+  const xLeft = 246;
+  const xRight = 334;
+  const centerY = 279;
+  conjSvgNode(isomer, 'rect', { x: 180, y: 241, width: 222, height: 69, rx: 11, fill: '#fff', stroke: '#cbdfea', 'stroke-width': 1.3, opacity: .93 });
+  for (const offset of [-4, 4]) conjSvgNode(isomer, 'line', { x1: xLeft + 12, y1: centerY + offset, x2: xRight - 12, y2: centerY + offset, stroke: '#315f7e', 'stroke-width': 2.4 });
+  const cis = model.geometry === 'cis';
+  const leftBranches = [['R', xLeft - 23, centerY - 23], ['H', xLeft - 23, centerY + 24]];
+  const rightBranches = cis ? [['R', xRight + 25, centerY - 23], ['H', xRight + 25, centerY + 24]] : [['H', xRight + 25, centerY - 23], ['R', xRight + 25, centerY + 24]];
+  for (const [atomX, branches, direction] of [[xLeft, leftBranches, -1], [xRight, rightBranches, 1]]) {
+    conjSvgNode(isomer, 'text', { x: atomX, y: centerY + 5, 'text-anchor': 'middle', 'font-size': 15, 'font-weight': 800, fill: '#174a71' }, 'C');
+    for (const [symbol, tx, ty] of branches) {
+      conjSvgNode(isomer, 'line', { x1: atomX + direction * 5, y1: centerY + (ty < centerY ? -9 : 9), x2: tx - direction * 8, y2: ty + (ty < centerY ? 7 : -7), stroke: '#769baa', 'stroke-width': 2 });
+      conjSvgNode(isomer, 'text', { x: tx, y: ty + 5, 'text-anchor': 'middle', 'font-size': 13, 'font-weight': 700, fill: symbol === 'R' ? '#0876be' : '#8297a5' }, symbol);
+    }
+  }
+  conjSvgNode(guides, 'text', { x: 290, y: 232, 'text-anchor': 'middle', 'font-size': 13, 'font-weight': 800, fill: '#326a91' }, model.geometry.toUpperCase());
+}
+
+function updateConjugation() {
+  const model = conjugationModel(labState.conjLength, labState.conjGeometry, labState.conjHybrid, labState.conjTwist);
+  renderConjugationOrbitals(model);
+  updateMobileFeedback('conj', model.score);
+  labElement('conj-length-output').textContent = String(model.sites);
+  labElement('conj-twist-output').textContent = `${model.angle}°`;
+  labElement('conj-segment').textContent = String(model.longestSp2);
+  labElement('conj-index-readout').textContent = scenarioResult('conj', model.score);
+  labElement('conj-meter').style.width = `${Math.round(100 * model.score)}%`;
+  labElement('conj-status').textContent = model.score < .25 ? labText('conjStatusLow') : model.score < .6 ? labText('conjStatusMedium') : labText('conjStatusHigh');
+  const observationKey = model.interrupted ? 'conjObsSp3' : model.angle > 25 ? 'conjObsTwist' : 'conjObsPlanar';
+  labElement('conj-observation').textContent = `${labText(observationKey)} ${labText('conjObsIsomer')}`;
+  const gap = 75 - 47 * model.score;
+  const upperY = 67 - gap / 2;
+  const lowerY = 67 + gap / 2;
+  for (const [id, y] of [['conj-upper-level', upperY], ['conj-lower-level', lowerY]]) {
+    const line = labElement(id);
+    line.setAttribute('y1', String(y)); line.setAttribute('y2', String(y));
+  }
+  labElement('conj-upper-label').setAttribute('y', String(upperY + 5));
+  labElement('conj-lower-label').setAttribute('y', String(lowerY + 5));
+  labElement('conj-gap-line').setAttribute('d', `M127 ${upperY + 6} V${lowerY - 6}`);
+}
+
+function updateAllExperiments() { updateOled(); updateSolar(); updateSensor(); updateConjugation(); }
 
 function setLabLanguage(language) {
   if (!labTranslations[language]) return;
@@ -446,14 +634,19 @@ function initLaboratory() {
   bindSlider('solar-light', 'solarLight', updateSolar);
   bindSlider('solar-collection', 'solarCollection', updateSolar);
   bindSlider('sensor-concentration', 'sensorConcentration', updateSensor);
+  bindSlider('conj-length', 'conjLength', updateConjugation);
+  bindSlider('conj-twist', 'conjTwist', updateConjugation);
   labElement('oled-color').addEventListener('change', event => { labState.oledColor = event.target.value; updateOled(); });
   labElement('oled-contact').addEventListener('change', event => { labState.oledContact = event.target.value; updateOled(); });
   labElement('sensor-specificity').addEventListener('change', event => { labState.sensorSpecificity = event.target.value; updateSensor(); });
+  labElement('conj-geometry').addEventListener('change', event => { labState.conjGeometry = event.target.value; updateConjugation(); });
+  labElement('conj-hybrid').addEventListener('change', event => { labState.conjHybrid = event.target.value; updateConjugation(); });
 
   const fields = {
     oled: { oledVoltage: 'oled-voltage', oledColor: 'oled-color', oledContact: 'oled-contact' },
     solar: { solarLight: 'solar-light', solarCollection: 'solar-collection' },
-    sensor: { sensorConcentration: 'sensor-concentration', sensorSpecificity: 'sensor-specificity' }
+    sensor: { sensorConcentration: 'sensor-concentration', sensorSpecificity: 'sensor-specificity' },
+    conj: { conjLength: 'conj-length', conjGeometry: 'conj-geometry', conjHybrid: 'conj-hybrid', conjTwist: 'conj-twist' }
   };
   document.querySelectorAll('[data-reset]').forEach(button => button.addEventListener('click', () => {
     for (const [name, control] of Object.entries(fields[button.dataset.reset])) {
