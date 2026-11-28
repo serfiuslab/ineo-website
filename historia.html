@@ -11,9 +11,9 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="styles.css?v=20261128-trend" />
-    <link rel="stylesheet" href="subpages.css?v=20261128-motion" />
-    <script src="app.js?v=20261128-motion" defer></script>
-    <script src="history.js?v=20261127-archive" defer></script>
+    <link rel="stylesheet" href="subpages.css?v=20261128-timeline" />
+    <script src="app.js?v=20261128-timeline" defer></script>
+    <script src="history.js?v=20261128-timeline" defer></script>
   </head>
   <body data-page="history">
     <a class="skip-link" href="#main" data-i18n="skip">Pular para o conteúdo</a>
@@ -66,8 +66,70 @@
             <div class="story-prose" id="organic-devices"></div>
             <div class="timeline-explainer" aria-labelledby="timeline-heading">
               <h3 id="timeline-heading" data-i18n="storyTimelineLabel">Explore marcos da eletrônica orgânica</h3>
+              <p class="timeline-intro" data-i18n="storyTimelineIntro">Uma jornada visual dos polímeros condutores à eletrônica flexível, à bioeletrônica e aos fotovoltaicos modernos. Selecione um marco para investigar.</p>
               <div class="timeline-tabs" id="timeline-tabs" role="tablist" aria-label="Marcos científicos" data-i18n-aria="storyTimelineLabel"></div>
-              <div class="timeline-detail" id="timeline-detail" role="tabpanel" aria-live="polite"></div>
+              <div class="timeline-stage">
+                <figure class="timeline-figure" id="timeline-figure" data-scene="polymer" aria-labelledby="timeline-figure-caption">
+                  <svg viewBox="0 0 560 300" class="timeline-svg" aria-hidden="true" focusable="false">
+                    <defs>
+                      <linearGradient id="timeline-blue-film" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c4e8ff"/><stop offset="1" stop-color="#0a75c5"/></linearGradient>
+                      <linearGradient id="timeline-green-film" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d6f7e3"/><stop offset="1" stop-color="#16a875"/></linearGradient>
+                      <radialGradient id="timeline-light"><stop offset="0" stop-color="#5ce1ef" stop-opacity=".85"/><stop offset="1" stop-color="#5ce1ef" stop-opacity="0"/></radialGradient>
+                    </defs>
+                    <g class="timeline-scene timeline-scene-polymer">
+                      <path d="M49 161 L117 123 L185 161 L253 123 L321 161 L389 123 L457 161 L510 131" fill="none" stroke="#356c99" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+                      <path d="M49 174 L117 136 M185 174 L253 136 M321 174 L389 136 M457 174 L510 144" stroke="#85b8d6" stroke-width="3.5" stroke-linecap="round"/>
+                      <g fill="#0e75c8" stroke="white" stroke-width="3"><circle cx="49" cy="161" r="11"/><circle cx="117" cy="123" r="11"/><circle cx="185" cy="161" r="11"/><circle cx="253" cy="123" r="11"/><circle cx="321" cy="161" r="11"/><circle cx="389" cy="123" r="11"/><circle cx="457" cy="161" r="11"/><circle cx="510" cy="131" r="11"/></g>
+                      <g fill="#138cba" opacity=".38"><ellipse cx="117" cy="85" rx="13" ry="33"/><ellipse cx="253" cy="85" rx="13" ry="33"/><ellipse cx="389" cy="85" rx="13" ry="33"/></g>
+                      <g fill="#22ad7a" opacity=".4"><ellipse cx="117" cy="185" rx="13" ry="33"/><ellipse cx="253" cy="185" rx="13" ry="33"/><ellipse cx="389" cy="185" rx="13" ry="33"/></g>
+                      <path d="M65 229 H495" fill="none" stroke="#68b8c3" stroke-width="3" stroke-dasharray="9 13" stroke-linecap="round"/>
+                      <circle class="timeline-carrier" cx="90" cy="229" r="10" fill="#2aae80" stroke="white" stroke-width="3"/><circle class="timeline-carrier timeline-carrier-late" cx="90" cy="229" r="7" fill="#2aae80"/>
+                    </g>
+                    <g class="timeline-scene timeline-scene-solar">
+                      <circle cx="104" cy="76" r="31" fill="#f6c44f" opacity=".27"/><circle cx="104" cy="76" r="19" fill="#f6b22e"/>
+                      <path class="timeline-photon" d="M142 102 L181 146 L215 111 L255 155" fill="none" stroke="#f6bc43" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+                      <rect x="113" y="172" width="350" height="15" rx="6" fill="#315875"/><rect x="113" y="190" width="350" height="36" rx="5" fill="url(#timeline-blue-film)"/><rect x="113" y="228" width="350" height="35" rx="5" fill="url(#timeline-green-film)"/><rect x="113" y="265" width="350" height="10" rx="4" fill="#315875"/>
+                      <path d="M282 168 V99 H439 V139" fill="none" stroke="#3c819b" stroke-width="3" stroke-dasharray="6 8"/><circle class="timeline-electron" cx="282" cy="197" r="9" fill="#ecf9ff" stroke="#0f69b3" stroke-width="4"/><circle class="timeline-hole" cx="353" cy="247" r="9" fill="#fff9e9" stroke="#10a36b" stroke-width="4"/>
+                      <path d="M437 139 l-10 -13 m10 13 l11 -13" fill="none" stroke="#20789e" stroke-width="3" stroke-linecap="round"/>
+                    </g>
+                    <g class="timeline-scene timeline-scene-oled">
+                      <rect x="111" y="213" width="338" height="15" rx="5" fill="#315875"/><rect x="111" y="171" width="338" height="39" rx="5" fill="url(#timeline-green-film)"/><rect x="111" y="148" width="338" height="20" rx="5" fill="url(#timeline-blue-film)"/><rect x="111" y="129" width="338" height="15" rx="5" fill="#315875"/>
+                      <ellipse class="timeline-glow" cx="280" cy="142" rx="138" ry="95" fill="url(#timeline-light)"/>
+                      <g class="timeline-rays" stroke="#21b8df" stroke-width="5" stroke-linecap="round"><path d="M206 125 L179 77"/><path d="M280 118 V52"/><path d="M354 125 L384 77"/><path d="M419 125 L452 101"/><path d="M141 125 L108 101"/></g>
+                      <g fill="#fff" stroke="#0c6eaf" stroke-width="4"><circle cx="215" cy="172" r="8"/><circle cx="346" cy="172" r="8"/></g>
+                    </g>
+                    <g class="timeline-scene timeline-scene-transistor">
+                      <rect x="97" y="213" width="370" height="29" rx="5" fill="#d7e9f4"/><rect x="134" y="170" width="90" height="39" rx="5" fill="#286a9e"/><rect x="342" y="170" width="90" height="39" rx="5" fill="#286a9e"/>
+                      <rect x="222" y="194" width="120" height="14" rx="6" fill="#1fa66e"/><rect x="225" y="124" width="114" height="29" rx="5" fill="#7cb6d8"/><rect x="222" y="155" width="120" height="15" rx="4" fill="#e4f1f9"/>
+                      <path d="M235 200 H328" stroke="#e1fef2" stroke-width="3" stroke-dasharray="5 10"/><circle class="timeline-carrier" cx="246" cy="200" r="7" fill="#ddfff2"/><path d="M282 117 V87" stroke="#116da7" stroke-width="4" stroke-linecap="round"/><circle cx="282" cy="72" r="17" fill="#eff8ff" stroke="#116da7" stroke-width="4"/>
+                    </g>
+                    <g class="timeline-scene timeline-scene-print">
+                      <rect x="85" y="226" width="390" height="22" rx="8" fill="#dcecf4"/><path d="M135 226 H433" stroke="#1ca66b" stroke-width="13" stroke-linecap="round" stroke-dasharray="36 18"/>
+                      <g class="timeline-nozzle"><rect x="245" y="54" width="72" height="77" rx="11" fill="#1d719e"/><path d="M259 131 L303 131 L289 159 L273 159 Z" fill="#578eab"/><circle cx="281" cy="184" r="9" fill="#159fc1"/><circle cx="281" cy="207" r="6" fill="#1aaa79"/></g>
+                      <rect x="102" y="177" width="68" height="34" rx="6" fill="#86bddd"/><rect x="387" y="177" width="68" height="34" rx="6" fill="#86bddd"/><path d="M170 194 H240 M326 194 H387" stroke="#1fa66e" stroke-width="8" stroke-linecap="round" stroke-dasharray="8 12"/>
+                    </g>
+                    <g class="timeline-scene timeline-scene-flex">
+                      <path d="M75 190 Q150 85 231 170 T398 153 T490 173" fill="none" stroke="#d8effd" stroke-width="25" stroke-linecap="round"/>
+                      <path d="M75 190 Q150 85 231 170 T398 153 T490 173" fill="none" stroke="#1876bc" stroke-width="5" stroke-linecap="round"/>
+                      <g fill="#27af80" stroke="white" stroke-width="4"><circle cx="94" cy="167" r="12"/><circle cx="170" cy="126" r="12"/><circle cx="245" cy="174" r="12"/><circle cx="323" cy="195" r="12"/><circle cx="408" cy="159" r="12"/><circle cx="481" cy="168" r="12"/></g>
+                      <path class="timeline-flex-pulse" d="M94 167 Q170 85 245 174 T408 159 T481 168" fill="none" stroke="#6ee5c0" stroke-width="6" stroke-dasharray="10 18" stroke-linecap="round"/>
+                    </g>
+                    <g class="timeline-scene timeline-scene-bio">
+                      <path d="M70 198 Q122 174 174 198 T278 198 T382 198 T490 198" fill="none" stroke="#e5d3cc" stroke-width="55" stroke-linecap="round"/>
+                      <path d="M65 163 Q120 139 175 163 T285 163 T395 163 T490 163" fill="none" stroke="#dc9f8b" stroke-width="6" stroke-linecap="round"/>
+                      <path class="timeline-bio-pulse" d="M81 113 H160 L181 88 L210 134 L241 67 L272 113 H470" fill="none" stroke="#0f9f80" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="300"/>
+                      <g fill="#e9f8ff" stroke="#1169af" stroke-width="4"><rect x="129" y="147" width="48" height="28" rx="9"/><rect x="247" y="147" width="48" height="28" rx="9"/><rect x="365" y="147" width="48" height="28" rx="9"/></g>
+                      <path d="M153 147 V132 M271 147 V132 M389 147 V132" stroke="#1b9c7e" stroke-width="4"/>
+                    </g>
+                  </svg>
+                  <figcaption id="timeline-figure-caption"><span id="timeline-visual-label">Conjugação e transporte</span><small data-i18n="storyTimelineIllustrationNote">Animação esquemática, não é uma reprodução do experimento original.</small></figcaption>
+                </figure>
+                <article class="timeline-detail" id="timeline-detail" role="tabpanel" aria-live="polite"></article>
+              </div>
+              <div class="timeline-footer">
+                <div class="timeline-progress" aria-hidden="true"><span id="timeline-progress"></span></div>
+                <div class="timeline-actions"><span class="timeline-counter" id="timeline-counter" aria-hidden="true">01 / 13</span><button type="button" id="timeline-previous" data-i18n="storyTimelinePrevious">Anterior</button><button type="button" id="timeline-next" data-i18n="storyTimelineNext">Próximo</button><button type="button" id="timeline-play" aria-pressed="false" data-i18n="storyTimelinePlay">Reproduzir evolução</button></div>
+              </div>
             </div>
             <div class="story-prose" id="organic-fields"></div>
           </div>

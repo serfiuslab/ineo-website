@@ -93,6 +93,25 @@ for (const key of Object.keys(narratives.pt)) {
   assert.ok(narratives.pt[key].every(item => item.length > 90), `Unexpectedly short historical paragraph: ${key}`);
 }
 assert.equal((historyJs.match(/^  '.*\(\d{4}\).*',?$/gm) ?? []).length, 11, 'Expected 11 supplied historical references');
+const milestoneMatch = historyJs.match(/const scientificMilestones = ([\s\S]+?);\s+let selectedMilestone =/);
+assert.ok(milestoneMatch, 'Cannot locate scientific timeline milestones');
+const milestones = vm.runInNewContext(`(${milestoneMatch[1]})`);
+assert.equal(milestones.length, 13, 'Timeline must present 13 researched scientific milestones');
+assert.ok(milestones.filter(item => Number(item.year) > 2000).length >= 5, 'Timeline needs multiple scientifically sourced developments after 2000');
+assert.ok(milestones.every((item, index) => index === 0 || Number(item.year) >= Number(milestones[index - 1].year)), 'Timeline milestones must remain chronological');
+for (const item of milestones) {
+  assert.ok(/^https:\/\//.test(item.source), `Timeline source missing for ${item.year}`);
+  assert.ok(['polymer', 'solar', 'oled', 'transistor', 'print', 'flex', 'bio'].includes(item.scene), `Timeline animation scene missing for ${item.year}`);
+  assert.deepEqual(Object.keys(item.pt).sort(), Object.keys(item.en).sort(), `Timeline PT/EN fields differ for ${item.year}`);
+  for (const lang of ['pt', 'en']) {
+    for (const key of ['title', 'desc', 'why', 'impact', 'visual']) {
+      assert.ok(typeof item[lang][key] === 'string' && item[lang][key].length > 10, `Missing ${lang} ${key} for milestone ${item.year}`);
+    }
+  }
+}
+assert.ok(htmlSources['historia.html'].includes('id="timeline-figure"') && htmlSources['historia.html'].includes('id="timeline-play"'), 'Interactive scientific timeline illustration or playback missing');
+assert.ok(historyJs.includes('stopTimelinePlayback()') && historyJs.includes("['ArrowRight', 'ArrowLeft', 'Home', 'End']"), 'Timeline playback and keyboard navigation must remain available');
+assert.ok(subpageCss.includes('.timeline-scene-bio') && subpageCss.includes('prefers-reduced-motion'), 'Scientific timeline scenes must support reduced motion');
 
 const galleryMatch = galleryJs.match(/const galleryPhotos = ([\s\S]+?);/);
 assert.ok(galleryMatch, 'Cannot locate gallery data');

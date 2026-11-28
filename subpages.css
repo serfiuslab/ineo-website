@@ -42,15 +42,66 @@
 .doping-controls button.is-selected { color: #fff; background: var(--blue); }
 .explainer-result { margin: 20px 0 0; color: #254c6b; font-size: 15px; font-weight: 600; line-height: 1.7; }
 .explainer-caveat { margin: 19px 0 0; padding-top: 15px; border-top: 1px solid #dce9f0; color: #8498a5; font-size: 12px; }
-.timeline-explainer { border: 1px solid #e1ebf1; box-shadow: var(--shadow); border-radius: 22px; background: white; padding: 27px 30px 30px; margin: 49px 0; }
-.timeline-explainer h3 { font-size: 19px; letter-spacing: -.035em; margin: 0 0 23px; }
-.timeline-tabs { display: flex; gap: 8px; flex-wrap: wrap; border-bottom: 1px solid #e4edf2; padding-bottom: 13px; }
-.timeline-tabs button { background: transparent; border: 0; border-radius: 9px; color: #6e8799; font-size: 13px; font-weight: 800; padding: 10px 14px; }
-.timeline-tabs button.is-active { background: #eaf4fd; color: var(--blue); }
-.timeline-detail { min-height: 153px; padding: 26px 0 0; }
-.timeline-detail .timeline-year { color: var(--green); font-weight: 800; font-size: 12px; letter-spacing: .12em; }
-.timeline-detail h4 { margin: 7px 0 9px; font-family: 'Manrope', sans-serif; font-size: 21px; color: var(--navy); }
-.timeline-detail p { margin: 0; font-size: 15px; line-height: 1.75; color: #60788c; }
+.timeline-explainer { border: 1px solid #d9e8f2; box-shadow: var(--shadow); border-radius: 25px; background: white; padding: clamp(20px,3.2vw,37px); margin: 49px 0; overflow: hidden; }
+.timeline-explainer h3 { font-size: clamp(22px,2.2vw,29px); letter-spacing: -.045em; line-height: 1.3; margin: 0 0 12px; color: var(--navy); }
+.timeline-intro { max-width: 630px; font-size: 15px; line-height: 1.75; color: #668196; margin: 0 0 24px; }
+.timeline-tabs { display: flex; gap: 7px; border-bottom: 1px solid #e4edf2; overflow-x: auto; scrollbar-width: thin; scrollbar-color: #b6d1e1 transparent; padding: 0 0 15px; scroll-snap-type: x proximity; overscroll-behavior-x: contain; }
+.timeline-tabs button { position: relative; flex: 0 0 auto; min-height: 44px; background: #f5f9fc; border: 1px solid #e6eff4; border-radius: 12px; color: #5b758b; font-size: 14px; font-weight: 800; padding: 10px 16px; scroll-snap-align: center; transition: color .2s, border-color .2s, background .2s; }
+.timeline-tabs button:hover { background: #eef8ff; border-color: #a8cfeb; }
+.timeline-tabs button.is-active { background: #e6f4ff; border-color: #82bae4; color: #075fa9; box-shadow: inset 0 -3px 0 #1680c8; }
+.timeline-stage { display: grid; grid-template-columns: minmax(0,.9fr) minmax(0,1.1fr); align-items: stretch; gap: 24px; padding: 24px 0 8px; }
+.timeline-figure { margin: 0; padding: 10px 16px 16px; background: radial-gradient(ellipse at 82% 11%,#effbf5 0,transparent 44%),linear-gradient(135deg,#eef8ff 0%,#f9fcff 56%,#f4faf8 100%); border: 1px solid #daeaf2; border-radius: 19px; overflow: hidden; }
+.timeline-svg { display: block; width: 100%; height: auto; max-height: 300px; }
+.timeline-scene { opacity: 0; visibility: hidden; transform: translateY(9px) scale(.98); transform-origin: center; transition: opacity .45s ease, transform .45s ease, visibility .45s; }
+.timeline-figure[data-scene="polymer"] .timeline-scene-polymer,
+.timeline-figure[data-scene="solar"] .timeline-scene-solar,
+.timeline-figure[data-scene="oled"] .timeline-scene-oled,
+.timeline-figure[data-scene="transistor"] .timeline-scene-transistor,
+.timeline-figure[data-scene="print"] .timeline-scene-print,
+.timeline-figure[data-scene="flex"] .timeline-scene-flex,
+.timeline-figure[data-scene="bio"] .timeline-scene-bio { opacity: 1; visibility: visible; transform: translateY(0) scale(1); }
+.timeline-figure figcaption { display: grid; justify-items: center; text-align: center; gap: 5px; }
+.timeline-figure figcaption span { font-size: 14px; line-height: 1.5; font-weight: 800; color: #166594; }
+.timeline-figure figcaption small { font-size: 12px; line-height: 1.5; color: #718e9f; }
+.timeline-figure .timeline-carrier { animation: timeline-carrier 3.2s linear infinite; animation-play-state: paused; }
+.timeline-figure .timeline-carrier-late { animation-delay: -1.6s; }
+.timeline-scene-transistor .timeline-carrier { animation-name: timeline-channel; animation-duration: 1.8s; }
+.timeline-figure .timeline-photon { animation: timeline-photon 2.3s ease-in-out infinite; animation-play-state: paused; }
+.timeline-figure .timeline-electron { animation: timeline-electron 2.3s ease-in-out infinite; animation-play-state: paused; }
+.timeline-figure .timeline-hole { animation: timeline-hole 2.3s ease-in-out infinite; animation-play-state: paused; }
+.timeline-figure .timeline-glow { animation: timeline-glow 2.2s ease-in-out infinite; animation-play-state: paused; }
+.timeline-figure .timeline-rays { animation: timeline-glow 2.2s ease-in-out infinite; animation-play-state: paused; }
+.timeline-figure .timeline-nozzle { animation: timeline-nozzle 2.2s ease-in-out infinite; animation-play-state: paused; }
+.timeline-figure .timeline-flex-pulse { animation: timeline-trace 2.8s linear infinite; animation-play-state: paused; }
+.timeline-figure .timeline-bio-pulse { animation: timeline-trace 2.8s linear infinite; animation-play-state: paused; }
+.timeline-figure[data-scene="polymer"] .timeline-scene-polymer *, .timeline-figure[data-scene="solar"] .timeline-scene-solar *, .timeline-figure[data-scene="oled"] .timeline-scene-oled *, .timeline-figure[data-scene="transistor"] .timeline-scene-transistor *, .timeline-figure[data-scene="print"] .timeline-scene-print *, .timeline-figure[data-scene="flex"] .timeline-scene-flex *, .timeline-figure[data-scene="bio"] .timeline-scene-bio * { animation-play-state: running; }
+@keyframes timeline-carrier { from { transform: translateX(0); opacity: 0; } 15%,85% { opacity: 1; } to { transform: translateX(350px); opacity: 0; } }
+@keyframes timeline-channel { from { transform: translateX(0); opacity: 0; } 15%,85% { opacity: 1; } to { transform: translateX(78px); opacity: 0; } }
+@keyframes timeline-photon { 0% { transform: translateY(-13px); opacity: .25; } 60% { opacity: 1; } 100% { transform: translateY(23px); opacity: .2; } }
+@keyframes timeline-electron { 50% { transform: translate(-36px,-17px); } }
+@keyframes timeline-hole { 50% { transform: translate(38px,8px); } }
+@keyframes timeline-glow { 50% { opacity: .25; transform: scale(.89); transform-origin: 280px 142px; } }
+@keyframes timeline-nozzle { 50% { transform: translateY(12px); } }
+@keyframes timeline-trace { to { stroke-dashoffset: -168; } }
+.timeline-detail { min-width: 0; padding: 4px 0; }
+.timeline-detail .timeline-year { color: #14875b; font-weight: 800; font-size: 13px; letter-spacing: .13em; }
+.timeline-detail h4 { margin: 9px 0 13px; font-family: 'Manrope',sans-serif; font-size: clamp(20px,2.4vw,26px); line-height: 1.3; letter-spacing: -.04em; color: var(--navy); }
+.timeline-detail p { margin: 0; font-size: 15px; line-height: 1.75; color: #536d83; }
+.timeline-detail .timeline-lead { font-size: 16px; font-weight: 600; color: #3a5d76; }
+.timeline-discovery { display: grid; gap: 9px; padding-top: 15px; }
+.timeline-discovery h5 { font-size: 13px; color: #106ea9; letter-spacing: .015em; margin: 6px 0 0; }
+.timeline-discovery p { font-size: 15px; }
+.timeline-source { display: inline-flex; align-items: center; margin: 19px 0 0; min-height: 44px; font-size: 14px; font-weight: 800; color: #0b7b56; text-decoration: underline; text-underline-offset: 4px; }
+.timeline-source:hover { color: #075d41; }
+.timeline-footer { border-top: 1px solid #e2edf4; margin-top: 20px; padding-top: 18px; }
+.timeline-progress { height: 5px; border-radius: 12px; background: #e8f1f6; overflow: hidden; }
+.timeline-progress span { display: block; height: 100%; width: 7.69%; background: linear-gradient(90deg,#0a75c5,#22aa78); border-radius: inherit; transition: width .45s ease; }
+.timeline-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 9px; margin-top: 15px; }
+.timeline-counter { margin-right: auto; font-size: 13px; font-weight: 800; color: #647f91; font-variant-numeric: tabular-nums; }
+.timeline-actions button { min-height: 44px; border: 1px solid #cfdeea; background: #f9fcfe; color: #164d75; border-radius: 11px; padding: 10px 15px; font-size: 13px; font-weight: 800; }
+.timeline-actions button:hover { background: #ecf6fd; border-color: #93bfdf; }
+.timeline-actions #timeline-play { background: #0b69b3; color: white; border-color: #0b69b3; }
+.timeline-actions #timeline-play[aria-pressed="true"] { background: #117f60; border-color: #117f60; }
 .history-years { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px; color: #2e7dba; font-size: 12px; font-weight: 800; letter-spacing: .02em; margin: 40px 0; padding: 21px 0; border-top: 1px solid #d5e4ee; border-bottom: 1px solid #d5e4ee; }
 .history-years span:last-child { color: #16895a; }
 .story-photo { padding: 0; margin: 44px 0; }
@@ -140,6 +191,7 @@
   .story-layout { grid-template-columns: 1fr; gap: 38px; }
   .story-aside { position: static; }
   .story-aside h2 { max-width: 790px; }
+  .timeline-stage { grid-template-columns: minmax(0,.95fr) minmax(0,1.05fr); }
   .gallery-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
   .history-motion-video-cta { display: none; }
 }
@@ -151,6 +203,15 @@
   .story-prose { font-size: 16px; }
   .story-aside h2 { font-size: 35px; }
   .doping-explainer, .timeline-explainer { margin: 34px 0; padding: 22px 17px; }
+  .timeline-stage { grid-template-columns: 1fr; gap: 17px; padding-top: 18px; }
+  .timeline-tabs { margin-right: -17px; padding-right: 17px; }
+  .timeline-figure { padding: 9px 8px 15px; }
+  .timeline-figure figcaption span { font-size: 13px; }
+  .timeline-intro { font-size: 14px; }
+  .timeline-detail .timeline-lead { font-size: 15px; }
+  .timeline-actions { display: grid; grid-template-columns: auto 1fr 1fr; }
+  .timeline-actions #timeline-play { grid-column: 1 / -1; }
+  .timeline-actions button { padding-inline: 12px; }
   .doping-controls { display: flex; }
   .doping-controls button { flex: 1; padding-inline: 7px; font-size: 12px; }
   .history-years { gap: 14px; justify-content: flex-start; }
@@ -173,4 +234,5 @@
 }
 @media (prefers-reduced-motion: reduce) {
   .doping-carriers circle, .charge-flow { animation: none; }
+  .timeline-figure *, .timeline-progress span, .timeline-tabs button { animation: none !important; transition: none !important; }
 }

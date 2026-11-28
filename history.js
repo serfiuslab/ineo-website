@@ -71,16 +71,79 @@ const historyReferences = [
   'T. Someya, Z. Bao, and G. G. Malliaras, The rise of plastic bioelectronics, Nature 540, 379–385 (2016).'
 ];
 
+// Scientific milestones are historical developments in the global field, not INEO-funded results.
+// Source URLs lead to original papers or, for the Nobel and 2016 overview, primary institutional publications.
 const scientificMilestones = [
-  { year: '1977', pt: { title: 'Polímeros condutores', desc: 'Experimentos com poliacetileno dopado revelam uma variação extraordinária na condutividade e aproximam síntese química e física da matéria condensada.' }, en: { title: 'Conducting polymers', desc: 'Experiments on doped polyacetylene reveal an extraordinary change in conductivity, bringing chemical synthesis and condensed matter physics together.' } },
-  { year: '1986', pt: { title: 'Fotovoltaicos orgânicos', desc: 'O trabalho pioneiro de C. W. Tang com células de duas camadas abre um novo caminho para converter luz solar em eletricidade.' }, en: { title: 'Organic photovoltaics', desc: 'C. W. Tang’s pioneering two-layer solar cell opens a new path for converting sunlight into electricity.' } },
-  { year: '1987', pt: { title: 'OLEDs', desc: 'Diodos orgânicos emissores de luz mostram como filmes orgânicos podem se tornar fontes de luz e, mais tarde, pixels e painéis.' }, en: { title: 'OLEDs', desc: 'Organic light-emitting diodes show how organic films can become light sources and, eventually, pixels and panels.' } },
-  { year: '1988–90', pt: { title: 'Transistores orgânicos', desc: 'Estudos de transistores baseados em materiais orgânicos ampliam o horizonte para circuitos impressos e eletrônica flexível.' }, en: { title: 'Organic transistors', desc: 'Studies of organic-material transistors extend the possibilities for printed circuits and flexible electronics.' } },
-  { year: '2000', pt: { title: 'Prêmio Nobel de Química', desc: 'Alan G. MacDiarmid, Alan J. Heeger e Hideki Shirakawa recebem o Nobel pelo desenvolvimento e descoberta de polímeros condutores.' }, en: { title: 'Nobel Prize in Chemistry', desc: 'Alan G. MacDiarmid, Alan J. Heeger and Hideki Shirakawa receive the Nobel Prize for their discovery and development of conducting polymers.' } }
+  {
+    year: '1977', scene: 'polymer', source: 'https://doi.org/10.1103/PhysRevLett.39.1098',
+    pt: { title: 'Polímeros que conduzem eletricidade', desc: 'Chiang, Heeger, Shirakawa, MacDiarmid e colaboradores demonstram que a dopagem do poliacetileno pode elevar sua condutividade por muitas ordens de grandeza.', why: 'A cadeia conjugada oferece estados eletrônicos que podem ser modificados pela oxidação ou redução química. A dopagem altera a população de portadores e a resposta elétrica do polímero.', impact: 'O resultado aproxima química de síntese, física do estado sólido e engenharia de materiais e estabelece as bases dos polímeros condutores.', visual: 'Cadeia conjugada e portadores de carga' },
+    en: { title: 'Polymers that conduct electricity', desc: 'Chiang, Heeger, Shirakawa, MacDiarmid and collaborators show that doping polyacetylene can increase its conductivity by many orders of magnitude.', why: 'The conjugated backbone supports electronic states that chemical oxidation or reduction can modify. Doping changes carrier populations and the polymer’s electrical response.', impact: 'This work bridges synthetic chemistry, solid-state physics and materials engineering, laying the foundation for conducting polymers.', visual: 'Conjugated chain and charge carriers' }
+  },
+  {
+    year: '1986', scene: 'solar', source: 'https://doi.org/10.1063/1.96937',
+    pt: { title: 'A célula solar orgânica de duas camadas', desc: 'C. W. Tang demonstra uma célula fotovoltaica com filmes de ftalocianina de cobre e um derivado de perileno.', why: 'O contato entre materiais orgânicos distintos ajuda a separar as excitações geradas pela luz, criando cargas que podem ser coletadas nos eletrodos.', impact: 'A arquitetura de heterojunção passa a orientar a pesquisa em geração de energia elétrica com semicondutores orgânicos.', visual: 'Luz, interface e separação de cargas' },
+    en: { title: 'A two-layer organic solar cell', desc: 'C. W. Tang demonstrates a photovoltaic cell using copper phthalocyanine and a perylene derivative as thin-film materials.', why: 'The interface between two different organic materials helps separate photo-generated excitations into charges that electrodes can collect.', impact: 'The heterojunction architecture becomes an influential approach to electricity generation using organic semiconductors.', visual: 'Light, interface and charge separation' }
+  },
+  {
+    year: '1987', scene: 'oled', source: 'https://doi.org/10.1063/1.98799',
+    pt: { title: 'Os OLEDs ganham forma', desc: 'C. W. Tang e S. A. VanSlyke relatam um diodo eletroluminescente eficiente com duas camadas orgânicas depositadas por evaporação.', why: 'A injeção de elétrons e lacunas leva à recombinação na região emissora, convertendo parte da energia elétrica em fótons.', impact: 'Esse princípio impulsiona o desenvolvimento posterior de telas orgânicas com pixels individuais e painéis de iluminação.', visual: 'Portadores injetados e emissão de luz' },
+    en: { title: 'OLEDs take shape', desc: 'C. W. Tang and S. A. VanSlyke report an efficient electroluminescent diode made from two evaporated organic layers.', why: 'Injected electrons and holes can recombine in the emitting region, converting part of the electrical energy into photons.', impact: 'The principle supports the later development of organic displays with individually driven pixels and lighting panels.', visual: 'Injected carriers and light emission' }
+  },
+  {
+    year: '1988', scene: 'transistor', source: 'https://doi.org/10.1038/335137a0',
+    pt: { title: 'Efeitos de campo em polímeros', desc: 'Burroughes, Jones e Friend estudam diodos e transistores de polímeros conjugados, mostrando como um campo elétrico altera a resposta do material.', why: 'A tensão aplicada ao eletrodo de controle modifica os estados carregados e as propriedades eletrônicas do filme sem exigir, necessariamente, dopagem química permanente.', impact: 'Esses experimentos ampliam as possibilidades de dispositivos orgânicos controláveis eletricamente.', visual: 'Campo elétrico e canal orgânico' },
+    en: { title: 'Field effects in polymers', desc: 'Burroughes, Jones and Friend study conjugated-polymer diodes and transistors, demonstrating how an electric field changes material response.', why: 'A control-electrode voltage alters charged states and electronic properties without necessarily requiring permanent chemical doping.', impact: 'These experiments expand the possibilities of electrically controlled organic devices.', visual: 'Electric field and organic channel' }
+  },
+  {
+    year: '1990', scene: 'oled', source: 'https://doi.org/10.1038/347539a0',
+    pt: { title: 'A luz também vem dos polímeros', desc: 'Burroughes e colaboradores demonstram um LED cuja camada emissora é um polímero conjugado, o poli(p-fenileno vinileno), ou PPV.', why: 'A conjugação permite transporte e recombinação de cargas em filmes poliméricos processáveis, estendendo a eletroluminescência além de moléculas pequenas.', impact: 'O trabalho abre caminho para pesquisa em dispositivos luminosos com polímeros e técnicas de processamento em solução.', visual: 'Eletroluminescência em um filme polimérico' },
+    en: { title: 'Polymers emit light, too', desc: 'Burroughes and colleagues demonstrate an LED whose emitting layer is the conjugated polymer poly(p-phenylene vinylene), or PPV.', why: 'Conjugation enables charge transport and recombination in processable polymer films, extending electroluminescence beyond small molecules.', impact: 'The work opens new routes to polymer-based light-emitting devices and solution-processing research.', visual: 'Electroluminescence in a polymer film' }
+  },
+  {
+    year: '1993', scene: 'solar', source: 'https://doi.org/10.1063/1.108863',
+    pt: { title: 'Polímeros encontram fulerenos', desc: 'Sariciftci e colaboradores investigam heterojunções entre polímeros semicondutores e fulerenos, incluindo fotodiodos e células solares.', why: 'Materiais doadores e aceptores apresentam afinidades eletrônicas diferentes, favorecendo a separação de cargas após a absorção luminosa.', impact: 'As heterojunções orgânicas se tornam um eixo central da evolução dos dispositivos fotovoltaicos, inclusive nas arquiteturas de mistura volumétrica desenvolvidas depois.', visual: 'Doadores, aceptores e cargas fotoinduzidas' },
+    en: { title: 'Polymers meet fullerenes', desc: 'Sariciftci and colleagues investigate heterojunctions between semiconducting polymers and fullerenes, including photodiodes and solar cells.', why: 'Donor and acceptor materials have different electron affinities, facilitating charge separation following light absorption.', impact: 'Organic heterojunctions become central to photovoltaic development, including later bulk-heterojunction blends.', visual: 'Donors, acceptors and photogenerated charges' }
+  },
+  {
+    year: '2000', scene: 'polymer', source: 'https://www.nobelprize.org/prizes/chemistry/2000/summary/',
+    pt: { title: 'O Nobel reconhece os polímeros condutores', desc: 'Alan J. Heeger, Alan G. MacDiarmid e Hideki Shirakawa recebem o Prêmio Nobel de Química pela descoberta e pelo desenvolvimento dos polímeros condutores.', why: 'A descoberta mostrou que certos plásticos, quando apresentam estruturas eletrônicas adequadas e são dopados, podem transportar carga elétrica.', impact: 'O reconhecimento consolida o valor científico de uma área que nasceu do encontro entre química, física e engenharia.', visual: 'Conjugação e transporte reconhecidos pelo Nobel' },
+    en: { title: 'The Nobel Prize recognizes conducting polymers', desc: 'Alan J. Heeger, Alan G. MacDiarmid and Hideki Shirakawa receive the Nobel Prize in Chemistry for discovering and developing conducting polymers.', why: 'Their work showed that suitable conjugated plastics can carry electric charge when chemically doped.', impact: 'The recognition establishes the scientific significance of a field born at the intersection of chemistry, physics and engineering.', visual: 'Conjugation and charge transport recognized by the Nobel' }
+  },
+  {
+    year: '2000', scene: 'print', source: 'https://doi.org/10.1126/science.290.5499.2123',
+    pt: { title: 'Circuitos inteiramente poliméricos impressos', desc: 'Sirringhaus e colaboradores demonstram circuitos de transistores produzidos por impressão a jato de tinta com materiais poliméricos.', why: 'Gotas depositadas seletivamente formam trilhas e componentes funcionais, enquanto o controle da energia superficial ajuda a definir canais micrométricos.', impact: 'A fabricação aditiva reforça a possibilidade de circuitos leves, flexíveis e processados com menor número de etapas convencionais de litografia.', visual: 'Deposição de tinta e circuito impresso' },
+    en: { title: 'Printed all-polymer circuits', desc: 'Sirringhaus and colleagues demonstrate transistor circuits manufactured by inkjet printing polymer materials.', why: 'Precisely deposited droplets form functional tracks and components, while surface-energy patterning helps define micrometre-scale channels.', impact: 'Additive processing strengthens the prospect of lightweight and flexible circuits made without relying solely on conventional lithography.', visual: 'Ink deposition and a printed circuit' }
+  },
+  {
+    year: '2010', scene: 'flex', source: 'https://doi.org/10.1038/nmat2896',
+    pt: { title: 'Transistores que resistem a dobras extremas', desc: 'Sekitani e colaboradores demonstram transistores e circuitos orgânicos operando mesmo com raio de dobra de cerca de 100 µm.', why: 'Substratos muito finos e o posicionamento do transistor próximo ao plano mecânico neutro reduzem a deformação sofrida pelas camadas ativas.', impact: 'A ideia aproxima eletrônica orgânica de sensores conformáveis, superfícies curvas e dispositivos integrados a objetos ou sistemas biológicos.', visual: 'Circuito em uma superfície flexível' },
+    en: { title: 'Transistors that survive extreme bending', desc: 'Sekitani and colleagues demonstrate organic transistors and circuits operating at bending radii of approximately 100 µm.', why: 'Very thin substrates and placement near the mechanical neutral plane reduce strain in the active device layers.', impact: 'This supports conformable sensors, curved surfaces and integration with objects or biological systems.', visual: 'A circuit on a flexible surface' }
+  },
+  {
+    year: '2013', scene: 'flex', source: 'https://doi.org/10.1038/nature12314',
+    pt: { title: 'Eletrônica ultraleve, quase imperceptível', desc: 'Kaltenbrunner e colaboradores apresentam circuitos orgânicos sobre folhas poliméricas de aproximadamente 1 µm de espessura.', why: 'A espessura reduzida permite que os dispositivos acompanhem curvaturas e deformações mecânicas sem se comportarem como uma placa rígida.', impact: 'O trabalho inspira sensores em películas extremamente finas, superfícies táteis e interfaces eletrônicas mais próximas da pele.', visual: 'Filme eletrônico ultrafino e conformável' },
+    en: { title: 'Ultralight, nearly imperceptible electronics', desc: 'Kaltenbrunner and colleagues demonstrate organic circuits on polymer foils approximately 1 µm thick.', why: 'The thin substrate allows devices to conform to bending and mechanical deformation rather than behaving as rigid boards.', impact: 'The work inspires extremely thin sensor films, tactile surfaces and skin-conformable electronics.', visual: 'Ultrathin conformable electronic film' }
+  },
+  {
+    year: '2016', scene: 'bio', source: 'https://doi.org/10.1038/nature21004',
+    pt: { title: 'A bioeletrônica plástica ganha identidade', desc: 'Someya, Bao e Malliaras sintetizam o avanço da bioeletrônica baseada em materiais orgânicos e polímeros macios.', why: 'A flexibilidade mecânica e o acoplamento entre sinais eletrônicos, iônicos e biológicos permitem interfaces adaptadas a tecidos e fluidos.', impact: 'A área reúne sensores vestíveis, sistemas implantáveis e novos caminhos de monitoramento fisiológico. O artigo de 2016 é uma revisão de consolidação, não a invenção da bioeletrônica.', visual: 'Sinais fisiológicos e circuitos conformáveis' },
+    en: { title: 'Plastic bioelectronics comes into focus', desc: 'Someya, Bao and Malliaras review progress in bioelectronics built from organic materials and soft polymers.', why: 'Mechanical flexibility and coupled electronic, ionic and biological signals enable interfaces better suited to tissues and bodily fluids.', impact: 'The field encompasses wearables, implantable systems and physiological monitoring. The 2016 paper is a consolidating review, not the invention of bioelectronics.', visual: 'Physiological signals and conformable circuits' }
+  },
+  {
+    year: '2019', scene: 'solar', source: 'https://doi.org/10.1016/j.joule.2019.01.004',
+    pt: { title: 'Y6 e os aceptores não fulerênicos', desc: 'Yuan e colaboradores apresentam o aceptor molecular Y6 em células solares orgânicas de junção simples, relatando eficiência de 15,7% (14,9% certificada).', why: 'O ajuste da absorção, dos níveis eletrônicos e do empacotamento molecular favorece a fotogeração e a coleta de carga com perdas de tensão menores.', impact: 'O trabalho marca uma etapa importante na ascensão de aceptores não fulerênicos e na melhoria da eficiência dos fotovoltaicos orgânicos.', visual: 'Fotogeração em uma heterojunção orgânica' },
+    en: { title: 'Y6 and non-fullerene acceptors', desc: 'Yuan and colleagues introduce the molecular acceptor Y6 in single-junction organic solar cells, reporting 15.7% efficiency (14.9% certified).', why: 'Tuning absorption, electronic levels and molecular packing supports charge generation and collection with lower voltage losses.', impact: 'The work marks a major step in non-fullerene acceptors and improved organic photovoltaic efficiencies.', visual: 'Photogeneration in an organic heterojunction' }
+  },
+  {
+    year: '2021', scene: 'solar', source: 'https://doi.org/10.1038/s41560-021-00820-x',
+    pt: { title: 'Células orgânicas superam 18% em pesquisa', desc: 'Li e colaboradores relatam 18,32% de eficiência em células solares orgânicas de junção simples com aceptores não fulerênicos (17,9% certificada).', why: 'O planejamento de cadeias laterais e do empacotamento molecular melhora a organização da camada ativa, ajudando no transporte e na extração de cargas.', impact: 'Os resultados evidenciam o potencial de materiais orgânicos de alto desempenho; são valores de dispositivos experimentais específicos, não uma eficiência universal da tecnologia.', visual: 'Camada ativa orgânica e coleta de cargas' },
+    en: { title: 'Organic solar cells exceed 18% in research', desc: 'Li and colleagues report 18.32% efficiency in single-junction organic solar cells with non-fullerene acceptors (17.9% certified).', why: 'Molecular side-chain design and improved packing organize the active layer, helping charge transport and extraction.', impact: 'The results demonstrate the potential of high-performance organic materials; these are values for specific research devices, not a universal efficiency for the technology.', visual: 'Organic active layer and charge extraction' }
+  }
 ];
 
 let selectedMilestone = 0;
 let isDoped = false;
+let timelineTimer = null;
 
 function renderHistoryParagraphs(lang) {
   const mapping = {
@@ -110,6 +173,29 @@ function updateDoping(lang) {
   document.getElementById('doping-description').textContent = translations[lang][key];
 }
 
+function currentTimelineLanguage() {
+  return document.documentElement.lang === 'en' ? 'en' : 'pt';
+}
+
+function stopTimelinePlayback() {
+  if (timelineTimer !== null) window.clearInterval(timelineTimer);
+  timelineTimer = null;
+}
+
+function updateTimelinePlaybackButton(lang) {
+  const button = document.getElementById('timeline-play');
+  const playing = timelineTimer !== null;
+  button.setAttribute('aria-pressed', String(playing));
+  button.textContent = translations[lang][playing ? 'storyTimelinePause' : 'storyTimelinePlay'];
+}
+
+function timelineText(tag, className, text) {
+  const node = document.createElement(tag);
+  node.className = className;
+  node.textContent = text;
+  return node;
+}
+
 function updateScientificMilestone(lang, focusButton = false) {
   const container = document.getElementById('timeline-tabs');
   container.replaceChildren();
@@ -119,29 +205,59 @@ function updateScientificMilestone(lang, focusButton = false) {
     button.id = `milestone-${index}`;
     button.role = 'tab';
     button.textContent = milestone.year;
+    button.setAttribute('aria-label', `${milestone.year}: ${milestone[lang].title}`);
     button.setAttribute('aria-selected', String(index === selectedMilestone));
     button.setAttribute('aria-controls', 'timeline-detail');
     button.tabIndex = index === selectedMilestone ? 0 : -1;
     button.classList.toggle('is-active', index === selectedMilestone);
-    button.addEventListener('click', () => { selectedMilestone = index; updateScientificMilestone(lang, true); });
+    button.addEventListener('click', () => {
+      stopTimelinePlayback();
+      selectedMilestone = index;
+      updateScientificMilestone(currentTimelineLanguage(), true);
+    });
     button.addEventListener('keydown', event => {
       if (!['ArrowRight', 'ArrowLeft', 'Home', 'End'].includes(event.key)) return;
       event.preventDefault();
+      stopTimelinePlayback();
       if (event.key === 'Home') selectedMilestone = 0;
       else if (event.key === 'End') selectedMilestone = scientificMilestones.length - 1;
       else selectedMilestone = (index + (event.key === 'ArrowRight' ? 1 : -1) + scientificMilestones.length) % scientificMilestones.length;
-      updateScientificMilestone(lang, true);
+      updateScientificMilestone(currentTimelineLanguage(), true);
     });
     container.appendChild(button);
   });
   const selected = scientificMilestones[selectedMilestone];
-  const kicker = document.createElement('span'); kicker.className = 'timeline-year'; kicker.textContent = selected.year;
-  const title = document.createElement('h4'); title.textContent = selected[lang].title;
-  const description = document.createElement('p'); description.textContent = selected[lang].desc;
+  const copy = selected[lang];
+  const kicker = timelineText('span', 'timeline-year', selected.year);
+  const title = timelineText('h4', '', copy.title);
+  const description = timelineText('p', 'timeline-lead', copy.desc);
+  const principles = document.createElement('div'); principles.className = 'timeline-discovery';
+  principles.append(
+    timelineText('h5', '', translations[lang].storyTimelineMechanism),
+    timelineText('p', '', copy.why),
+    timelineText('h5', '', translations[lang].storyTimelineImpact),
+    timelineText('p', '', copy.impact)
+  );
+  const reference = document.createElement('a');
+  reference.className = 'timeline-source';
+  reference.textContent = translations[lang].storyTimelineSource;
+  reference.href = selected.source;
+  reference.target = '_blank';
+  reference.rel = 'noopener noreferrer';
   const detail = document.getElementById('timeline-detail');
-  detail.replaceChildren(kicker, title, description);
+  detail.replaceChildren(kicker, title, description, principles, reference);
   detail.setAttribute('aria-labelledby', `milestone-${selectedMilestone}`);
-  if (focusButton) document.getElementById(`milestone-${selectedMilestone}`).focus();
+  document.getElementById('timeline-figure').dataset.scene = selected.scene;
+  document.getElementById('timeline-visual-label').textContent = copy.visual;
+  document.getElementById('timeline-progress').style.width = `${((selectedMilestone + 1) / scientificMilestones.length) * 100}%`;
+  document.getElementById('timeline-counter').textContent = `${String(selectedMilestone + 1).padStart(2, '0')} / ${String(scientificMilestones.length).padStart(2, '0')}`;
+  updateTimelinePlaybackButton(lang);
+  if (focusButton) {
+    const active = document.getElementById(`milestone-${selectedMilestone}`);
+    active.focus({ preventScroll: true });
+    const wantedLeft = active.offsetLeft - container.offsetLeft - (container.clientWidth - active.offsetWidth) / 2;
+    container.scrollTo({ left: Math.max(0, wantedLeft), behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+  }
 }
 
 function renderHistory(lang) {
@@ -155,6 +271,42 @@ document.querySelectorAll('[data-doping-choice]').forEach(button => {
     isDoped = button.dataset.dopingChoice === 'true';
     updateDoping(document.documentElement.lang === 'en' ? 'en' : 'pt');
   });
+});
+
+document.getElementById('timeline-previous').addEventListener('click', () => {
+  stopTimelinePlayback();
+  selectedMilestone = (selectedMilestone - 1 + scientificMilestones.length) % scientificMilestones.length;
+  updateScientificMilestone(currentTimelineLanguage());
+});
+
+document.getElementById('timeline-next').addEventListener('click', () => {
+  stopTimelinePlayback();
+  selectedMilestone = (selectedMilestone + 1) % scientificMilestones.length;
+  updateScientificMilestone(currentTimelineLanguage());
+});
+
+document.getElementById('timeline-play').addEventListener('click', () => {
+  if (timelineTimer !== null) {
+    stopTimelinePlayback();
+  } else {
+    if (selectedMilestone === scientificMilestones.length - 1) selectedMilestone = 0;
+    timelineTimer = window.setInterval(() => {
+      if (selectedMilestone === scientificMilestones.length - 1) {
+        stopTimelinePlayback();
+      } else {
+        selectedMilestone += 1;
+      }
+      updateScientificMilestone(currentTimelineLanguage());
+    }, 5200);
+  }
+  updateScientificMilestone(currentTimelineLanguage());
+});
+
+document.addEventListener('visibilitychange', () => {
+  if (document.hidden && timelineTimer !== null) {
+    stopTimelinePlayback();
+    updateTimelinePlaybackButton(currentTimelineLanguage());
+  }
 });
 
 const referenceList = document.getElementById('reference-list');
