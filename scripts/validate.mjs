@@ -18,6 +18,7 @@ const laboratoryJs = fs.readFileSync(path.join(root, 'laboratorio.js'), 'utf8');
 const laboratoryCss = fs.readFileSync(path.join(root, 'laboratorio.css'), 'utf8');
 const publications = JSON.parse(fs.readFileSync(path.join(root, 'content/publications.json'), 'utf8'));
 const researchers = JSON.parse(fs.readFileSync(path.join(root, 'content/researchers.json'), 'utf8'));
+const network = JSON.parse(fs.readFileSync(path.join(root, 'content/network.json'), 'utf8'));
 const openalex = JSON.parse(fs.readFileSync(path.join(root, 'content/openalex.json'), 'utf8'));
 
 for (const [filename, source] of Object.entries(htmlSources)) {
@@ -42,6 +43,20 @@ assert.ok(Array.isArray(publications.publications), 'Invalid publications file')
 assert.equal(researchers.schemaVersion, 1, 'Unknown researcher registry version');
 assert.equal(researchers.researchers.length, 16, 'Expected 16 initial ORCID search profiles');
 assert.equal(new Set(researchers.researchers.map(person => person.orcid)).size, 16, 'Repeated researcher ORCIDs');
+assert.equal(network.schemaVersion, 1, 'Unknown network directory schema');
+assert.equal(network.researchers.length, 103, 'Expected the 103 researcher records supplied for the network map');
+const hubIds = ['campinas', 'north', 'parana', 'prudente', 'rio-minas', 'sao-carlos', 'santa-catarina', 'sao-paulo'];
+const hubCounts = [8, 15, 14, 12, 12, 17, 10, 15];
+for (const [index, hub] of hubIds.entries()) {
+  assert.equal(network.researchers.filter(person => person.hub === hub).length, hubCounts[index], `Researcher count mismatch in hub ${hub}`);
+}
+assert.equal(new Set(network.researchers.map(person => person.institution)).size, 25, 'Expected 25 unique institutions in the supplied roster');
+assert.equal(new Set(network.researchers.map(person => person.name.toLocaleLowerCase('pt-BR'))).size, network.researchers.length, 'Duplicate names in the public roster');
+for (const person of network.researchers) {
+  assert.ok(person.name.length > 3 && person.institution.length > 1 && /^[A-Z]{2}$/.test(person.state) && hubIds.includes(person.hub), `Invalid directory record for ${person.name}`);
+  assert.deepEqual(Object.keys(person).sort(), ['hub', 'institution', 'name', 'state'], `Private fields must not be published for ${person.name}`);
+}
+assert.ok(!JSON.stringify(network).includes('mailto:') && !JSON.stringify(network).includes('@'), 'Do not publish the roster email addresses');
 assert.equal(openalex.schemaVersion, 1, 'Unknown OpenAlex cache schema version');
 assert.equal(openalex.periodStart, '2025-05-01', 'Renewed INEO project cutoff must be documented');
 assert.ok(Array.isArray(openalex.publications), 'OpenAlex cache must contain a publications array');
@@ -55,6 +70,8 @@ assert.ok(publicationsHtml.includes('id="trend-chart"') && publicationsHtml.incl
 assert.ok(!html.includes('id="trend-chart"') && !html.includes('id="publication-results"'), 'Detailed bibliography must not burden the homepage');
 assert.ok(html.includes('id="inicio"') && html.includes('class="home-focus section-space"') && html.includes('id="rede"'), 'Homepage must retain the three primary areas');
 assert.equal((html.match(/class="home-map-state" data-uf=/g) ?? []).length, 27, 'Homepage map needs all 27 federal units');
+assert.ok(html.includes('id="network-search"') && html.includes('id="network-hub-count"') && html.includes('id="network-detail"'), 'Searchable network directory is missing');
+assert.ok(js.includes("{ id: 'prudente', pt: 'Presidente Prudente'") && js.includes('function loadNetwork('), 'Presidente Prudente and the live network directory must be present');
 assert.ok(js.includes("historical?.periodStart === '2000-01-01'"), 'Historical cohort series must be validated before rendering');
 assert.ok(htmlSources['historia.html'].includes('id="ineo-em-movimento"'), 'Historical INEO in Motion section is missing');
 assert.ok(htmlSources['historia.html'].includes('https://www.youtube.com/watch?v=fW6gGqI6kvk'), 'Historical INEO institutional video must have its verified original URL');
@@ -147,4 +164,4 @@ for (const item of publications.publications) {
   assert.ok(Number.isInteger(item.year), 'Every publication needs an integer year');
 }
 
-console.log(`INEO validation passed: ${htmlFiles.length} pages, ${pt.length} bilingual strings, ${ids.size} homepage IDs, ${galleryPhotos.length} gallery photographs (3 recent + 7 from 2023 + 4 historical), ${researchers.researchers.length} researcher ORCIDs, ${publications.publications.length} curated records.`);
+console.log(`INEO validation passed: ${htmlFiles.length} pages, ${pt.length} bilingual strings, ${ids.size} homepage IDs, ${galleryPhotos.length} gallery photographs, ${network.researchers.length} network members in ${hubIds.length} hubs, ${researchers.researchers.length} unchanged OpenAlex search profiles, ${publications.publications.length} curated records.`);

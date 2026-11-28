@@ -68,11 +68,18 @@ const translations = {
     discoverAction: 'Explorar conceito',
     discoveryCaveat: 'Um material orgânico não é automaticamente sustentável. O INEO investiga síntese mais verde, reuso, biodegradabilidade e impactos ao longo do ciclo de vida dos dispositivos.',
     networkKicker: 'UMA REDE, MUITAS PERSPECTIVAS', networkTitle: 'A ciência avança <em>em conexão.</em>',
-    networkLead: 'A proposta do novo INEO articula sete polos científicos e administrativos, promovendo colaboração, formação e acesso compartilhado à infraestrutura de pesquisa em diferentes regiões do Brasil.',
-    networkFullList: 'Consultar o acervo histórico de pesquisadores', networkSelectLabel: 'POLOS DA REDE', networkDetailKicker: 'POLO SELECIONADO',
-    networkDetailDesc: 'O polo integra o modelo de articulação proposto para o novo INEO. A composição atualizada de pesquisadores e coordenações será publicada após verificação institucional.',
+    networkLead: 'O cadastro recebido reúne pesquisadores de oito polos, conectando universidades, institutos e centros de pesquisa de diferentes regiões do Brasil. Explore os vínculos e descubra quem compõe cada polo.',
+    networkFullList: 'Consultar o acervo histórico da rede', networkSelectLabel: 'EXPLORE OS POLOS', networkDetailKicker: 'POLO SELECIONADO',
+    networkDetailDesc: 'Cadastro de pesquisadores compartilhado para atualização do portal. Os vínculos informados ainda aguardam conferência institucional.',
+    networkPeople: 'Pesquisadores', networkInstitutions: 'Instituições', networkHubs: 'Polos', networkStates: 'Estados de vínculo', networkSnapshotLabel: 'Panorama do cadastro de pesquisadores',
+    networkSearchLabel: 'Encontrar pesquisador ou instituição', networkSearchPlaceholder: 'Busque entre os 103 nomes e instituições...',
+    networkSearchHint: 'A busca considera todos os polos. Selecione um deles para explorar os resultados.',
+    networkRosterNote: 'Cadastro recebido em novembro de 2026. Nomes, vínculos e alocações por polo estão em revisão editorial; não representam coordenações confirmadas.',
+    networkDirectoryTitle: 'Pessoas e instituições', networkDirectoryCount: '{shown} de {total} pesquisadores neste polo',
+    networkNoResults: 'Nenhum nome ou instituição encontrado neste polo.', networkLoadError: 'Não foi possível carregar a lista da rede nesta visita.',
+    networkStateLabel: 'Abrangência exibida', networkMapHint: 'Escolha um polo para destacar sua localização.',
     homeMapAria: 'Mapa ilustrativo dos polos no Brasil', homeMapTitle: 'Rede de polos no Brasil', homeMapDesc: 'Mapa dos estados do Brasil. Selecione um polo para iluminar a região geográfica relacionada.',
-    homeMapNote: 'Os estados representam abrangência geográfica ilustrativa. Alguns pinos usam cidades de referência, não sedes confirmadas. Pesquisadores e instituições aguardam validação.',
+    homeMapNote: 'Os estados destacados e pinos indicam áreas e cidades de referência dos polos, não sedes institucionais certificadas. O cadastro pode incluir pessoas vinculadas a estados fora do recorte geográfico do polo.',
     publicationsKicker: 'CONHECIMENTO COMPARTILHADO', publicationsTitle: 'A produção científica <em>em um só lugar.</em>',
     publicationsLead: 'Explore artigos e revisões publicados desde 1º de maio de 2025, início previsto da nova fase do INEO, recuperados pelo OpenAlex e organizados por ano. O vínculo de cada trabalho com o projeto requer validação.',
     trendKicker: '2000 ATÉ HOJE · OPENALEX', trendTitle: 'A trajetória da produção científica',
@@ -224,11 +231,18 @@ const translations = {
     discoverAction: 'Explore concept',
     discoveryCaveat: 'An organic material is not automatically sustainable. INEO investigates greener synthesis, reuse, biodegradability and environmental impacts across the device life cycle.',
     networkKicker: 'ONE NETWORK, MANY PERSPECTIVES', networkTitle: 'Science moves forward <em>through connections.</em>',
-    networkLead: 'The renewed INEO proposal connects seven scientific and administrative hubs, fostering collaboration, training and shared access to research facilities across Brazil.',
-    networkFullList: 'Browse the historical researcher directory', networkSelectLabel: 'RESEARCH HUBS', networkDetailKicker: 'SELECTED HUB',
-    networkDetailDesc: 'This hub is part of the proposed network structure. Updated researcher and leadership rosters will be published after institutional verification.',
+    networkLead: 'The supplied researcher roster lists eight hubs, connecting universities, institutes and research centers across Brazil. Explore affiliations and discover the people associated with each hub.',
+    networkFullList: 'Browse the historical network archive', networkSelectLabel: 'EXPLORE THE HUBS', networkDetailKicker: 'SELECTED HUB',
+    networkDetailDesc: 'Researcher roster shared for the portal update. Reported affiliations still require institutional review.',
+    networkPeople: 'Researchers', networkInstitutions: 'Institutions', networkHubs: 'Hubs', networkStates: 'Affiliation states', networkSnapshotLabel: 'Researcher roster overview',
+    networkSearchLabel: 'Find a researcher or institution', networkSearchPlaceholder: 'Search 103 names and institutions...',
+    networkSearchHint: 'Search across all hubs. Select a hub to explore its matching researchers.',
+    networkRosterNote: 'Roster received in November 2026. Names, affiliations and hub assignments remain under editorial review; no leadership roles are implied.',
+    networkDirectoryTitle: 'People and institutions', networkDirectoryCount: '{shown} of {total} researchers in this hub',
+    networkNoResults: 'No matching name or institution in this hub.', networkLoadError: 'The network roster could not be loaded during this visit.',
+    networkStateLabel: 'Highlighted coverage', networkMapHint: 'Choose a hub to highlight its location.',
     homeMapAria: 'Illustrative map of INEO research hubs in Brazil', homeMapTitle: 'Brazil research hubs', homeMapDesc: 'Map of Brazilian states. Select a hub to highlight the corresponding geographical area.',
-    homeMapNote: 'States show illustrative geographic coverage. Some markers use reference cities, not confirmed headquarters. Researchers and institutional affiliations still require validation.',
+    homeMapNote: 'Highlighted states and markers show reference areas and cities, not certified institutional headquarters. Some roster entries list affiliations in states outside their assigned hub’s geographical area.',
     publicationsKicker: 'KNOWLEDGE SHARED', publicationsTitle: 'Scientific output <em>in one place.</em>',
     publicationsLead: 'Explore articles and reviews published since May 1, 2025, the planned start of the renewed INEO, retrieved from OpenAlex and grouped by year. Project attribution for each work requires verification.',
     trendKicker: '2000 TO TODAY · OPENALEX', trendTitle: 'The journey of scientific publishing',
@@ -322,19 +336,23 @@ const translations = {
 
 const stages = ['structure', 'charge', 'device'];
 const regionNames = [
-  { pt: 'Campinas', en: 'Campinas' },
-  { pt: 'Norte, Nordeste e Centro-Oeste', en: 'North, Northeast & Central-West' },
-  { pt: 'Paraná', en: 'Paraná' },
-  { pt: 'Rio-Minas', en: 'Rio de Janeiro & Minas Gerais' },
-  { pt: 'São Carlos', en: 'São Carlos' },
-  { pt: 'Santa Catarina', en: 'Santa Catarina' },
-  { pt: 'São Paulo', en: 'São Paulo' }
+  { id: 'campinas', pt: 'Campinas', en: 'Campinas' },
+  { id: 'north', pt: 'Norte, Nordeste e Centro-Oeste', en: 'North, Northeast & Central-West' },
+  { id: 'parana', pt: 'Paraná', en: 'Paraná' },
+  { id: 'prudente', pt: 'Presidente Prudente', en: 'Presidente Prudente' },
+  { id: 'rio-minas', pt: 'Rio-Minas', en: 'Rio de Janeiro & Minas Gerais' },
+  { id: 'sao-carlos', pt: 'São Carlos', en: 'São Carlos' },
+  { id: 'santa-catarina', pt: 'Santa Catarina', en: 'Santa Catarina' },
+  { id: 'sao-paulo', pt: 'São Paulo', en: 'São Paulo' }
 ];
-// Geographical reference points, not verified institutional headquarters.
+// Illustrative hub reference locations, not certified individual institutional headquarters.
+// The highlighted regions follow the hub names/covered states, not every reported
+// affiliation: a few people are assigned to hubs outside their stated home state.
 const networkMapRegions = [
   { states: ['SP'], cities: [['Campinas', -47.0608, -22.9056]] },
-  { states: ['AC','AP','AM','PA','RO','RR','TO','AL','BA','CE','MA','PB','PE','PI','RN','SE','DF','GO','MT','MS'], cities: [['Manaus',-60.0217,-3.119],['Recife',-34.877,-8.0476],['Brasília',-47.8828,-15.7939]] },
+  { states: ['PI','TO','MT','BA'], cities: [['Teresina', -42.8019, -5.092], ['Palmas', -48.3603, -10.184], ['Cuiabá', -56.0974, -15.601], ['Salvador', -38.5014, -12.971]] },
   { states: ['PR'], cities: [['Curitiba', -49.2733, -25.4284]] },
+  { states: ['SP'], cities: [['Presidente Prudente', -51.3889, -22.1256]] },
   { states: ['RJ','MG'], cities: [['Rio de Janeiro',-43.2096,-22.9035],['Belo Horizonte',-43.9378,-19.9208]] },
   { states: ['SP'], cities: [['São Carlos', -47.8908, -22.0175]] },
   { states: ['SC'], cities: [['Florianópolis', -48.5482, -27.5949]] },
@@ -345,6 +363,9 @@ const state = {
   lang: localStorage.getItem('ineo-language') === 'en' ? 'en' : 'pt',
   stage: 'structure',
   region: 0,
+  network: null,
+  networkQuery: '',
+  networkLoading: true,
   paused: window.matchMedia('(prefers-reduced-motion: reduce)').matches,
   publications: [],
   researchers: [],
@@ -417,25 +438,144 @@ function updateMotionLabel() {
 function renderRegions() {
   const list = $('#network-list');
   list.replaceChildren();
+  const query = normalize(state.networkQuery);
+  const roster = state.network?.researchers ?? [];
   regionNames.forEach((region, index) => {
     const button = document.createElement('button');
     button.type = 'button';
     button.className = 'network-item' + (index === state.region ? ' is-selected' : '');
-    button.textContent = region[state.lang];
+    const label = document.createElement('span');
+    label.className = 'network-item-label';
+    label.textContent = region[state.lang];
+    const count = document.createElement('span');
+    count.className = 'network-item-count';
+    const matching = roster.filter(person => person.hub === region.id &&
+      (!query || normalize(`${person.name} ${person.institution} ${person.state}`).includes(query)));
+    count.textContent = state.network ? String(matching.length).padStart(2, '0') : '··';
+    button.classList.toggle('has-no-matches', Boolean(query && !matching.length));
+    button.append(label, count);
     button.setAttribute('aria-pressed', String(index === state.region));
     button.addEventListener('click', () => { state.region = index; renderRegions(); });
     list.appendChild(button);
   });
+  renderRegionDetail();
+  renderNetworkMap();
+}
+
+function renderNetworkStats() {
+  if (!state.network) return;
+  $('#network-total-people').textContent = String(state.network.researchers.length);
+  $('#network-total-hubs').textContent = String(regionNames.length);
+  $('#network-hub-count').textContent = String(regionNames.length).padStart(2, '0');
+  $('#network-total-institutions').textContent = String(new Set(state.network.researchers.map(person => person.institution)).size);
+}
+
+function renderRegionDetail() {
   const detail = $('#network-detail');
   detail.replaceChildren();
+  const selected = regionNames[state.region];
+  const people = (state.network?.researchers ?? []).filter(person => person.hub === selected.id);
+  const filtered = people.filter(person => !state.networkQuery ||
+    normalize(`${person.name} ${person.institution} ${person.state}`).includes(normalize(state.networkQuery)));
   const kicker = document.createElement('small');
   kicker.textContent = t('networkDetailKicker');
   const title = document.createElement('h3');
-  title.textContent = regionNames[state.region][state.lang];
-  const description = document.createElement('p');
-  description.textContent = t('networkDetailDesc');
-  detail.append(kicker, title, description);
-  renderNetworkMap();
+  title.textContent = selected[state.lang];
+  detail.append(kicker, title);
+  if (!state.network) {
+    const message = document.createElement('p');
+    message.textContent = state.networkLoading ? t('networkDetailDesc') : t('networkLoadError');
+    detail.append(message);
+    return;
+  }
+
+  const institutions = [...new Set(people.map(person => person.institution))].sort((a, b) => a.localeCompare(b, 'pt-BR'));
+  const states = [...new Set(people.map(person => person.state))].sort();
+  const summary = document.createElement('div');
+  summary.className = 'network-detail-summary';
+  for (const [count, label] of [[people.length, 'networkPeople'], [institutions.length, 'networkInstitutions'], [states.length, 'networkStates']]) {
+    const metric = document.createElement('div');
+    const number = document.createElement('strong');
+    number.textContent = count;
+    const caption = document.createElement('span');
+    caption.textContent = t(label);
+    metric.append(number, caption);
+    summary.append(metric);
+  }
+  detail.append(summary);
+
+  const directory = document.createElement('div');
+  directory.className = 'network-directory';
+  const heading = document.createElement('h4');
+  heading.textContent = t('networkDirectoryTitle');
+  const resultCount = document.createElement('p');
+  resultCount.className = 'network-directory-count';
+  resultCount.setAttribute('role', 'status');
+  resultCount.textContent = t('networkDirectoryCount').replace('{shown}', filtered.length).replace('{total}', people.length);
+  directory.append(heading, resultCount);
+
+  const scroll = document.createElement('div');
+  scroll.className = 'network-member-scroll';
+  scroll.tabIndex = 0;
+  scroll.setAttribute('role', 'region');
+  scroll.setAttribute('aria-label', t('networkDirectoryTitle'));
+  if (!filtered.length) {
+    const empty = document.createElement('p');
+    empty.className = 'network-empty';
+    empty.textContent = t('networkNoResults');
+    scroll.append(empty);
+  } else {
+    const collator = new Intl.Collator(state.lang === 'pt' ? 'pt-BR' : 'en', { sensitivity: 'base' });
+    const names = [...filtered].sort((a, b) => collator.compare(a.name, b.name));
+    const groups = new Map();
+    for (const person of names) {
+      if (!groups.has(person.institution)) groups.set(person.institution, []);
+      groups.get(person.institution).push(person);
+    }
+    for (const institution of [...groups.keys()].sort(collator.compare)) {
+      const group = document.createElement('section');
+      group.className = 'network-institution-group';
+      const label = document.createElement('h5');
+      label.textContent = institution;
+      const number = document.createElement('span');
+      number.textContent = groups.get(institution).length;
+      label.append(number);
+      const members = document.createElement('ul');
+      for (const person of groups.get(institution)) {
+        const member = document.createElement('li');
+        const name = document.createElement('span');
+        name.textContent = person.name;
+        const stateCode = document.createElement('span');
+        stateCode.className = 'network-member-state';
+        stateCode.textContent = person.state;
+        member.append(name, stateCode);
+        members.append(member);
+      }
+      group.append(label, members);
+      scroll.append(group);
+    }
+  }
+  directory.append(scroll);
+  detail.append(directory);
+}
+
+async function loadNetwork() {
+  try {
+    const response = await fetch('content/network.json', { cache: 'no-store' });
+    if (!response.ok) throw new Error(`Roster HTTP ${response.status}`);
+    const data = await response.json();
+    if (data.schemaVersion !== 1 || !Array.isArray(data.researchers) ||
+      !data.researchers.every(person => typeof person.name === 'string' &&
+        typeof person.institution === 'string' && /^[A-Z]{2}$/.test(person.state) &&
+        regionNames.some(hub => hub.id === person.hub))) throw new Error('Invalid network roster');
+    state.network = data;
+    renderNetworkStats();
+  } catch (error) {
+    console.warn('Network directory unavailable:', error);
+  } finally {
+    state.networkLoading = false;
+    renderRegions();
+  }
 }
 
 function renderNetworkMap() {
@@ -443,6 +583,8 @@ function renderNetworkMap() {
   if (!markers) return;
   const selected = networkMapRegions[state.region];
   const activeStates = new Set(selected.states);
+  const stateLabel = $('#network-map-states');
+  if (stateLabel) stateLabel.textContent = `${t('networkStateLabel')}: ${selected.states.join(' · ')}`;
   document.querySelectorAll('.home-map-state').forEach(path => {
     path.classList.toggle('is-highlighted', activeStates.has(path.dataset.uf));
   });
@@ -789,6 +931,16 @@ function initNavigation() {
 
 function initInteractions() {
   document.querySelectorAll('[data-lang]').forEach(button => button.addEventListener('click', () => setLanguage(button.dataset.lang)));
+  if ($('#network-search')) $('#network-search').addEventListener('input', event => {
+    state.networkQuery = event.target.value;
+    const query = normalize(state.networkQuery);
+    if (state.network && query) {
+      const matches = regionNames.map((hub, index) => ({ index, count: state.network.researchers.filter(person =>
+        person.hub === hub.id && normalize(`${person.name} ${person.institution} ${person.state}`).includes(query)).length }));
+      if (!matches[state.region].count) state.region = matches.find(hub => hub.count > 0)?.index ?? state.region;
+    }
+    renderRegions();
+  });
   const researchCards = document.querySelectorAll('.research-card');
   if (researchCards.length) {
     if ('IntersectionObserver' in window) {
@@ -843,4 +995,5 @@ $('#current-year').textContent = new Date().getFullYear();
 initNavigation();
 initInteractions();
 setLanguage(state.lang);
+if ($('#network-list')) loadNetwork();
 if ($('#publication-results')) loadPublications();
