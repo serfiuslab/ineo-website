@@ -24,6 +24,8 @@ const openalex = JSON.parse(fs.readFileSync(path.join(root, 'content/openalex.js
 for (const [filename, source] of Object.entries(htmlSources)) {
   assert.ok(source.startsWith('<!doctype html>'), `Missing HTML doctype in ${filename}`);
   assert.ok(source.includes('assets/ineo-logo.png'), `Missing official logo in ${filename}`);
+  const desktopNavigation = source.match(/<nav class="desktop-nav"[^>]*>([\s\S]*?)<\/nav>/)?.[1];
+  assert.ok(desktopNavigation?.includes('href="galeria.html" data-i18n="navGallery"') || desktopNavigation?.includes('href="galeria.html" aria-current="page" data-i18n="navGallery"'), `Gallery link missing from desktop navigation in ${filename}`);
   const localIds = new Set([...source.matchAll(/\bid="([^"]+)"/g)].map(item => item[1]));
   for (const [, target] of source.matchAll(/href="#([^"]+)"/g)) {
     assert.ok(localIds.has(target), `Missing anchor #${target} in ${filename}`);
