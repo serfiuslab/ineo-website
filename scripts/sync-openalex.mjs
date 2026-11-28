@@ -96,7 +96,7 @@ export function formatWork(work, researcher, { periodStart = RENEWED_INEO_START_
   };
 }
 
-export async function collectOpenAlex(researchers, { fetchImpl = fetch, apiKey = '', wait = pause, now = new Date(), log = console.log } = {}) {
+export async function collectOpenAlex(researchers, { fetchImpl = fetch, apiKey = '', wait = pause, now = new Date(), log = console.log, pendingOrcids = [] } = {}) {
   validateResearchers(researchers);
   const works = new Map();
   const resolved = [];
@@ -172,11 +172,16 @@ export async function collectOpenAlex(researchers, { fetchImpl = fetch, apiKey =
     generatedAt: now.toISOString(),
     periodStart: RENEWED_INEO_START_DATE,
     selection: 'Articles and reviews published since the renewed INEO project start (2025-05-01) by the supplied ORCID search cohort; project attribution not verified.',
+    coverage: {
+      rosterTotal: researchers.length + pendingOrcids.length,
+      queriedOrcids: researchers.length,
+      pendingOrcids: pendingOrcids.map(person => ({ name: person.name, institution: person.institution }))
+    },
     historicalTrend: {
       periodStart: HISTORICAL_TREND_START_DATE,
       total: cumulative,
       years: historicalYears,
-      selection: 'Deduplicated OpenAlex articles and reviews since 2000 authored by the current 16-profile ORCID search cohort, including work before the network existed; not verified as IMMP or INEO outputs.'
+      selection: `Deduplicated OpenAlex articles and reviews since 2000 authored by the current ${researchers.length}-profile ORCID search cohort, including work before the network existed; not verified as IMMP or INEO outputs.`
     },
     researchers: resolved,
     unresolved,
@@ -189,12 +194,15 @@ async function main() {
   const outputIndex = args.indexOf('--output');
   if (outputIndex < 0 || !args[outputIndex + 1]) throw new Error('Usage: node scripts/sync-openalex.mjs --output dist/content/openalex.json');
   const registry = JSON.parse(await fs.readFile(path.join(root, 'content/researchers.json'), 'utf8'));
-  const data = await collectOpenAlex(registry.researchers, { apiKey: process.env.OPENALEX_API_KEY ?? '' });
+  const data = await collectOpenAlex(registry.researchers, {
+    apiKey: process.env.OPENALEX_API_KEY ?? '',
+    pendingOrcids: registry.pendingOrcids ?? []
+  });
   if (!data.publications.length) throw new Error('OpenAlex returned no publications; existing deployment will be preserved');
   const destination = path.resolve(outputIndex >= 0 ? args[outputIndex + 1] : '');
   await fs.mkdir(path.dirname(destination), { recursive: true });
   await fs.writeFile(destination, `${JSON.stringify(data)}\n`, 'utf8');
-  console.log(`OpenAlex sync complete: ${data.researchers.length} profiles, ${data.unresolved.length} unresolved, ${data.publications.length} renewed-period records; ${data.historicalTrend.total} deduplicated historical-cohort records since 2000`);
+  console.log(`OpenAlex sync complete: ${data.researchers.length} ORCID profiles (${data.coverage.pendingOrcids.length} pending), ${data.unresolved.length} unresolved API profiles, ${data.publications.length} renewed-period records; ${data.historicalTrend.total} deduplicated historical-cohort records since 2000`);
 }
 
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {

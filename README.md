@@ -8,10 +8,13 @@ Prototype of the bilingual portal for the **Instituto Nacional de Eletrônica Or
 - **Science starts on the homepage:** three interactive scientific explanations, with a motion control and support for reduced-motion preferences.
 - **Bilingual by design:** Portuguese and English share the same content structure and URL. The chosen language is saved locally.
 - **Renewed research programme:** four strategic application areas (energy, health, agriculture and sustainable electronics), cross-cutting modelling/AI, seven geographic hubs and an external link to the earlier archive.
-- **OpenAlex publication discovery:** a daily refreshed catalogue of articles and reviews published **on or after May 1, 2025** by an initial, user-supplied 16-researcher ORCID cohort; automated candidates are clearly distinct from verified INEO project output.
+- **OpenAlex publication discovery:** a daily refreshed catalogue of articles and reviews published **on or after May 1, 2025** by 101 researchers with user-supplied ORCIDs; two of the 103 listed network researchers still lack a confirmed ORCID. Automated candidates are clearly distinct from verified INEO project output.
+- **Historical publication trends:** an animated, selectable annual/cumulative chart since 2000 for the same ORCID cohort, with documented IMMP/INEO transition markers. It is not a count of verified project outputs and does not expand the detailed publication catalogue.
 - **Easy team maintenance:** no frameworks, package installation, external backend or build step required for local development.
-- **Preserved institutional memory:** a bilingual history page with archival text, interactive explanations and references, plus a five-photo locally hosted gallery from the previous site.
+- **Preserved institutional memory:** a bilingual history page with archival text, interactive explanations and references, plus a 14-photo locally hosted gallery featuring the 2026 meeting, 2023 workshop and earlier source material.
 - **Annual meeting:** top navigation and a dedicated landing page linking to the 2026 Workshop proceedings on Even3; this is not a registration link.
+- **Virtual Laboratory:** a standalone bilingual educational page with four qualitative experiments that connect molecular orbitals, physics, materials and applications. Intended for curious learners, secondary-school classes and future INEO educational activities.
+- **Institutional contact:** the old INEO website's publicly listed email and YouTube channel are referenced discreetly in every page footer; other social accounts await institutional verification.
 
 ## Run locally
 
@@ -36,8 +39,29 @@ The public project URL is <https://serfiuslab.github.io/ineo-website/>. Deployme
 ## Additional pages
 
 - `historia.html`: historical account of organic electronics and the INEO network. The Portuguese and English paragraphs live in `history.js`, together with an interactive timeline and conceptual conducting-polymer illustration.
-- `galeria.html`: photographic archive with five locally hosted web-resolution captures of the public photo carousel on the earlier Google Site. `gallery.js` stores the local paths, contextual bilingual captions and lightbox interactions. Files live in `assets/gallery/`. They are preservation copies from the public site, **not original camera files**; replace them with higher-resolution approved originals when received, preserving source acknowledgement. Do not guess personal names, event dates or locations absent visible evidence.
+- **Scientific timeline maintenance:** `scientificMilestones` in `history.js` now contains 13 globally significant discoveries from 1977 to 2021. Each entry includes a year, one of seven SVG scene names (`polymer`, `solar`, `oled`, `transistor`, `print`, `flex`, `bio`), an original scholarly/institutional source URL and matched PT/EN `title`, `desc`, `why`, `impact`, `visual` fields. Add source-verified milestones in chronological order and update the expected count in `scripts/validate.mjs`. The seven schematic animations live in `historia.html` and `subpages.css`; maintain reduced-motion, mobile horizontal scroll, keyboard tab behavior and play/pause controls. The milestone library covers global organic-electronics history, **not verified INEO output**.
+- The final **INEO em Movimento** portion of `historia.html` links the old news archive, 2024 conference, workshops, short courses, innovation mentions and the institution's original video. These are historical references, not current activities or corporate endorsements. Edit the bilingual labels in `app.js`.
+- `galeria.html`: photographic archive with three supplied and cleared 2026 meeting photos, seven historical 2023 workshop photos (six retrieved from the previous site's event album), and four other old-carousel captures. `gallery.js` stores local paths, contextual bilingual captions and lightbox interactions. Files live in `assets/gallery/`. Historical images are preservation copies from the public site, **not original camera files**; replace them with higher-resolution approved originals when received, preserving source acknowledgement. Do not guess personal names, event dates or locations absent visible evidence.
 - `encontro.html`: **Encontro INEO Anual** landing page linking to the [INEO Workshop 2026 proceedings on Even3](https://www.even3.com.br/anais/workshop-do-ineo-2026/). Proceedings are not the same as future event registration; add a separate registration CTA only when officially confirmed.
+- `laboratorio.html`: interactive **Virtual Laboratory**, reachable from the homepage Research section and footer. `laboratorio.css` contains its white/blue/green responsive layout; `laboratorio.js` contains the bilingual teaching copy, control handling and illustrative models. No external APIs or libraries are required. The experiments are:
+  1. **OLED:** independent applied-voltage, emitter-color and contact-energy-alignment controls. Blue/green/red emitters use schematic photon energies inferred from their display wavelengths, while independently selected illustrative injection barriers shift the optical response curve. A comparison graph shows all three emitters and highlights the selected material, with a voltage cursor. The material and electrodes are deliberately **not** assigned real chemical or work-function values: numerical turn-on thresholds are teaching assumptions, not a universal rule such as `qV = E_photon`. Charge-injection activity can begin before modeled visible emission. At zero bias the figure shows no emission or carriers.
+  2. **Organic solar cell:** relative illumination and charge-collection controls; external-signal illustration.
+  3. **Biosensor:** target concentration and matching/nonmatching recognition; schematic molecular binding and saturating response curve in arbitrary units.
+  4. **Orbital conjugation:** adjustable sp²-chain length, projected cis/trans backbone geometry, a saturated sp³-site interruption and fragment torsion. SVG p orbitals have blue/green opposite-phase lobes, σ hybrid lobes are shown in a tetrahedral projection at the sp³ site, and highlighted paths illustrate relative π-orbital overlap. A separate cis/trans C=C substituent inset distinguishes geometry, and a qualitative π/π* diagram changes with the illustrative conjugation index. Both cis and trans can sustain conjugation: the pedagogical score never changes **solely** because the cis/trans selector is changed. A central orthogonal twist reduces overlap between fragments without deleting their internal p-orbital continuity. An sp³ interruption removes the p-orbital pathway through that site. This is not a real orbital calculation, electronic gap, absorption spectrum or device-performance model.
+  Each includes a hypothesis prompt, optional scientific explanation and reset. A user-toggle pauses animation, and the operating system's reduced-motion preference is respected. These are **not calibrated measurements, clinical diagnostics, predicted efficiencies or validated device performances**.
+
+### Guided student investigations
+
+Each of the four experiments includes a **scientist's notebook** below the challenge. A visitor can:
+
+1. Write a hypothesis before experimenting.
+2. Adjust sliders and selectors, then select **Record A**; adjust a parameter and select **Record B**. Either slot can be overwritten intentionally, and the independent snapshots preserve their original settings and model response.
+3. Read the difference between B and A, including a methodological prompt if multiple variables changed.
+4. Write a conclusion and download a `.txt` report containing the hypothesis, two scenarios, their illustrative outputs and the interpretation.
+
+Everything runs locally in the browser. **Notes are session-only and disappear if the page reloads**; students should download the report to keep it. No form submission, server storage or INEO analytics is added. The numbers are normalized qualitative-model outputs, not real OLED brightness, solar-cell efficiency, sensor diagnostic accuracy or experimental data. The mobile layout leads with controls and a sticky live-response readout, before the larger schematic view, with touch-friendly sliders and single-column notebook cards.
+
+The notebook markup is a single `<template id="lab-notebook-template">` inside `laboratorio.html`, instantiated once for each experiment by `initLabNotebooks()` in `laboratorio.js`. Add all new prompts to both `labTranslations` languages; use `data-lab-placeholder` for translated text-area placeholders. Use `node scripts/test-laboratorio.mjs` and `node scripts/validate.mjs` to check the implementation after edits.
 - `subpages.css`: styling for these editorial pages, with the shared header and logo handled by `styles.css`.
 
 The original historical text includes membership counts and references to the period ending in 2023. It is clearly marked as archival, not current. Bibliographic references are transcribed from the earlier website and may need normalization. The current institutional name is *Instituto Nacional de Eletrônica Orgânica e Sustentável*.
@@ -46,7 +70,7 @@ The header uses the original INEO logo asset without modifying the PNG. The crop
 
 ## OpenAlex automation and publication discovery
 
-Filipe supplied 16 researcher names, institutional abbreviations and ORCIDs for a first search cohort. This is **not an official, complete INEO membership roster**. They are maintained in `content/researchers.json`. To add someone, append a `name`, `institution` and valid `orcid` entry, then run the checks below.
+Filipe initially supplied 16 researchers, then expanded the search to **101 valid, unique ORCIDs** on November 28, 2026. This cohort was cross-checked against the 103-person network roster in `content/network.json`. The two remaining entries, **Helder Nunes da Cunha** and **Joao Mariz Guimaraes Neto**, are preserved in `content/researchers.json` under `pendingOrcids` and are not searched until their identities are verified. The network roster is user-supplied and awaits institutional review; the bibliography is **not proof of renewed-INEO funding or output**. To add a researcher, include their `name`, `institution`, `hub` and valid `orcid`, or place them in `pendingOrcids` if a confirmed ORCID is unavailable. Both categories must account for every person in the network roster.
 
 The GitHub Actions workflow runs `scripts/sync-openalex.mjs` **every day**, on manual dispatch and on pushes to `main`. At build time, it looks up each ORCID in OpenAlex, retrieves the full paginated list of articles and reviews associated with that ORCID, deduplicates overlapping works by DOI (or OpenAlex work ID when no DOI exists), and writes `dist/content/openalex.json`. This file, rather than a live API request from the visitor's browser, powers the static catalogue. An API error stops deployment, preserving the previously published version; the workflow logs profile-level retrieval counts and overall totals.
 
@@ -60,10 +84,13 @@ Every automated card is labeled as OpenAlex metadata, not an independently verif
 
 The repository deliberately keeps the source `content/openalex.json` as an empty preview placeholder. The actual refreshed dataset is generated into `dist/` for each successful deployment, avoiding daily auto-commits or mixing unreviewed records into curated source material.
 
+The same OpenAlex sync also retrieves historical articles and reviews from **2000-01-01** for an aggregate chart, with DOI/OpenAlex deduplication across the 101 ORCID profiles. The generated JSON contains `historicalTrend: {periodStart, total, years, selection}` and `coverage: {rosterTotal, queriedOrcids, pendingOrcids}`. Each year stores `year`, `count` and `cumulative`, including zero-count years; the current year is incomplete. The browser validates that cumulative totals equal the sum of annual counts. This historical visualization is intentionally broad and includes the selected researchers' work predating both IMMP and INEO: **do not describe it as network impact or INEO-funded output**. The main `publications` array remains limited to May 1, 2025 onward. With 101 profiles, monitor action duration and API quotas. OpenAlex currently allows about 1,000 unkeyed basic list requests per day; a free API key substantially increases the daily allowance. The GitHub Actions `OPENALEX_API_KEY` secret should be configured for reliable ongoing operation.
+
 For local automated checks (which use deterministic mock OpenAlex responses rather than network access):
 
 ```bash
 node scripts/test-openalex.mjs
+node scripts/test-laboratorio.mjs
 node scripts/validate.mjs
 ```
 
@@ -99,7 +126,7 @@ All user-facing interface copy lives in `translations.pt` and `translations.en` 
 
 Script URLs in the four HTML entrypoints have a version query string. Change the version when releasing JavaScript changes to GitHub Pages, so browsers do not reuse an older cached translation or gallery script.
 
-Long-form historical narratives are stored in matching `pt` and `en` sections inside `history.js`. Gallery archival captions likewise have PT/EN entries in `gallery.js`. Run the validation script to check page links, dictionary parity, historical sections and the five locally bundled gallery photos.
+Long-form historical narratives are stored in matching `pt` and `en` sections inside `history.js`. Gallery archival captions likewise have PT/EN entries in `gallery.js`. The Virtual Laboratory's educational text is in matching `labTranslations.pt` and `.en` inside `laboratorio.js`; when adding a model or question, update both. Run the validation script to check page links, both translation dictionaries, historical sections, and the 14 locally bundled gallery photos.
 
 ## Content status
 

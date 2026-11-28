@@ -1,22 +1,626 @@
 {
   "schemaVersion": 1,
-  "description": "Initial ORCID search cohort supplied by Filipe; not a complete or formally validated INEO membership roster.",
+  "description": "User-supplied ORCID discovery cohort cross-checked against the 103-person INEO network roster. Author matches do not establish project publication attribution.",
   "researchers": [
-    { "name": "Ángel Alberto Hidalgo", "institution": "UFPI", "orcid": "0000-0002-5905-229X" },
-    { "name": "Edson Laureto", "institution": "UEL", "orcid": "0000-0002-5526-3997" },
-    { "name": "Eduard Westphal", "institution": "UFSC", "orcid": "0000-0002-5711-5365" },
-    { "name": "Filipe Camargo Dalmatti Alves Lima", "institution": "IFSP", "orcid": "0000-0001-7062-5450" },
-    { "name": "Ivan Helmuth Bechtold", "institution": "UFSC", "orcid": "0000-0001-6393-7245" },
-    { "name": "Karen Wohnrath", "institution": "UEPG", "orcid": "0000-0002-3606-9275" },
-    { "name": "Laura Oliveira Péres", "institution": "UNIFESP", "orcid": "0000-0003-2513-0592" },
-    { "name": "Lucas Fugikawa-Santos", "institution": "UNESP", "orcid": "0000-0001-7376-2717" },
-    { "name": "Marco Cremona", "institution": "PUC-Rio", "orcid": "0000-0003-1306-4639" },
-    { "name": "Marília Junqueira Caldas", "institution": "USP", "orcid": "0000-0001-9191-9642" },
-    { "name": "Marystela Ferreira", "institution": "UFSCar", "orcid": "0000-0002-9459-8167" },
-    { "name": "Melissa Fabíola Siqueira", "institution": "UFOP", "orcid": "0000-0002-0277-0418" },
-    { "name": "Osvaldo Novais de Oliveira Júnior", "institution": "USP", "orcid": "0000-0002-5399-5860" },
-    { "name": "Priscila Alessio Constantino", "institution": "UNESP", "orcid": "0000-0002-1345-0540" },
-    { "name": "Roberto Mendonça Faria", "institution": "USP", "orcid": "0000-0002-0088-442X" },
-    { "name": "Roselena Faez", "institution": "UFSCar", "orcid": "0000-0003-1263-7837" }
+    {
+      "name": "Ana Flávia Nogueira",
+      "institution": "UNICAMP",
+      "hub": "campinas",
+      "orcid": "0000-0002-0838-7962"
+    },
+    {
+      "name": "Antonio Riul Jr",
+      "institution": "UNICAMP",
+      "hub": "campinas",
+      "orcid": "0000-0002-9760-1851"
+    },
+    {
+      "name": "Douglas Soares Galvão",
+      "institution": "UNICAMP",
+      "hub": "campinas",
+      "orcid": "0000-0003-0145-8358"
+    },
+    {
+      "name": "Jilian Nei de Freitas",
+      "institution": "CTI",
+      "hub": "campinas",
+      "orcid": "0000-0002-6446-1127"
+    },
+    {
+      "name": "Marystela Ferreira",
+      "institution": "UFSCar",
+      "hub": "campinas",
+      "orcid": "0000-0002-9459-8167"
+    },
+    {
+      "name": "Rafael Furlan de Oliveira",
+      "institution": "LNNano/CNPEM",
+      "hub": "campinas",
+      "orcid": "0000-0001-8980-3587"
+    },
+    {
+      "name": "Raquel Aparecida Domingues",
+      "institution": "UNIFESP",
+      "hub": "campinas",
+      "orcid": "0000-0001-7639-3304"
+    },
+    {
+      "name": "Roselena Faez",
+      "institution": "UFSCar",
+      "hub": "campinas",
+      "orcid": "0000-0003-1263-7837"
+    },
+    {
+      "name": "Alexandre de Castro Maciel",
+      "institution": "UFPI",
+      "hub": "north",
+      "orcid": "0000-0003-2622-7919"
+    },
+    {
+      "name": "Alexsandro Silvestre da Rocha",
+      "institution": "UFNT",
+      "hub": "north",
+      "orcid": "0000-0002-9469-6082"
+    },
+    {
+      "name": "Ángel Alberto Hidalgo",
+      "institution": "UFPI",
+      "hub": "north",
+      "orcid": "0000-0002-5905-229X"
+    },
+    {
+      "name": "Cleânio da Luz Lima",
+      "institution": "UFPI",
+      "hub": "north",
+      "orcid": "0000-0003-3958-7008"
+    },
+    {
+      "name": "Daniel Roger Bezerra Amorim",
+      "institution": "UFPI",
+      "hub": "north",
+      "orcid": "0000-0002-2682-357X"
+    },
+    {
+      "name": "Danilo da Silva Olivier",
+      "institution": "UFNT",
+      "hub": "north",
+      "orcid": "0000-0003-1269-3783"
+    },
+    {
+      "name": "Eralci Moreira Terézio",
+      "institution": "UFMT",
+      "hub": "north",
+      "orcid": "0000-0003-3974-849X"
+    },
+    {
+      "name": "Liliana Yolanda Ancalla Dávila",
+      "institution": "UFNT",
+      "hub": "north",
+      "orcid": "0000-0002-4008-2050"
+    },
+    {
+      "name": "Luiza Amim Mercante",
+      "institution": "UFBA",
+      "hub": "north",
+      "orcid": "0000-0003-4206-6545"
+    },
+    {
+      "name": "Maria Leticia Vega",
+      "institution": "UFPI",
+      "hub": "north",
+      "orcid": "0000-0003-2517-8465"
+    },
+    {
+      "name": "Nilo Mauricio Sotomayor Choque",
+      "institution": "UFNT",
+      "hub": "north",
+      "orcid": "0000-0002-8952-1907"
+    },
+    {
+      "name": "Regina Lélis de Sousa",
+      "institution": "UFNT",
+      "hub": "north",
+      "orcid": "0000-0002-7145-5147"
+    },
+    {
+      "name": "Romildo Jerônimo Ramos",
+      "institution": "UFMT",
+      "hub": "north",
+      "orcid": "0000-0002-0282-5415"
+    },
+    {
+      "name": "Andreia Gerniski Macedo",
+      "institution": "UTFPR",
+      "hub": "parana",
+      "orcid": "0000-0002-3114-9954"
+    },
+    {
+      "name": "Christiana Andrade Pessôa",
+      "institution": "UEPG",
+      "hub": "parana",
+      "orcid": "0000-0001-8973-5908"
+    },
+    {
+      "name": "Douglas José Coutinho",
+      "institution": "UTFPR",
+      "hub": "parana",
+      "orcid": "0000-0002-9924-7817"
+    },
+    {
+      "name": "Edson Laureto",
+      "institution": "UEL",
+      "hub": "parana",
+      "orcid": "0000-0002-5526-3997"
+    },
+    {
+      "name": "Ernesto Osvaldo Wrasse",
+      "institution": "UTFPR",
+      "hub": "parana",
+      "orcid": "0000-0002-8919-2242"
+    },
+    {
+      "name": "Jarem Raul Garcia",
+      "institution": "UEPG",
+      "hub": "parana",
+      "orcid": "0000-0001-9409-288X"
+    },
+    {
+      "name": "Jeferson Ferreira de Deus",
+      "institution": "UTFPR",
+      "hub": "parana",
+      "orcid": "0000-0001-5108-3430"
+    },
+    {
+      "name": "João Batista Floriano",
+      "institution": "UTFPR",
+      "hub": "parana",
+      "orcid": "0000-0002-1799-9717"
+    },
+    {
+      "name": "Karen Wohnrath",
+      "institution": "UEPG",
+      "hub": "parana",
+      "orcid": "0000-0002-3606-9275"
+    },
+    {
+      "name": "Leni Ackcelrud",
+      "institution": "UFPR",
+      "hub": "parana",
+      "orcid": "0000-0003-2498-1678"
+    },
+    {
+      "name": "Marco Aurélio Toledo da Silva",
+      "institution": "UTFPR",
+      "hub": "parana",
+      "orcid": "0000-0003-2675-7151"
+    },
+    {
+      "name": "Marcos Brown Gonçalves",
+      "institution": "UTFPR",
+      "hub": "parana",
+      "orcid": "0000-0002-8198-371X"
+    },
+    {
+      "name": "Paula Cristina Rodrigues",
+      "institution": "UTFPR",
+      "hub": "parana",
+      "orcid": "0000-0002-9712-6149"
+    },
+    {
+      "name": "Sidney Alves Lourenço",
+      "institution": "UTFPR",
+      "hub": "parana",
+      "orcid": "0000-0002-0414-6782"
+    },
+    {
+      "name": "Augusto Batagin Neto",
+      "institution": "UNESP",
+      "hub": "prudente",
+      "orcid": "0000-0003-4609-9002"
+    },
+    {
+      "name": "Carlos JosÉ Leopoldo Constantino",
+      "institution": "UNESP",
+      "hub": "prudente",
+      "orcid": "0000-0002-5921-3161"
+    },
+    {
+      "name": "Cibely da Silva Martin Sonvesso",
+      "institution": "UNESP",
+      "hub": "prudente",
+      "orcid": "0000-0001-5634-525X"
+    },
+    {
+      "name": "Clarissa de Almeida Olivati",
+      "institution": "UNESP",
+      "hub": "prudente",
+      "orcid": "0000-0002-0114-6795"
+    },
+    {
+      "name": "Deuber Lincon da Silva Agostini",
+      "institution": "UNESP",
+      "hub": "prudente",
+      "orcid": "0000-0001-5314-4065"
+    },
+    {
+      "name": "Fernando Rogério de Paula",
+      "institution": "UNESP",
+      "hub": "prudente",
+      "orcid": "0000-0003-3909-9725"
+    },
+    {
+      "name": "Luiz Carlos da Silva Filho",
+      "institution": "UNESP",
+      "hub": "prudente",
+      "orcid": "0000-0001-6674-2160"
+    },
+    {
+      "name": "Neri Alves",
+      "institution": "UNESP",
+      "hub": "prudente",
+      "orcid": "0000-0001-8001-301X"
+    },
+    {
+      "name": "Pedro Henrique Benites Aoki",
+      "institution": "UNESP",
+      "hub": "prudente",
+      "orcid": "0000-0003-4701-6408"
+    },
+    {
+      "name": "Priscila Alessio Constantino",
+      "institution": "UNESP",
+      "hub": "prudente",
+      "orcid": "0000-0002-1345-0540"
+    },
+    {
+      "name": "Sabrina Aléssio Camacho",
+      "institution": "UNESP",
+      "hub": "prudente",
+      "orcid": "0000-0002-6590-759X"
+    },
+    {
+      "name": "Wallance Moreira Pazin",
+      "institution": "UNESP",
+      "hub": "prudente",
+      "orcid": "0000-0002-2157-5933"
+    },
+    {
+      "name": "Alexandre Marletta",
+      "institution": "UFU",
+      "hub": "rio-minas",
+      "orcid": "0000-0003-1297-6839"
+    },
+    {
+      "name": "Cristiano Legnani",
+      "institution": "UFJF",
+      "hub": "rio-minas",
+      "orcid": "0000-0002-5234-5487"
+    },
+    {
+      "name": "Elidia Maria Guerra",
+      "institution": "UFSJ",
+      "hub": "rio-minas",
+      "orcid": "0000-0001-8824-9705"
+    },
+    {
+      "name": "Jones Limberger",
+      "institution": "PUC-Rio",
+      "hub": "rio-minas",
+      "orcid": "0000-0002-3361-010X"
+    },
+    {
+      "name": "Marco Cremona",
+      "institution": "PUC-Rio",
+      "hub": "rio-minas",
+      "orcid": "0000-0003-1306-4639"
+    },
+    {
+      "name": "Melissa Fabíola Siqueira Savedra",
+      "institution": "UFOP",
+      "hub": "rio-minas",
+      "orcid": "0000-0002-0277-0418"
+    },
+    {
+      "name": "Renan Lira de Farias",
+      "institution": "PUC-Rio",
+      "hub": "rio-minas",
+      "orcid": "0000-0001-9354-280X"
+    },
+    {
+      "name": "Ricardo Queiroz Aucelio",
+      "institution": "PUC-Rio",
+      "hub": "rio-minas",
+      "orcid": "0000-0002-2476-9936"
+    },
+    {
+      "name": "Rodrigo Fernando Bianchi",
+      "institution": "UFOP",
+      "hub": "rio-minas",
+      "orcid": "0000-0002-0345-2788"
+    },
+    {
+      "name": "Silésia de Fátima Curcino da Silva",
+      "institution": "UFLA",
+      "hub": "rio-minas",
+      "orcid": "0000-0002-3454-4108"
+    },
+    {
+      "name": "Tommaso Del Rosso",
+      "institution": "PUC-Rio",
+      "hub": "rio-minas",
+      "orcid": "0000-0002-0600-4139"
+    },
+    {
+      "name": "Welber Gianini Quirino",
+      "institution": "UFJF",
+      "hub": "rio-minas",
+      "orcid": "0000-0001-6294-5382"
+    },
+    {
+      "name": "Bruna Bueno Postacchini",
+      "institution": "UFOP",
+      "hub": "santa-catarina",
+      "orcid": "0000-0002-4606-8604"
+    },
+    {
+      "name": "Eduard Westphal",
+      "institution": "UFSC",
+      "hub": "santa-catarina",
+      "orcid": "0000-0002-5711-5365"
+    },
+    {
+      "name": "Éverton Fabian Jasinski",
+      "institution": "UFSC",
+      "hub": "santa-catarina",
+      "orcid": "0009-0008-7208-4326"
+    },
+    {
+      "name": "Françoise Toledo Reis",
+      "institution": "UFSC",
+      "hub": "santa-catarina",
+      "orcid": "0000-0002-0231-7541"
+    },
+    {
+      "name": "Ivan Helmuth Bechtold",
+      "institution": "UFSC",
+      "hub": "santa-catarina",
+      "orcid": "0000-0001-6393-7245"
+    },
+    {
+      "name": "Juliana Eccher",
+      "institution": "UFSC",
+      "hub": "santa-catarina",
+      "orcid": "0000-0002-1878-4451"
+    },
+    {
+      "name": "Leonardo Negri Furini",
+      "institution": "UFSC",
+      "hub": "santa-catarina",
+      "orcid": "0000-0002-8270-1227"
+    },
+    {
+      "name": "Maria Luisa Sartorelli",
+      "institution": "UFSC",
+      "hub": "santa-catarina",
+      "orcid": "0000-0002-2726-3631"
+    },
+    {
+      "name": "Marta Elisa Rosso Dotto",
+      "institution": "UFSC",
+      "hub": "santa-catarina",
+      "orcid": "0000-0001-9605-8087"
+    },
+    {
+      "name": "Thiago Cazati",
+      "institution": "UFOP",
+      "hub": "santa-catarina",
+      "orcid": "0000-0002-3769-9658"
+    },
+    {
+      "name": "Carlos César Bof Bufon",
+      "institution": "UNESP",
+      "hub": "sao-carlos",
+      "orcid": "0000-0002-1493-8118"
+    },
+    {
+      "name": "Daniel Souza Corrêa",
+      "institution": "Embrapa",
+      "hub": "sao-carlos",
+      "orcid": "0000-0002-5592-0627"
+    },
+    {
+      "name": "Debora Goncalves",
+      "institution": "USP",
+      "hub": "sao-carlos",
+      "orcid": "0000-0001-5704-2090"
+    },
+    {
+      "name": "Florian Steffen Günther",
+      "institution": "UNESP",
+      "hub": "sao-carlos",
+      "orcid": "0000-0001-5002-4172"
+    },
+    {
+      "name": "Frank nelson crespilho",
+      "institution": "USP",
+      "hub": "sao-carlos",
+      "orcid": "0000-0003-4830-652X"
+    },
+    {
+      "name": "Giovani Fornereto Gozzi",
+      "institution": "UNESP",
+      "hub": "sao-carlos",
+      "orcid": "0000-0001-8873-2086"
+    },
+    {
+      "name": "Gregório Couto Faria",
+      "institution": "USP",
+      "hub": "sao-carlos",
+      "orcid": "0000-0001-6138-8473"
+    },
+    {
+      "name": "Lucas Correia Ribas",
+      "institution": "UNESP",
+      "hub": "sao-carlos",
+      "orcid": "0000-0003-2490-180X"
+    },
+    {
+      "name": "Lucas Fugikawa Santos",
+      "institution": "UNESP",
+      "hub": "sao-carlos",
+      "orcid": "0000-0001-7376-2717"
+    },
+    {
+      "name": "Luiz Henrique Capparelli Mattoso",
+      "institution": "Embrapa",
+      "hub": "sao-carlos",
+      "orcid": "0000-0001-7586-1014"
+    },
+    {
+      "name": "Maria Cristina Ferreira de Oliveira",
+      "institution": "USP",
+      "hub": "sao-carlos",
+      "orcid": "0000-0002-4729-5104"
+    },
+    {
+      "name": "Odemir Martinez Bruno",
+      "institution": "USP",
+      "hub": "sao-carlos",
+      "orcid": "0000-0002-2945-1556"
+    },
+    {
+      "name": "Osvaldo Novais de Oliveira Jr",
+      "institution": "USP",
+      "hub": "sao-carlos",
+      "orcid": "0000-0002-5399-5860"
+    },
+    {
+      "name": "Paulo Miranda",
+      "institution": "USP",
+      "hub": "sao-carlos",
+      "orcid": "0000-0002-2890-0268"
+    },
+    {
+      "name": "Rafael Jesus Gonçalves Rubira",
+      "institution": "UNESP",
+      "hub": "sao-carlos",
+      "orcid": "0000-0003-0507-8678"
+    },
+    {
+      "name": "Roberto Mendonça Faria",
+      "institution": "UTFPR",
+      "hub": "sao-carlos",
+      "orcid": "0000-0002-0088-442X"
+    },
+    {
+      "name": "YvoneYvonne Primerano Mascarenhas",
+      "institution": "USP",
+      "hub": "sao-carlos",
+      "orcid": "0000-0003-1918-114X"
+    },
+    {
+      "name": "Celso Molina",
+      "institution": "UNIFESP",
+      "hub": "sao-paulo",
+      "orcid": "0000-0003-0465-555X"
+    },
+    {
+      "name": "Diogo Silva Pellosi",
+      "institution": "UFPR",
+      "hub": "sao-paulo",
+      "orcid": "0000-0002-6835-0600"
+    },
+    {
+      "name": "Fernanda Ferraz Camilo",
+      "institution": "UNIFESP",
+      "hub": "sao-paulo",
+      "orcid": "0000-0002-2988-1409"
+    },
+    {
+      "name": "Filipe Camargo Dalmatti Alves Lima",
+      "institution": "IFSP",
+      "hub": "sao-paulo",
+      "orcid": "0000-0001-7062-5450"
+    },
+    {
+      "name": "Helena Maria Petrilli",
+      "institution": "USP",
+      "hub": "sao-paulo",
+      "orcid": "0000-0002-7275-3357"
+    },
+    {
+      "name": "José Roberto Siqueira Junior",
+      "institution": "UFTM",
+      "hub": "sao-paulo",
+      "orcid": "0000-0001-9121-3076"
+    },
+    {
+      "name": "Laura Oliveira Péres Philadelphi",
+      "institution": "UNIFESP",
+      "hub": "sao-paulo",
+      "orcid": "0000-0003-2513-0592"
+    },
+    {
+      "name": "Leonardo José Amaral de Siqueira",
+      "institution": "UNIFESP",
+      "hub": "sao-paulo",
+      "orcid": "0000-0002-1187-6441"
+    },
+    {
+      "name": "Luciano Caseli",
+      "institution": "UNIFESP",
+      "hub": "sao-paulo",
+      "orcid": "0000-0002-1177-8454"
+    },
+    {
+      "name": "Lucinéia Ferreira Ceridorio",
+      "institution": "UNIFESP",
+      "hub": "sao-paulo",
+      "orcid": "0000-0001-7211-4371"
+    },
+    {
+      "name": "Maria Cecília Barbosa da Silveira Salvadori",
+      "institution": "USP",
+      "hub": "sao-paulo",
+      "orcid": "0000-0002-2372-1746"
+    },
+    {
+      "name": "Marilia Junqueira Caldas",
+      "institution": "USP",
+      "hub": "sao-paulo",
+      "orcid": "0000-0001-9191-9642"
+    },
+    {
+      "name": "Rodrigo Michelin Iost",
+      "institution": "USP",
+      "hub": "sao-paulo",
+      "orcid": "0000-0003-2099-5052"
+    },
+    {
+      "name": "Tereza da Silva Martins",
+      "institution": "UNIFESP",
+      "hub": "sao-paulo",
+      "orcid": "0000-0002-7062-5669"
+    },
+    {
+      "name": "Vera Regina Leopoldo Constantino",
+      "institution": "USP",
+      "hub": "sao-paulo",
+      "orcid": "0000-0001-9276-7329"
+    }
+  ],
+  "pendingOrcids": [
+    {
+      "name": "Helder Nunes da Cunha",
+      "institution": "UFPI",
+      "hub": "north",
+      "reason": "ORCID not located"
+    },
+    {
+      "name": "Joao Mariz Guimaraes Neto",
+      "institution": "UFPI",
+      "hub": "north",
+      "reason": "ORCID not located"
+    }
   ]
 }

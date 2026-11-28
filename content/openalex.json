@@ -4,6 +4,7 @@
   "generatedAt": null,
   "periodStart": "2025-05-01",
   "selection": "Articles and reviews published since the renewed INEO project start on 2025-05-01 by the specified ORCID search cohort; project attribution not verified.",
+  "coverage": { "rosterTotal": 103, "queriedOrcids": 101, "pendingOrcids": [ { "name": "Helder Nunes da Cunha", "institution": "UFPI" }, { "name": "Joao Mariz Guimaraes Neto", "institution": "UFPI" } ] },
   "historicalTrend": { "periodStart": "2000-01-01", "total": 0, "years": [], "selection": "Historical researcher-cohort trend; not verified as IMMP or INEO outputs." },
   "researchers": [],
   "unresolved": [],

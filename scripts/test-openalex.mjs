@@ -5,8 +5,18 @@ import { collectOpenAlex, formatWork, isValidOrcid, HISTORICAL_TREND_START_DATE,
 
 const root = path.resolve(import.meta.dirname, '..');
 const registry = JSON.parse(fs.readFileSync(path.join(root, 'content/researchers.json'), 'utf8'));
+const network = JSON.parse(fs.readFileSync(path.join(root, 'content/network.json'), 'utf8'));
 validateResearchers(registry.researchers);
-assert.equal(registry.researchers.length, 16);
+assert.equal(registry.researchers.length, 101);
+assert.equal(registry.pendingOrcids.length, 2);
+assert.equal(registry.researchers.length + registry.pendingOrcids.length, network.researchers.length);
+const researcherKey = person => [person.name.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase(), person.institution, person.hub].join('|');
+assert.deepEqual(
+  [...registry.researchers, ...registry.pendingOrcids].map(researcherKey).sort(),
+  network.researchers.map(researcherKey).sort(),
+  'Every network researcher must belong to the OpenAlex cohort or the pending-ORCID list'
+);
+assert.deepEqual(registry.pendingOrcids.map(person => person.name), ['Helder Nunes da Cunha', 'Joao Mariz Guimaraes Neto']);
 assert.ok(!isValidOrcid('0000-0000-0000-0000'));
 
 const [one, two] = registry.researchers;
@@ -61,11 +71,14 @@ const fetchImpl = async url => {
 };
 
 const result = await collectOpenAlex([one, two], {
-  fetchImpl, wait: async () => {}, now: new Date('2026-11-27T12:00:00Z'), log: () => {}
+  fetchImpl, wait: async () => {}, now: new Date('2026-11-27T12:00:00Z'), log: () => {}, pendingOrcids: registry.pendingOrcids
 });
 assert.ok(retried, 'HTTP 429 recovery was not exercised');
 assert.ok(requestedSecondPage, 'Basic page-based pagination was not exercised');
 assert.equal(result.researchers.length, 2);
+assert.equal(result.coverage.rosterTotal, 4);
+assert.equal(result.coverage.queriedOrcids, 2);
+assert.deepEqual(result.coverage.pendingOrcids.map(person => person.name), ['Helder Nunes da Cunha', 'Joao Mariz Guimaraes Neto']);
 assert.equal(result.publications.length, 101, 'Duplicate DOI and pre-start works must be excluded');
 assert.equal(result.publications[0].year, 2026);
 assert.equal(result.publications.at(-1).year, 2025);
@@ -82,4 +95,4 @@ assert.equal(result.historicalTrend.years.find(item => item.year === 2025).count
 assert.equal(result.historicalTrend.years.at(-1).count, 100, 'Duplicate works across researchers count once');
 assert.equal(result.historicalTrend.total, 105, 'Historical total includes all unique post-2000 records, not the 2025 catalogue alone');
 
-console.log(`OpenAlex sync tests passed: ${registry.researchers.length} valid ORCIDs, dual historical/catalogue cutoffs, retries, pagination, annual cumulative totals and DOI deduplication.`);
+console.log(`OpenAlex sync tests passed: ${registry.researchers.length} valid ORCIDs, ${registry.pendingOrcids.length} pending, network-roster alignment, dual cutoffs, retries, pagination, annual totals and DOI deduplication.`);

@@ -43,10 +43,17 @@ assert.ok(laboratoryCss.includes('@media (prefers-reduced-motion: reduce)'), 'Re
 assert.ok(fs.existsSync(path.join(root, 'assets/ineo-logo.png')), 'Official logo is missing');
 assert.ok(Array.isArray(publications.publications), 'Invalid publications file');
 assert.equal(researchers.schemaVersion, 1, 'Unknown researcher registry version');
-assert.equal(researchers.researchers.length, 16, 'Expected 16 initial ORCID search profiles');
-assert.equal(new Set(researchers.researchers.map(person => person.orcid)).size, 16, 'Repeated researcher ORCIDs');
+assert.equal(researchers.researchers.length, 101, 'Expected 101 supplied ORCID search profiles');
+assert.equal(researchers.pendingOrcids?.length, 2, 'Expected two network researchers without a located ORCID');
+assert.equal(new Set(researchers.researchers.map(person => person.orcid)).size, 101, 'Repeated researcher ORCIDs');
 assert.equal(network.schemaVersion, 1, 'Unknown network directory schema');
 assert.equal(network.researchers.length, 103, 'Expected the 103 researcher records supplied for the network map');
+const rosterIdentity = person => [person.name.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase(), person.institution, person.hub].join('|');
+assert.deepEqual(
+  [...researchers.researchers, ...researchers.pendingOrcids].map(rosterIdentity).sort(),
+  network.researchers.map(rosterIdentity).sort(),
+  'The ORCID registry and pending names must cover all 103 network members'
+);
 const hubIds = ['campinas', 'north', 'parana', 'prudente', 'rio-minas', 'sao-carlos', 'santa-catarina', 'sao-paulo'];
 const hubCounts = [8, 15, 14, 12, 12, 17, 10, 15];
 for (const [index, hub] of hubIds.entries()) {
@@ -166,4 +173,4 @@ for (const item of publications.publications) {
   assert.ok(Number.isInteger(item.year), 'Every publication needs an integer year');
 }
 
-console.log(`INEO validation passed: ${htmlFiles.length} pages, ${pt.length} bilingual strings, ${ids.size} homepage IDs, ${galleryPhotos.length} gallery photographs, ${network.researchers.length} network members in ${hubIds.length} hubs, ${researchers.researchers.length} unchanged OpenAlex search profiles, ${publications.publications.length} curated records.`);
+console.log(`INEO validation passed: ${htmlFiles.length} pages, ${pt.length} bilingual strings, ${ids.size} homepage IDs, ${galleryPhotos.length} gallery photographs, ${network.researchers.length} network members in ${hubIds.length} hubs, ${researchers.researchers.length} OpenAlex ORCID profiles and ${researchers.pendingOrcids.length} pending, ${publications.publications.length} curated records.`);
