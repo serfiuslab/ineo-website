@@ -73,6 +73,11 @@ assert.deepEqual(labPt, labEn, 'Virtual Laboratory PT/EN translation keys differ
 const labKeys = new Set([...htmlSources['laboratorio.html'].matchAll(/data-lab(?:-html|-aria)?="([^"]+)"/g)].map(item => item[1]));
 for (const key of labKeys) assert.ok(labPt.includes(key), `Missing Virtual Laboratory translation for ${key}`);
 assert.ok(html.includes('href="laboratorio.html"'), 'Virtual Laboratory should be reachable from the homepage');
+assert.equal((html.match(/<article class="research-card research-card--/g) ?? []).length, 4, 'Expected four renewed INEO research areas');
+assert.equal((html.match(/<figure class="research-visual research-visual--/g) ?? []).length, 4, 'Every research area needs its conceptual figure');
+assert.equal((html.match(/<details class="research-more">/g) ?? []).length, 4, 'Every research area needs a scientific explanation');
+assert.ok(html.includes('data-i18n="researchFigureNote"'), 'Schematic research figures need a visible disclaimer');
+assert.ok(css.includes('.research-card.is-visible') && js.includes('researchObserver.observe(card)'), 'Research animations must be viewport-aware');
 assert.ok(htmlSources['laboratorio.html'].includes('id="sensor-plot-point"'), 'Sensor response visualization missing');
 assert.ok(htmlSources['laboratorio.html'].includes('id="lab-notebook-template"'), 'Guided student notebook template missing');
 assert.ok(htmlSources['laboratorio.html'].includes('id="conjugacao"') && htmlSources['laboratorio.html'].includes('href="#conjugacao"'), 'Conjugation experiment must be discoverable in the Virtual Lab');

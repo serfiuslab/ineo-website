@@ -32,15 +32,29 @@ const translations = {
     quickGovernance: 'História do INEO', quickGovernanceDesc: 'Da eletrônica orgânica à rede nacional',
     researchKicker: 'NOSSAS FRENTES DE PESQUISA', researchTitle: 'Da matéria fundamental <em>ao mundo real.</em>',
     researchLead: 'O novo projeto organiza suas aplicações em quatro eixos estratégicos. Todos combinam ciência fundamental, desenvolvimento de materiais e avaliação de seu impacto.',
-    research1Category: 'ENERGIA RENOVÁVEL', research1Title: 'Conversão e armazenamento', research1Desc: 'Pesquisa em células solares orgânicas, baterias leves e flexíveis e supercapacitores para investigar novas soluções de conversão e armazenamento de energia.',
-    research2Category: 'SAÚDE', research2Title: 'Biossensores e diagnóstico', research2Desc: 'Desenvolvimento de biossensores portáteis e eletrônica vestível para detecção e monitoramento de marcadores de interesse em saúde humana e animal.',
-    research3Category: 'AGRICULTURA', research3Title: 'Sensoriamento ambiental', research3Desc: 'Sensores para acompanhar solo, água e condições ambientais, com potencial para apoiar a agricultura de precisão e o uso responsável dos recursos naturais.',
-    research4Category: 'ELETRÔNICA SUSTENTÁVEL', research4Title: 'Dispositivos e ciclo de vida', research4Desc: 'Estudo de dispositivos impressos e flexíveis, materiais renováveis, rotas de síntese mais verdes e alternativas biodegradáveis ou recicláveis.',
+    research1Category: 'ENERGIA RENOVÁVEL', research1Title: 'Conversão e armazenamento', research1Desc: 'Como transformar luz em eletricidade e armazená-la em dispositivos mais leves? A rede investiga células solares orgânicas (OPV), baterias flexíveis e supercapacitores, relacionando materiais, interfaces e arquitetura ao funcionamento.',
+    research2Category: 'SAÚDE', research2Title: 'Biossensores e diagnóstico', research2Desc: 'Como identificar um sinal biológico com um dispositivo portátil? O projeto explora superfícies sensíveis, transdução elétrica e eletrônica vestível para detecção e acompanhamento de marcadores de interesse humano e animal.',
+    research3Category: 'AGRICULTURA', research3Title: 'Sensoriamento ambiental', research3Desc: 'Que informações podemos obter diretamente do solo e da água? A proposta investiga sensores de parâmetros ambientais e interfaces com o meio real para apoiar decisões em agricultura de precisão e gestão dos recursos naturais.',
+    research4Category: 'ELETRÔNICA SUSTENTÁVEL', research4Title: 'Dispositivos e ciclo de vida', research4Desc: 'Ser orgânico não significa, por si só, ser sustentável. O projeto avalia materiais renováveis, rotas de síntese menos impactantes, dispositivos impressos e flexíveis e alternativas de reuso, biodegradação ou reciclagem.',
     tagBatteries: 'Baterias', tagStorage: 'Armazenamento', tagBiosensors: 'Biossensores', tagWearables: 'Vestíveis',
-    tagSensors: 'Sensores', tagMonitoring: 'Monitoramento', tagCircular: 'Circularidade',
+    tagSensors: 'Sensores', tagMonitoring: 'Monitoramento', tagCircular: 'Circularidade', tagInterfaces: 'Interfaces', tagSoilWater: 'Solo e água',
+    researchExplore: 'O que estamos investigando?', researchQuestion: 'QUESTÃO CENTRAL', researchApproach: 'CAMINHOS DE PESQUISA',
+    research1Figure: 'Esquema conceitual de conversão fotovoltaica e armazenamento de energia', research1Visual: 'Luz → separação de cargas → armazenamento',
+    research1Question: 'Como a estrutura molecular, a morfologia dos filmes e as interfaces influenciam a conversão da luz e o transporte de cargas?',
+    research1Approach: 'Síntese e caracterização de materiais ativos, estudo de dispositivos fotovoltaicos e investigação de componentes para armazenamento eletroquímico flexível.',
+    research2Figure: 'Esquema de reconhecimento molecular em biossensor e resposta elétrica', research2Visual: 'Reconhecimento molecular → sinal mensurável',
+    research2Question: 'Como tornar a interação entre um marcador biológico e uma superfície sensora detectável, seletiva e reprodutível?',
+    research2Approach: 'Filmes finos e interfaces biofuncionais, leitura de sinais e integração de sensores a plataformas portáteis ou vestíveis.',
+    research3Figure: 'Esquema de sensor no solo com umidade e monitoramento de sinal', research3Visual: 'Ambiente → sensor → dado para análise',
+    research3Question: 'Como materiais orgânicos funcionam como interfaces sensíveis a variações físico-químicas no ambiente?',
+    research3Approach: 'Caracterização da resposta de sensores, estudo da estabilidade em condições de uso e análise de sinais para monitorar solo, água e ambiente.',
+    research4Figure: 'Esquema das etapas de material, fabricação, uso e avaliação de fim de vida', research4Visual: 'Material → fabricação → uso → fim de vida',
+    research4Question: 'Como reduzir impactos na obtenção dos materiais, na fabricação e no descarte sem perder de vista o desempenho?',
+    research4Approach: 'Eletrônica impressa, OLEDs e transistores orgânicos (OFETs), novas rotas de processamento e análise de alternativas para o fim de vida dos dispositivos.',
+    researchFigureNote: 'Animações conceituais e simplificadas: não representam medições, protótipos específicos nem desempenho já obtido pela rede.',
     researchCrosscutting: 'Esses quatro eixos são conectados por síntese e caracterização de materiais, modelagem teórica, inteligência artificial e engenharia de dispositivos.',
     researchSource: 'Conteúdo adaptado da proposta contemplada do novo INEO (Chamada INCT 2024). Metas de pesquisa não representam resultados já alcançados.',
-    researchLabKicker: 'INVESTIGUE VOCÊ MESMO', researchLabTitle: 'Laboratório Virtual INEO', researchLabDesc: 'Acenda um OLED, transforme luz em sinal elétrico e explore um biossensor. Três experimentos interativos com desafios para estudantes, professores e curiosos.', researchLabCta: 'Abrir o laboratório virtual',
+    researchLabKicker: 'INVESTIGUE VOCÊ MESMO', researchLabTitle: 'Laboratório Virtual INEO', researchLabDesc: 'Acenda um OLED, transforme luz em sinal elétrico, explore um biossensor e investigue a conjugação molecular. Quatro experimentos interativos com desafios para estudantes, professores e curiosos.', researchLabCta: 'Abrir o laboratório virtual',
     discoveryKicker: 'CIÊNCIA PARA EXPLORAR', discoveryTitle: 'E se você pudesse <em>enxergar a eletrônica?</em>',
     discoveryLead: 'Uma trilha de descoberta sobre como moléculas, propriedades eletrônicas e arquitetura de dispositivos se relacionam.',
     discover1Title: 'A molécula', discover1Desc: 'Por que a estrutura importa?',
@@ -165,15 +179,29 @@ const translations = {
     quickGovernance: 'INEO history', quickGovernanceDesc: 'From organic electronics to a national network',
     researchKicker: 'OUR RESEARCH AREAS', researchTitle: 'From fundamental science <em>to the real world.</em>',
     researchLead: 'The renewed project focuses its applications on four strategic areas. Each brings together fundamental science, materials development and impact assessment.',
-    research1Category: 'RENEWABLE ENERGY', research1Title: 'Conversion and storage', research1Desc: 'Research on organic solar cells, lightweight and flexible batteries, and supercapacitors to explore new approaches to energy conversion and storage.',
-    research2Category: 'HEALTH', research2Title: 'Biosensors and diagnostics', research2Desc: 'Development of portable biosensors and wearable electronics to detect and monitor markers relevant to human and animal health.',
-    research3Category: 'AGRICULTURE', research3Title: 'Environmental sensing', research3Desc: 'Sensors to monitor soil, water and environmental conditions, with potential applications in precision agriculture and responsible resource use.',
-    research4Category: 'SUSTAINABLE ELECTRONICS', research4Title: 'Devices and life cycle', research4Desc: 'Research on printed and flexible devices, renewable materials, greener synthesis routes and biodegradable or recyclable alternatives.',
+    research1Category: 'RENEWABLE ENERGY', research1Title: 'Conversion and storage', research1Desc: 'How can light be converted into electricity and stored in lighter devices? The network investigates organic solar cells (OPVs), flexible batteries and supercapacitors, connecting materials, interfaces and device architecture to operation.',
+    research2Category: 'HEALTH', research2Title: 'Biosensors and diagnostics', research2Desc: 'How can a portable device detect a biological signal? The project explores sensitive surfaces, electrical transduction and wearable electronics to detect and monitor markers relevant to human and animal health.',
+    research3Category: 'AGRICULTURE', research3Title: 'Environmental sensing', research3Desc: 'What can we learn directly from soil and water? The proposal investigates sensors of environmental parameters and real-world interfaces to support precision agriculture and responsible management of natural resources.',
+    research4Category: 'SUSTAINABLE ELECTRONICS', research4Title: 'Devices and life cycle', research4Desc: 'Being organic does not automatically mean being sustainable. The project evaluates renewable materials, lower-impact synthesis, printed and flexible devices, and options for reuse, biodegradation or recycling.',
     tagBatteries: 'Batteries', tagStorage: 'Storage', tagBiosensors: 'Biosensors', tagWearables: 'Wearables',
-    tagSensors: 'Sensors', tagMonitoring: 'Monitoring', tagCircular: 'Circularity',
+    tagSensors: 'Sensors', tagMonitoring: 'Monitoring', tagCircular: 'Circularity', tagInterfaces: 'Interfaces', tagSoilWater: 'Soil and water',
+    researchExplore: 'What are we investigating?', researchQuestion: 'CENTRAL QUESTION', researchApproach: 'RESEARCH APPROACH',
+    research1Figure: 'Conceptual diagram of photovoltaic conversion and energy storage', research1Visual: 'Light → charge separation → storage',
+    research1Question: 'How do molecular structure, film morphology and interfaces affect light conversion and charge transport?',
+    research1Approach: 'Synthesis and characterization of active materials, study of photovoltaic devices and investigation of components for flexible electrochemical storage.',
+    research2Figure: 'Diagram of molecular recognition in a biosensor and its electrical response', research2Visual: 'Molecular recognition → measurable signal',
+    research2Question: 'How can interactions between a biological marker and a sensing surface become detectable, selective and reproducible?',
+    research2Approach: 'Thin films and biofunctional interfaces, signal readout and integration of sensors into portable or wearable platforms.',
+    research3Figure: 'Diagram of a sensor in soil, moisture and signal monitoring', research3Visual: 'Environment → sensor → data for analysis',
+    research3Question: 'How can organic materials act as sensitive interfaces to physicochemical changes in the environment?',
+    research3Approach: 'Characterization of sensor response, stability under use conditions and signal analysis for soil, water and environmental monitoring.',
+    research4Figure: 'Diagram of material, fabrication, use and end-of-life assessment stages', research4Visual: 'Material → fabrication → use → end of life',
+    research4Question: 'How can impacts from sourcing, manufacturing and disposal be reduced while maintaining performance?',
+    research4Approach: 'Printed electronics, OLEDs and organic transistors (OFETs), new processing routes and evaluation of end-of-life options for devices.',
+    researchFigureNote: 'Conceptual, simplified animations: these are not measurements, specific prototypes or performance already achieved by the network.',
     researchCrosscutting: 'All four areas draw on materials synthesis and characterization, theoretical modelling, artificial intelligence and device engineering.',
     researchSource: 'Content adapted from the approved proposal for the renewed INEO (2024 INCT call). Research targets are not results already achieved.',
-    researchLabKicker: 'INVESTIGATE IT YOURSELF', researchLabTitle: 'INEO Virtual Laboratory', researchLabDesc: 'Light up an OLED, turn light into an electrical signal and explore a biosensor. Three interactive experiments with challenges for students, teachers and curious minds.', researchLabCta: 'Open the virtual laboratory',
+    researchLabKicker: 'INVESTIGATE IT YOURSELF', researchLabTitle: 'INEO Virtual Laboratory', researchLabDesc: 'Light up an OLED, turn light into an electrical signal, explore a biosensor and investigate molecular conjugation. Four interactive experiments with challenges for students, teachers and curious minds.', researchLabCta: 'Open the virtual laboratory',
     discoveryKicker: 'SCIENCE TO EXPLORE', discoveryTitle: 'What if you could <em>see electronics?</em>',
     discoveryLead: 'An introduction to how molecules, electronic properties and device architectures connect.',
     discover1Title: 'The molecule', discover1Desc: 'Why does structure matter?',
@@ -698,6 +726,17 @@ function initNavigation() {
 
 function initInteractions() {
   document.querySelectorAll('[data-lang]').forEach(button => button.addEventListener('click', () => setLanguage(button.dataset.lang)));
+  const researchCards = document.querySelectorAll('.research-card');
+  if (researchCards.length) {
+    if ('IntersectionObserver' in window) {
+      const researchObserver = new IntersectionObserver(entries => {
+        entries.forEach(entry => entry.target.classList.toggle('is-visible', entry.isIntersecting));
+      }, { threshold: 0.12 });
+      researchCards.forEach(card => researchObserver.observe(card));
+    } else {
+      researchCards.forEach(card => card.classList.add('is-visible'));
+    }
+  }
   document.querySelectorAll('[data-stage-target]').forEach(button => {
     button.addEventListener('click', () => updateStage(button.dataset.stageTarget));
     button.addEventListener('keydown', event => {

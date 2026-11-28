@@ -13,8 +13,8 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="styles.css?v=20261128-trend" />
-    <script src="app.js?v=20261128-trend" defer></script>
+    <link rel="stylesheet" href="styles.css?v=20261128-research" />
+    <script src="app.js?v=20261128-research" defer></script>
   </head>
   <body>
     <a class="skip-link" href="#main" data-i18n="skip">Pular para o conteúdo</a>
@@ -176,13 +176,87 @@
             <p class="section-heading-aside" data-i18n="researchLead">O novo projeto organiza suas aplicações em quatro eixos estratégicos. Todos combinam ciência fundamental, desenvolvimento de materiais e avaliação de seu impacto.</p>
           </div>
           <div class="research-cards">
-            <article class="research-card"><div class="research-icon icon-devices" aria-hidden="true"><span></span><span></span><span></span></div><p class="card-index" data-i18n="research1Category">ENERGIA RENOVÁVEL</p><h3 data-i18n="research1Title">Conversão e armazenamento</h3><p data-i18n="research1Desc">Pesquisa em células solares orgânicas, baterias leves e flexíveis e supercapacitores para investigar novas soluções de conversão e armazenamento de energia.</p><div class="topic-tags"><span>OPV</span><span data-i18n="tagBatteries">Baterias</span><span data-i18n="tagStorage">Armazenamento</span></div></article>
-            <article class="research-card"><div class="research-icon icon-bio" aria-hidden="true"><span></span><span></span><span></span></div><p class="card-index" data-i18n="research2Category">SAÚDE</p><h3 data-i18n="research2Title">Biossensores e diagnóstico</h3><p data-i18n="research2Desc">Desenvolvimento de biossensores portáteis e eletrônica vestível para detecção e monitoramento de marcadores de interesse em saúde humana e animal.</p><div class="topic-tags"><span data-i18n="tagBiosensors">Biossensores</span><span data-i18n="tagWearables">Vestíveis</span></div></article>
-            <article class="research-card"><div class="research-icon icon-model" aria-hidden="true"><span></span><span></span><span></span></div><p class="card-index" data-i18n="research3Category">AGRICULTURA</p><h3 data-i18n="research3Title">Sensoriamento ambiental</h3><p data-i18n="research3Desc">Sensores para acompanhar solo, água e condições ambientais, com potencial para apoiar a agricultura de precisão e o uso responsável dos recursos naturais.</p><div class="topic-tags"><span data-i18n="tagSensors">Sensores</span><span data-i18n="tagMonitoring">Monitoramento</span></div></article>
-            <article class="research-card"><div class="research-icon icon-sustain" aria-hidden="true"><span></span><span></span><span></span></div><p class="card-index" data-i18n="research4Category">ELETRÔNICA SUSTENTÁVEL</p><h3 data-i18n="research4Title">Dispositivos e ciclo de vida</h3><p data-i18n="research4Desc">Estudo de dispositivos impressos e flexíveis, materiais renováveis, rotas de síntese mais verdes e alternativas biodegradáveis ou recicláveis.</p><div class="topic-tags"><span>OLED</span><span>OFET</span><span data-i18n="tagCircular">Circularidade</span></div></article>
+            <article class="research-card research-card--energy">
+              <span class="research-card-number" aria-hidden="true">01 / 04</span>
+              <p class="card-index" data-i18n="research1Category">ENERGIA RENOVÁVEL</p>
+              <h3 data-i18n="research1Title">Conversão e armazenamento</h3>
+              <p data-i18n="research1Desc">Como transformar luz em eletricidade e armazená-la em dispositivos mais leves? A rede investiga células solares orgânicas (OPV), baterias flexíveis e supercapacitores, relacionando materiais, interfaces e arquitetura ao funcionamento.</p>
+              <figure class="research-visual research-visual--energy" aria-label="Esquema conceitual de conversão fotovoltaica e armazenamento de energia" data-i18n-aria="research1Figure">
+                <svg viewBox="0 0 420 153" aria-hidden="true" focusable="false">
+                  <defs><linearGradient id="energy-film" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#deefff"/><stop offset="1" stop-color="#8bd8e4"/></linearGradient></defs>
+                  <circle cx="54" cy="34" r="13" fill="#ffdf79" stroke="#dca52a" stroke-width="2"/><path d="M54 9v9m0 32v9M29 34h10m30 0h10M36 16l7 7m22 22 7 7m0-36-7 7M43 45l-7 7" stroke="#e1b83b" stroke-width="2.4" stroke-linecap="round"/>
+                  <g class="research-energy-rays" fill="none" stroke="#e4a72b" stroke-width="2.6" stroke-linecap="round"><path d="M78 54 112 80"/><path d="M53 59 70 81"/><path d="M98 35 132 80"/></g>
+                  <g transform="translate(27 88)"><rect x="0" y="0" width="160" height="43" rx="8" fill="#f6fcff" stroke="#aacfe3" stroke-width="2"/><rect x="8" y="8" width="144" height="8" rx="3" fill="#92c8ee"/><rect x="8" y="19" width="144" height="8" rx="3" fill="url(#energy-film)"/><rect x="8" y="30" width="144" height="6" rx="3" fill="#176cbb"/></g>
+                  <path class="research-energy-line" d="M187 110 H245 Q260 110 260 96 V77 H305" fill="none" stroke="#1d92ce" stroke-width="3" stroke-linecap="round" stroke-dasharray="8 8"/>
+                  <g class="research-energy-electron"><circle cx="215" cy="110" r="6" fill="#14a76c" stroke="#fff" stroke-width="2"/></g>
+                  <g transform="translate(305 63)"><rect x="0" y="0" width="78" height="56" rx="8" fill="#f4fffa" stroke="#67b99d" stroke-width="2.4"/><rect x="78" y="19" width="8" height="18" rx="3" fill="#67b99d"/><path d="M19 28h18m-9-9v18M49 28h12" stroke="#0e986a" stroke-width="3" stroke-linecap="round"/></g>
+                  <path d="M190 137h102" stroke="#c8dce8" stroke-width="1.5" stroke-dasharray="3 5"/>
+                </svg>
+                <figcaption data-i18n="research1Visual">Luz → separação de cargas → armazenamento</figcaption>
+              </figure>
+              <div class="topic-tags"><span>OPV</span><span data-i18n="tagBatteries">Baterias</span><span data-i18n="tagStorage">Armazenamento</span></div>
+              <details class="research-more"><summary data-i18n="researchExplore">O que estamos investigando?</summary><div class="research-more-content"><p><strong data-i18n="researchQuestion">QUESTÃO CENTRAL</strong><span data-i18n="research1Question">Como a estrutura molecular, a morfologia dos filmes e as interfaces influenciam a conversão da luz e o transporte de cargas?</span></p><p><strong data-i18n="researchApproach">CAMINHOS DE PESQUISA</strong><span data-i18n="research1Approach">Síntese e caracterização de materiais ativos, estudo de dispositivos fotovoltaicos e investigação de componentes para armazenamento eletroquímico flexível.</span></p></div></details>
+            </article>
+            <article class="research-card research-card--health">
+              <span class="research-card-number" aria-hidden="true">02 / 04</span>
+              <p class="card-index" data-i18n="research2Category">SAÚDE</p>
+              <h3 data-i18n="research2Title">Biossensores e diagnóstico</h3>
+              <p data-i18n="research2Desc">Como identificar um sinal biológico com um dispositivo portátil? O projeto explora superfícies sensíveis, transdução elétrica e eletrônica vestível para detecção e acompanhamento de marcadores de interesse humano e animal.</p>
+              <figure class="research-visual research-visual--health" aria-label="Esquema de reconhecimento molecular em biossensor e resposta elétrica" data-i18n-aria="research2Figure">
+                <svg viewBox="0 0 420 153" aria-hidden="true" focusable="false">
+                  <g transform="translate(21 88)"><rect x="0" y="30" width="164" height="20" rx="7" fill="#7cbbdf"/><rect x="0" y="24" width="164" height="9" rx="4" fill="#176cbb"/><path d="M18 24V9m0 0-7-9m7 9 7-9M53 24V9m0 0-7-9m7 9 7-9M88 24V9m0 0-7-9m7 9 7-9M123 24V9m0 0-7-9m7 9 7-9M151 24V9m0 0-7-9m7 9 7-9" fill="none" stroke="#259983" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></g>
+                  <g class="research-bio-analyte"><circle cx="109" cy="43" r="9" fill="#71d6ae" stroke="#159d79" stroke-width="2"/><circle cx="103" cy="40" r="2" fill="#fff"/><circle cx="116" cy="46" r="2" fill="#fff"/></g><circle cx="42" cy="55" r="6" fill="#99cde7"/><circle cx="154" cy="30" r="5" fill="#99cde7"/>
+                  <path d="M189 119H226v-37h30" fill="none" stroke="#b3d6e8" stroke-width="2.5" stroke-linecap="round"/>
+                  <g transform="translate(257 29)"><rect width="143" height="96" rx="13" fill="#fbfdff" stroke="#a9d5e5" stroke-width="2"/><path d="M15 72H130M15 49H130M15 26H130" stroke="#e2ecf4" stroke-width="1.5"/><path class="research-bio-trace" d="M14 61H30l8-16 12 29 14-52 15 45 11-21 8 15h30" fill="none" stroke="#159b86" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+                  <circle class="research-bio-pulse" cx="375" cy="90" r="5" fill="#0b91bb"/>
+                </svg>
+                <figcaption data-i18n="research2Visual">Reconhecimento molecular → sinal mensurável</figcaption>
+              </figure>
+              <div class="topic-tags"><span data-i18n="tagBiosensors">Biossensores</span><span data-i18n="tagWearables">Vestíveis</span><span data-i18n="tagInterfaces">Interfaces</span></div>
+              <details class="research-more"><summary data-i18n="researchExplore">O que estamos investigando?</summary><div class="research-more-content"><p><strong data-i18n="researchQuestion">QUESTÃO CENTRAL</strong><span data-i18n="research2Question">Como tornar a interação entre um marcador biológico e uma superfície sensora detectável, seletiva e reprodutível?</span></p><p><strong data-i18n="researchApproach">CAMINHOS DE PESQUISA</strong><span data-i18n="research2Approach">Filmes finos e interfaces biofuncionais, leitura de sinais e integração de sensores a plataformas portáteis ou vestíveis.</span></p></div></details>
+            </article>
+            <article class="research-card research-card--agriculture">
+              <span class="research-card-number" aria-hidden="true">03 / 04</span>
+              <p class="card-index" data-i18n="research3Category">AGRICULTURA</p>
+              <h3 data-i18n="research3Title">Sensoriamento ambiental</h3>
+              <p data-i18n="research3Desc">Que informações podemos obter diretamente do solo e da água? A proposta investiga sensores de parâmetros ambientais e interfaces com o meio real para apoiar decisões em agricultura de precisão e gestão dos recursos naturais.</p>
+              <figure class="research-visual research-visual--agriculture" aria-label="Esquema de sensor no solo com umidade e monitoramento de sinal" data-i18n-aria="research3Figure">
+                <svg viewBox="0 0 420 153" aria-hidden="true" focusable="false">
+                  <path d="M15 76Q78 70 148 77t94 0v58H15Z" fill="#e1f1e7"/><path d="M15 76Q78 70 148 77t94 0" fill="none" stroke="#8dc9a1" stroke-width="2"/><path d="M40 100h175M30 119h199" stroke="#bfdcc8" stroke-width="2" stroke-dasharray="8 8"/>
+                  <path d="M77 76V54M77 60Q49 47 45 32Q66 32 77 54M77 60Q105 44 111 30Q88 31 77 54" stroke="#26a879" stroke-width="3.1" fill="#90d8a9" stroke-linecap="round"/><path d="M77 76v43m0-24-21 14m21-2 24 15" stroke="#8cbf83" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+                  <g transform="translate(144 29)"><rect x="0" y="0" width="25" height="84" rx="9" fill="#f8fcff" stroke="#438fbd" stroke-width="2.5"/><rect x="5" y="7" width="15" height="12" rx="4" fill="#a4daf4"/><path d="M8 84v14m9-14v14" stroke="#1d83a5" stroke-width="3" stroke-linecap="round"/></g>
+                  <g class="research-agri-drop"><path d="M202 45c-7 10-12 17-12 23a12 12 0 0 0 24 0c0-6-5-13-12-23Z" fill="#58b8e7" stroke="#258fbb" stroke-width="2"/></g>
+                  <path d="M171 51h74v29h26" stroke="#b2d5e5" stroke-width="2.5" fill="none" stroke-dasharray="5 5"/>
+                  <g transform="translate(272 29)"><rect width="125" height="104" rx="12" fill="#fbfeff" stroke="#a9cfdb" stroke-width="2"/><path d="M15 76H110M15 49H110M15 23H110" stroke="#e2edf2" stroke-width="1.5"/><path class="research-agri-trace" d="M15 68 36 58 52 60 69 38 87 48 108 25" fill="none" stroke="#168f87" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></g>
+                </svg>
+                <figcaption data-i18n="research3Visual">Ambiente → sensor → dado para análise</figcaption>
+              </figure>
+              <div class="topic-tags"><span data-i18n="tagSensors">Sensores</span><span data-i18n="tagMonitoring">Monitoramento</span><span data-i18n="tagSoilWater">Solo e água</span></div>
+              <details class="research-more"><summary data-i18n="researchExplore">O que estamos investigando?</summary><div class="research-more-content"><p><strong data-i18n="researchQuestion">QUESTÃO CENTRAL</strong><span data-i18n="research3Question">Como materiais orgânicos funcionam como interfaces sensíveis a variações físico-químicas no ambiente?</span></p><p><strong data-i18n="researchApproach">CAMINHOS DE PESQUISA</strong><span data-i18n="research3Approach">Caracterização da resposta de sensores, estudo da estabilidade em condições de uso e análise de sinais para monitorar solo, água e ambiente.</span></p></div></details>
+            </article>
+            <article class="research-card research-card--sustainable">
+              <span class="research-card-number" aria-hidden="true">04 / 04</span>
+              <p class="card-index" data-i18n="research4Category">ELETRÔNICA SUSTENTÁVEL</p>
+              <h3 data-i18n="research4Title">Dispositivos e ciclo de vida</h3>
+              <p data-i18n="research4Desc">Ser orgânico não significa, por si só, ser sustentável. O projeto avalia materiais renováveis, rotas de síntese menos impactantes, dispositivos impressos e flexíveis e alternativas de reuso, biodegradação ou reciclagem.</p>
+              <figure class="research-visual research-visual--sustainable" aria-label="Esquema das etapas de material, fabricação, uso e avaliação de fim de vida" data-i18n-aria="research4Figure">
+                <svg viewBox="0 0 420 153" aria-hidden="true" focusable="false">
+                  <path class="research-cycle-path" d="M65 49H350Q384 49 384 80t-34 31H65Q32 111 32 80t33-31" fill="none" stroke="#8ccdb3" stroke-width="2.5" stroke-dasharray="6 8"/><path d="m339 41 12 8-12 8M77 103l-12 8 12 8" fill="none" stroke="#2ea47b" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+                  <g class="research-cycle-node" transform="translate(23 37)"><rect width="68" height="80" rx="13" fill="#f0fbf5" stroke="#add5bb" stroke-width="2"/><path d="M20 48Q15 17 49 14Q49 43 20 48Z" fill="#8fdbab" stroke="#2d9f73" stroke-width="2"/><path d="M21 48 46 20" stroke="#2d9f73" stroke-width="2"/></g>
+                  <g class="research-cycle-node" transform="translate(127 37)"><rect width="68" height="80" rx="13" fill="#f2faff" stroke="#abcddd" stroke-width="2"/><rect x="13" y="33" width="43" height="25" rx="5" fill="#c7eaf4" stroke="#298cbd" stroke-width="2"/><path d="M22 48h24M22 41h24" stroke="#258cb7" stroke-width="2"/><path d="M34 15v13" stroke="#2893ba" stroke-width="3" stroke-linecap="round"/><circle cx="34" cy="12" r="4" fill="#58b9de"/></g>
+                  <g class="research-cycle-node" transform="translate(231 37)"><rect width="68" height="80" rx="13" fill="#f3f9ff" stroke="#aec9e4" stroke-width="2"/><rect x="15" y="21" width="39" height="39" rx="6" fill="#d7ebff" stroke="#2970bb" stroke-width="2"/><path d="M24 29h21v22H24zM20 16v-6m28 6v-6M20 65v5m28-5v5" fill="none" stroke="#2970bb" stroke-width="2"/><circle cx="35" cy="39" r="5" fill="#5aafdd"/></g>
+                  <g class="research-cycle-node" transform="translate(335 37)"><rect width="68" height="80" rx="13" fill="#f3fbf7" stroke="#b0d9c5" stroke-width="2"/><path d="M49 35a17 17 0 0 0-31-7m0 0 0-9m0 9 9-2M20 47a17 17 0 0 0 31-4m0 0 0 9m0-9-9 2" fill="none" stroke="#299f76" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+                  <circle class="research-cycle-dot" cx="92" cy="49" r="4.5" fill="#0a956e"/>
+                </svg>
+                <figcaption data-i18n="research4Visual">Material → fabricação → uso → fim de vida</figcaption>
+              </figure>
+              <div class="topic-tags"><span>OLED</span><span>OFET</span><span data-i18n="tagCircular">Circularidade</span></div>
+              <details class="research-more"><summary data-i18n="researchExplore">O que estamos investigando?</summary><div class="research-more-content"><p><strong data-i18n="researchQuestion">QUESTÃO CENTRAL</strong><span data-i18n="research4Question">Como reduzir impactos na obtenção dos materiais, na fabricação e no descarte sem perder de vista o desempenho?</span></p><p><strong data-i18n="researchApproach">CAMINHOS DE PESQUISA</strong><span data-i18n="research4Approach">Eletrônica impressa, OLEDs e transistores orgânicos (OFETs), novas rotas de processamento e análise de alternativas para o fim de vida dos dispositivos.</span></p></div></details>
+            </article>
           </div>
+          <p class="research-figure-note" data-i18n="researchFigureNote">Animações conceituais e simplificadas: não representam medições, protótipos específicos nem desempenho já obtido pela rede.</p>
           <p class="research-crosscutting" data-i18n="researchCrosscutting">Esses quatro eixos são conectados por síntese e caracterização de materiais, modelagem teórica, inteligência artificial e engenharia de dispositivos.</p>
-          <a href="laboratorio.html" class="research-lab-link"><span class="research-lab-mark" aria-hidden="true">✳</span><span><small data-i18n="researchLabKicker">INVESTIGUE VOCÊ MESMO</small><strong data-i18n="researchLabTitle">Laboratório Virtual INEO</strong><span data-i18n="researchLabDesc">Acenda um OLED, transforme luz em sinal elétrico e explore um biossensor. Três experimentos interativos com desafios para estudantes, professores e curiosos.</span></span><b data-i18n="researchLabCta">Abrir o laboratório virtual</b></a>
+          <a href="laboratorio.html" class="research-lab-link"><span class="research-lab-mark" aria-hidden="true">✳</span><span><small data-i18n="researchLabKicker">INVESTIGUE VOCÊ MESMO</small><strong data-i18n="researchLabTitle">Laboratório Virtual INEO</strong><span data-i18n="researchLabDesc">Acenda um OLED, transforme luz em sinal elétrico, explore um biossensor e investigue a conjugação molecular. Quatro experimentos interativos com desafios para estudantes, professores e curiosos.</span></span><b data-i18n="researchLabCta">Abrir o laboratório virtual</b></a>
           <p class="research-source" data-i18n="researchSource">Conteúdo adaptado da proposta contemplada do novo INEO (Chamada INCT 2024). Metas de pesquisa não representam resultados já alcançados.</p>
         </div>
       </section>

@@ -140,31 +140,54 @@ p { line-height: 1.75; }
 
 .research-section { background: #f7fafc; border-block: 1px solid #edf2f6; }
 .research-cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 19px; }
-.research-card { min-height: 330px; background: #fff; border: 1px solid #e4edf3; border-radius: 18px; padding: 35px 31px; display: flex; flex-direction: column; transition: transform .25s, box-shadow .25s, border-color .25s; }
-.research-card:hover { transform: translateY(-7px); box-shadow: var(--shadow); border-color: #c1dbed; }
-.research-icon { width: 60px; height: 60px; border-radius: 16px; position: relative; background: #eef7fd; color: var(--blue); margin-bottom: 24px; }
-.research-icon span { position: absolute; border: 2px solid currentColor; }
-.icon-devices span { width: 28px; height: 11px; border-radius: 4px; left: 16px; }
-.icon-devices span:nth-child(1) { top: 14px; }
-.icon-devices span:nth-child(2) { top: 25px; background: #b0e3c9; }
-.icon-devices span:nth-child(3) { top: 36px; }
-.icon-bio span { width: 16px; height: 16px; border-radius: 100%; }
-.icon-bio span:nth-child(1) { left: 14px; top: 14px; }
-.icon-bio span:nth-child(2) { left: 30px; top: 24px; border-color: var(--green); }
-.icon-bio span:nth-child(3) { left: 14px; top: 34px; }
-.icon-model span { width: 13px; height: 13px; border-radius: 50%; }
-.icon-model span:nth-child(1) { left: 13px; top: 23px; }
-.icon-model span:nth-child(2) { left: 34px; top: 13px; border-color: var(--green); }
-.icon-model span:nth-child(3) { left: 34px; top: 35px; }
-.icon-sustain span { width: 27px; height: 13px; border-radius: 16px 4px 16px 4px; transform: rotate(-35deg); }
-.icon-sustain span:nth-child(1) { left: 11px; top: 12px; border-color: var(--green); }
-.icon-sustain span:nth-child(2) { left: 24px; top: 26px; }
-.icon-sustain span:nth-child(3) { left: 10px; top: 40px; border-color: var(--green); }
+.research-card { position: relative; min-width: 0; background: #fff; border: 1px solid #e4edf3; border-radius: 19px; padding: 31px; display: flex; flex-direction: column; overflow: hidden; transition: transform .25s, box-shadow .25s, border-color .25s; }
+.research-card::before { content: ''; position: absolute; top: 0; left: 31px; right: 31px; height: 3px; background: linear-gradient(90deg, var(--blue), var(--green), transparent); border-radius: 0 0 5px 5px; }
+.research-card:hover { transform: translateY(-5px); box-shadow: var(--shadow); border-color: #c1dbed; }
+.research-card-number { align-self: end; color: #99b3c5; font-size: 10px; font-weight: 800; letter-spacing: .12em; margin-bottom: 6px; }
 .card-index { font-size: 10px; letter-spacing: .17em; font-weight: 800; color: #8da6b7; margin-bottom: 12px; }
-.research-card h3 { font-size: 21px; line-height: 1.33; letter-spacing: -.035em; margin-bottom: 14px; }
+.research-card h3 { font-size: 23px; line-height: 1.3; letter-spacing: -.035em; margin-bottom: 13px; }
 .research-card > p:not(.card-index) { font-size: 14px; line-height: 1.75; color: var(--muted); }
-.topic-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: auto; padding-top: 18px; }
+.research-visual { margin: 23px 0 3px; padding: 10px 12px 12px; min-width: 0; border: 1px solid #e0edf4; background: linear-gradient(145deg, #f9fdff, #eef9fa); border-radius: 15px; overflow: hidden; }
+.research-visual--sustainable, .research-visual--agriculture { background: linear-gradient(145deg, #fafffc, #f0f8fc); }
+.research-visual svg { display: block; width: 100%; height: auto; max-height: 158px; overflow: visible; }
+.research-visual figcaption { padding: 4px 2px 0; text-align: center; font-size: 11px; font-weight: 700; letter-spacing: .015em; color: #4f7991; }
+.research-visual--energy .research-energy-rays { animation: research-sun 3.1s ease-in-out infinite; }
+.research-visual--energy .research-energy-line { animation: research-dashes 3s linear infinite; }
+.research-visual--energy .research-energy-electron { animation: research-charge 3s ease-in-out infinite; }
+.research-visual--health .research-bio-analyte { animation: research-analyte 3.5s ease-in-out infinite; }
+.research-visual--health .research-bio-trace { stroke-dasharray: 260; animation: research-wave 3.5s ease-in-out infinite; }
+.research-visual--health .research-bio-pulse { animation: research-signal 3.5s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+.research-visual--agriculture .research-agri-drop { animation: research-rain 3.5s ease-in-out infinite; }
+.research-visual--agriculture .research-agri-trace { stroke-dasharray: 150; animation: research-wave 3.5s ease-in-out infinite; }
+.research-visual--sustainable .research-cycle-node { animation: research-cycle 5.6s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+.research-visual--sustainable .research-cycle-node:nth-of-type(2) { animation-delay: 1.4s; }
+.research-visual--sustainable .research-cycle-node:nth-of-type(3) { animation-delay: 2.8s; }
+.research-visual--sustainable .research-cycle-node:nth-of-type(4) { animation-delay: 4.2s; }
+.research-visual--sustainable .research-cycle-path { animation: research-dashes 9s linear infinite; }
+.research-visual svg [class^="research-"] { animation-play-state: paused; }
+.research-card.is-visible .research-visual svg [class^="research-"] { animation-play-state: running; }
+@keyframes research-sun { 0%,100% { opacity: .45; } 50% { opacity: 1; } }
+@keyframes research-dashes { to { stroke-dashoffset: -96; } }
+@keyframes research-charge { 0%,15% { transform: translateX(0); opacity: .2; } 60%,85% { transform: translateX(72px); opacity: 1; } 100% { transform: translateX(72px); opacity: 0; } }
+@keyframes research-analyte { 0%,15%,100% { transform: translateY(-8px); } 48%,70% { transform: translateY(18px); } }
+@keyframes research-wave { 0%,25% { stroke-dashoffset: 260; opacity: .45; } 72%,100% { stroke-dashoffset: 0; opacity: 1; } }
+@keyframes research-signal { 0%,35%,100% { transform: scale(.7); opacity: .3; } 65% { transform: scale(1.6); opacity: 1; } }
+@keyframes research-rain { 0%,10%,100% { transform: translateY(-12px); opacity: .3; } 55%,75% { transform: translateY(12px); opacity: 1; } }
+@keyframes research-cycle { 0%,15%,35%,100% { opacity: 1; filter: none; } 22% { opacity: 1; filter: drop-shadow(0 0 5px #3bc297); } }
+.topic-tags { display: flex; flex-wrap: wrap; gap: 6px; padding-top: 19px; }
 .topic-tags span { border: 1px solid #e0ebf1; color: #60839d; border-radius: 20px; padding: 6px 9px; font-size: 10px; font-weight: 800; }
+.research-more { margin-top: 20px; border-top: 1px solid #e4edf2; padding-top: 15px; }
+.research-more summary { list-style: none; position: relative; min-height: 30px; padding: 6px 25px 6px 0; color: #086da8; cursor: pointer; font-size: 13px; font-weight: 800; }
+.research-more summary::-webkit-details-marker { display: none; }
+.research-more summary::after { content: '+'; position: absolute; right: 2px; top: 1px; font-size: 21px; font-weight: 500; transition: transform .2s; }
+.research-more[open] summary::after { transform: rotate(45deg); }
+.research-more summary:hover { color: #084c80; }
+.research-more summary:focus-visible { outline: 3px solid #7bc6ee; outline-offset: 4px; border-radius: 4px; }
+.research-more-content { margin-top: 13px; border-radius: 12px; padding: 17px; background: #f4fafc; }
+.research-more-content p { color: #4d6b80; font-size: 13px; line-height: 1.75; }
+.research-more-content p + p { margin-top: 16px; }
+.research-more-content strong { display: block; color: #1478ac; letter-spacing: .09em; font-size: 10px; margin-bottom: 3px; }
+.research-figure-note { text-align: center; font-size: 12px; line-height: 1.65; color: #708da0; margin: 16px 0 0; }
 .research-crosscutting { margin: 23px 0 0; padding: 16px 20px; background: #fff; border-left: 3px solid var(--green); border-radius: 0 12px 12px 0; color: #536f82; font-size: 15px; line-height: 1.75; }
 .research-lab-link { margin-top: 22px; border: 1px solid #badcee; background: linear-gradient(110deg, #fff, #eaf7ff); border-radius: 18px; display: grid; grid-template-columns: 70px 1fr auto; align-items: center; gap: 22px; padding: 27px 30px; transition: border-color .2s, box-shadow .2s, transform .2s; }
 .research-lab-link:hover { border-color: #6eb3d8; box-shadow: var(--shadow); transform: translateY(-3px); }
