@@ -4,9 +4,11 @@ import path from 'node:path';
 import vm from 'node:vm';
 
 const root = path.resolve(import.meta.dirname, '..');
-const htmlFiles = ['index.html', 'historia.html', 'galeria.html', 'encontro.html', 'laboratorio.html'];
+const htmlFiles = ['index.html', 'pesquisa.html', 'publicacoes.html', 'historia.html', 'galeria.html', 'encontro.html', 'laboratorio.html'];
 const htmlSources = Object.fromEntries(htmlFiles.map(file => [file, fs.readFileSync(path.join(root, file), 'utf8')]));
 const html = htmlSources['index.html'];
+const researchHtml = htmlSources['pesquisa.html'];
+const publicationsHtml = htmlSources['publicacoes.html'];
 const js = fs.readFileSync(path.join(root, 'app.js'), 'utf8');
 const css = fs.readFileSync(path.join(root, 'styles.css'), 'utf8');
 const subpageCss = fs.readFileSync(path.join(root, 'subpages.css'), 'utf8');
@@ -28,6 +30,9 @@ for (const [filename, source] of Object.entries(htmlSources)) {
   for (const [, target] of source.matchAll(/(?:href|src)="([^"#]+\.html)(?:#[^"]*)?"/g)) {
     assert.ok(htmlFiles.includes(target), `Unknown internal page ${target} in ${filename}`);
   }
+  for (const [, targetFile, anchor] of source.matchAll(/href="([^"#]+\.html)#([^"]+)"/g)) {
+    assert.ok(htmlSources[targetFile]?.includes(`id="${anchor}"`), `Invalid link ${targetFile}#${anchor} in ${filename}`);
+  }
 }
 assert.ok(css.includes('@media (prefers-reduced-motion: reduce)'), 'Reduced-motion styles missing');
 assert.ok(subpageCss.includes('@media (prefers-reduced-motion: reduce)'), 'Reduced-motion styles missing for editorial pages');
@@ -42,11 +47,14 @@ assert.equal(openalex.periodStart, '2025-05-01', 'Renewed INEO project cutoff mu
 assert.ok(Array.isArray(openalex.publications), 'OpenAlex cache must contain a publications array');
 assert.equal(openalex.historicalTrend?.periodStart, '2000-01-01', 'Historical trend must begin in 2000');
 assert.ok(Array.isArray(openalex.historicalTrend.years), 'Historical trend must have an annual series');
-assert.ok(html.includes('id="publication-researcher"'), 'Researcher filter is missing');
-assert.ok(html.includes('id="publication-load-more"'), 'Publication pagination is missing');
-assert.ok(html.includes('data-i18n="catalogPeriod"'), 'Catalogue date range must be visible');
+assert.ok(publicationsHtml.includes('id="publication-researcher"'), 'Researcher filter is missing');
+assert.ok(publicationsHtml.includes('id="publication-load-more"'), 'Publication pagination is missing');
+assert.ok(publicationsHtml.includes('data-i18n="catalogPeriod"'), 'Catalogue date range must be visible');
 assert.ok(js.includes("renewedIneoStartDate = '2025-05-01'"), 'Browser must enforce the project-period cutoff');
-assert.ok(html.includes('id="trend-chart"') && html.includes('data-trend-mode="cumulative"'), 'Interactive historical publication trend must exist');
+assert.ok(publicationsHtml.includes('id="trend-chart"') && publicationsHtml.includes('data-trend-mode="cumulative"'), 'Interactive historical publication trend must exist');
+assert.ok(!html.includes('id="trend-chart"') && !html.includes('id="publication-results"'), 'Detailed bibliography must not burden the homepage');
+assert.ok(html.includes('id="inicio"') && html.includes('class="home-focus section-space"') && html.includes('id="rede"'), 'Homepage must retain the three primary areas');
+assert.equal((html.match(/class="home-map-state" data-uf=/g) ?? []).length, 27, 'Homepage map needs all 27 federal units');
 assert.ok(js.includes("historical?.periodStart === '2000-01-01'"), 'Historical cohort series must be validated before rendering');
 assert.ok(htmlSources['historia.html'].includes('id="ineo-em-movimento"'), 'Historical INEO in Motion section is missing');
 assert.ok(htmlSources['historia.html'].includes('https://www.youtube.com/watch?v=fW6gGqI6kvk'), 'Historical INEO institutional video must have its verified original URL');
@@ -73,10 +81,11 @@ assert.deepEqual(labPt, labEn, 'Virtual Laboratory PT/EN translation keys differ
 const labKeys = new Set([...htmlSources['laboratorio.html'].matchAll(/data-lab(?:-html|-aria)?="([^"]+)"/g)].map(item => item[1]));
 for (const key of labKeys) assert.ok(labPt.includes(key), `Missing Virtual Laboratory translation for ${key}`);
 assert.ok(html.includes('href="laboratorio.html"'), 'Virtual Laboratory should be reachable from the homepage');
-assert.equal((html.match(/<article class="research-card research-card--/g) ?? []).length, 4, 'Expected four renewed INEO research areas');
-assert.equal((html.match(/<figure class="research-visual research-visual--/g) ?? []).length, 4, 'Every research area needs its conceptual figure');
-assert.equal((html.match(/<details class="research-more">/g) ?? []).length, 4, 'Every research area needs a scientific explanation');
-assert.ok(html.includes('data-i18n="researchFigureNote"'), 'Schematic research figures need a visible disclaimer');
+assert.equal((html.match(/class="research-card home-focus-card research-card--/g) ?? []).length, 4, 'Homepage needs four concise research previews');
+assert.equal((researchHtml.match(/<article class="research-card research-card--/g) ?? []).length, 4, 'Expected four full renewed INEO research areas');
+assert.equal((researchHtml.match(/<figure class="research-visual research-visual--/g) ?? []).length, 4, 'Every research area needs its conceptual figure');
+assert.equal((researchHtml.match(/<details class="research-more">/g) ?? []).length, 4, 'Every research area needs a scientific explanation');
+assert.ok(researchHtml.includes('data-i18n="researchFigureNote"'), 'Schematic research figures need a visible disclaimer');
 assert.ok(css.includes('.research-card.is-visible') && js.includes('researchObserver.observe(card)'), 'Research animations must be viewport-aware');
 assert.ok(htmlSources['laboratorio.html'].includes('id="sensor-plot-point"'), 'Sensor response visualization missing');
 assert.ok(htmlSources['laboratorio.html'].includes('id="lab-notebook-template"'), 'Guided student notebook template missing');

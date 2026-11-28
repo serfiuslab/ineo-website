@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#ffffff" />
+    <meta name="description" content="Explore o catálogo bibliográfico dos pesquisadores consultados e a evolução histórica da produção recuperada pelo OpenAlex." />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Publicações | INEO" />
+    <meta property="og:description" content="Publicações dos pesquisadores consultados, gráfico histórico e catálogo atualizado pelo OpenAlex." />
+    <title>Publicações | INEO</title>
+    <link rel="icon" href="assets/ineo-logo.png" type="image/png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css?v=20261128-landing" />
+    <script src="app.js?v=20261128-landing" defer></script>
+  </head>
+  <body data-page="publications">
+    <a class="skip-link" href="#main" data-i18n="skip">Pular para o conteúdo</a>
+    <div class="reading-progress" aria-hidden="true"><span id="reading-progress-bar"></span></div>
+
+    <header class="site-header" id="top">
+      <div class="header-inner container">
+        <a class="brand" href="index.html#inicio" aria-label="INEO, início" data-i18n-aria="brandHome">
+          <span class="brand-crop"><img src="assets/ineo-logo.png" alt="INEO, Instituto Nacional de Eletrônica Orgânica e Sustentável" data-i18n-alt="officialLogoAlt" /></span>
+        </a>
+        <nav class="desktop-nav" aria-label="Navegação principal" data-i18n-aria="navLabel">
+          <a href="pesquisa.html" data-i18n="navResearch">Pesquisa</a>
+          <a href="index.html#rede" data-i18n="navNetwork">A Rede</a>
+          <a href="publicacoes.html" aria-current="page" data-i18n="navPublications">Publicações</a>
+          <a href="laboratorio.html" data-i18n="navVirtualLab">Laboratório Virtual</a>
+          <a href="historia.html" data-i18n="navHistory">História</a>
+        </nav>
+        <div class="header-actions">
+          <div class="language-switch" role="group" aria-label="Idioma / Language">
+            <button type="button" data-lang="pt" class="is-active" aria-pressed="true">PT</button>
+            <span aria-hidden="true"></span>
+            <button type="button" data-lang="en" aria-pressed="false">EN</button>
+          </div>
+          <a href="encontro.html" class="header-explore" data-i18n="navAnnual">Encontro INEO Anual</a>
+          <button class="menu-toggle" id="menu-toggle" type="button" aria-controls="mobile-nav" aria-expanded="false" aria-label="Abrir menu" data-i18n-aria="openMenu">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+      <nav class="mobile-nav" id="mobile-nav" aria-label="Navegação móvel" data-i18n-aria="mobileNavLabel" hidden>
+        <a href="index.html#inicio" data-i18n="navHome">Início</a>
+        <a href="pesquisa.html" data-i18n="navResearch">Pesquisa</a>
+        <a href="index.html#rede" data-i18n="navNetwork">A Rede</a>
+        <a href="publicacoes.html" aria-current="page" data-i18n="navPublications">Publicações</a>
+        <a href="laboratorio.html" data-i18n="navVirtualLab">Laboratório Virtual</a>
+        <a href="historia.html" data-i18n="navHistory">História</a>
+        <a href="galeria.html" data-i18n="navGallery">Galeria</a>
+        <a href="encontro.html" data-i18n="navAnnual">Encontro INEO Anual</a>
+      </nav>
+    </header>
+
+    <main id="main" class="publications-deep-page">
+      <section class="publications-section section-space container" id="publicacoes" aria-labelledby="publications-title"><div class="section-heading heading-split"><div><p class="section-kicker" data-i18n="publicationsKicker">CONHECIMENTO COMPARTILHADO</p><h1 id="publications-title" data-i18n-html="publicationsTitle">A produção científica <em>em um só lugar.</em></h1></div><p class="section-heading-aside" data-i18n="publicationsLead">Explore os artigos e revisões dos pesquisadores selecionados, recuperados pelo OpenAlex e organizados por ano.</p></div>
+        <div class="publication-trend" aria-labelledby="trend-heading">
+          <div class="trend-heading"><div><p class="section-kicker" data-i18n="trendKicker">2000 ATÉ HOJE · OPENALEX</p><h3 id="trend-heading" data-i18n="trendTitle">A trajetória da produção científica</h3><p data-i18n="trendLead">Explore os artigos e revisões dos pesquisadores consultados, ano a ano. Os marcos históricos mostram as fases do IMMP e do INEO.</p></div><div class="trend-actions"><div class="trend-view" role="group" aria-label="Visualização do gráfico" data-i18n-aria="trendViewLabel"><button type="button" data-trend-mode="annual" class="is-selected" aria-pressed="true" data-i18n="trendAnnual">Por ano</button><button type="button" data-trend-mode="cumulative" aria-pressed="false" data-i18n="trendCumulative">Acumulado</button></div><button type="button" class="trend-replay" id="trend-replay" data-i18n="trendReplay">Reproduzir evolução</button></div></div>
+          <div class="trend-highlights" aria-live="polite"><div class="trend-highlight"><span data-i18n="trendYearLabel">Ano selecionado</span><strong id="trend-focus-year">...</strong></div><div class="trend-highlight"><span data-i18n="trendAnnualLabel">Publicações no ano</span><strong id="trend-focus-annual">...</strong></div><div class="trend-highlight"><span data-i18n="trendSumLabel">Acumulado até o ano</span><strong id="trend-focus-total">...</strong></div></div>
+          <p class="trend-feedback" id="trend-feedback" role="status" data-i18n="trendLoading">Carregando histórico bibliográfico...</p>
+          <div class="trend-chart-scroll" tabindex="0" aria-label="Gráfico de publicações por ano, deslize horizontalmente para explorar" data-i18n-aria="trendScrollLabel"><div class="trend-chart" id="trend-chart" role="group" aria-label="Selecionar ano de publicação" data-i18n-aria="trendChartLabel"></div></div>
+          <div class="trend-milestones" aria-label="Marcos históricos da rede" data-i18n-aria="trendMilestonesLabel"><span><b>2001</b> <span data-i18n="trendMarkImmp">IMMP selecionado</span></span><span><b>2010</b> <span data-i18n="trendMarkIneo">INEO</span></span><span><b>2014</b> <span data-i18n="trendMarkRenewal">Edital do INEO</span></span><span><b>2025</b> <span data-i18n="trendMarkNew">Nova fase prevista (maio)</span></span></div>
+          <p class="trend-disclaimer" data-i18n="trendDisclaimer">Série exploratória do OpenAlex: artigos e revisões de 16 pesquisadores selecionados, sem atribuição institucional verificada. Inclui trabalhos anteriores à formação do IMMP/INEO e não mede, isoladamente, resultados da rede. Contagens únicas por DOI ou identificador OpenAlex; o ano atual ainda está incompleto. A lista detalhada abaixo permanece restrita à fase prevista a partir de 01/05/2025.</p>
+        </div>
+        <div class="catalog-shell"><div class="catalog-top"><div class="catalog-title"><span class="catalog-icon" aria-hidden="true">✳</span><span data-i18n="catalogTitle">Publicações dos pesquisadores</span><span class="catalog-status" data-i18n="catalogStatus">ATUALIZAÇÃO AUTOMÁTICA</span></div><span class="catalog-source">OpenAlex · ORCID · <span data-i18n="catalogPeriod">desde 01/05/2025</span></span></div>
+          <div class="catalog-filters"><label class="search-field"><span class="search-symbol" aria-hidden="true"></span><span class="sr-only" data-i18n="catalogSearchLabel">Buscar publicações</span><input type="search" id="publication-search" placeholder="Buscar título, autor ou DOI..." data-i18n-placeholder="catalogPlaceholder" /></label><select id="publication-year" aria-label="Filtrar por ano" data-i18n-aria="filterYear"><option value="all" data-i18n="catalogAllYears">Todos os anos</option></select><select id="publication-researcher" aria-label="Filtrar por pesquisador" data-i18n-aria="filterResearcher"><option value="all" data-i18n="catalogAllResearchers">Todos os pesquisadores</option></select></div>
+          <div class="publication-sync-status" id="publication-status" aria-live="polite"></div>
+          <div id="publication-results" class="publication-results" aria-live="polite"></div>
+          <div class="publication-more-wrap"><button id="publication-load-more" class="button button-outline" type="button" data-i18n="catalogMore" hidden>Carregar mais publicações</button></div>
+          <div class="catalog-bottom"><p data-i18n="catalogMethod">A inclusão de um artigo dependerá de verificação de vínculo com a rede. Metadados automáticos não equivalem a comprovação de financiamento pelo INEO.</p><a href="https://sites.google.com/unesp.br/ineo2020/in%C3%ADcio/publica%C3%A7%C3%B5es" target="_blank" rel="noopener noreferrer" data-i18n="catalogArchive">Acessar publicações do acervo anterior</a></div>
+        </div>
+      </section>
+
+    </main>
+
+    <footer class="site-footer"><div class="container footer-grid"><div class="footer-brand"><strong>INEO<span class="footer-dot">.</span></strong><p data-i18n="footerFullName">Instituto Nacional de Eletrônica Orgânica e Sustentável</p></div><div class="footer-links"><strong data-i18n="footerNavigate">Navegue</strong><a href="historia.html" data-i18n="navInstitute">O Instituto</a><a href="pesquisa.html" data-i18n="navResearch">Pesquisa</a><a href="index.html#rede" data-i18n="navNetwork">A Rede</a><a href="publicacoes.html" data-i18n="navPublications">Publicações</a><a href="historia.html" data-i18n="navHistory">História</a></div><div class="footer-links"><strong data-i18n="footerExplore">Descubra</strong><a href="laboratorio.html" data-i18n="navVirtualLab">Laboratório Virtual</a><a href="laboratorio.html" data-i18n="navExplore">Explorar a ciência</a><a href="galeria.html" data-i18n="navGallery">Galeria</a><a href="encontro.html" data-i18n="navAnnual">Encontro INEO Anual</a><a href="https://sites.google.com/unesp.br/ineo2020/in%C3%ADcio" target="_blank" rel="noopener noreferrer" data-i18n="footerLegacy">Acervo institucional anterior</a></div><div class="footer-links"><strong data-i18n="footerContact">Contato e canais</strong><a href="mailto:ineo.social@gmail.com">ineo.social@gmail.com</a><a href="https://www.youtube.com/channel/UCWodZrO5kmt6QFDrZiXugHg" target="_blank" rel="noopener noreferrer">YouTube INEO</a></div></div><div class="container footer-bottom"><span>© <span id="current-year"></span> INEO.</span><span data-i18n="footerPrototype">Protótipo de desenvolvimento. Informações institucionais em revisão.</span><a href="#top" data-i18n="backTop">Voltar ao topo</a></div></footer>
+  </body>
+</html>

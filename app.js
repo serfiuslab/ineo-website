@@ -12,7 +12,7 @@ const translations = {
     navHome: 'Início', navInstitute: 'O Instituto', navResearch: 'Pesquisa', navNetwork: 'A Rede', navPublications: 'Publicações', navActivities: 'Atividades', navExplore: 'Explorar a ciência', navHistory: 'História', navGallery: 'Galeria', navAnnual: 'Encontro INEO Anual', navVirtualLab: 'Laboratório Virtual',
     heroEyebrow: 'CIÊNCIA BRASILEIRA EM REDE', heroTitle: 'O futuro da eletrônica <em>começa nas moléculas.</em>',
     heroLead: 'Uma rede brasileira que conecta materiais avançados, dispositivos e inteligência artificial para investigar soluções em energia, saúde, agricultura e sustentabilidade.',
-    heroCtaExplore: 'Comece a explorar', heroCtaInstitute: 'Conheça o INEO', heroTag1: 'Pesquisa colaborativa', heroTag2: 'Ciência e formação',
+    heroCtaExplore: 'Conheça as pesquisas', heroCtaInstitute: 'Explore a rede', heroTag1: 'Pesquisa colaborativa', heroTag2: 'Ciência e formação',
     sciencePanelLabel: 'Exploração interativa da eletrônica orgânica', labLabel: 'EXPLORE O INVISÍVEL', pauseMotion: 'Pausar animação', resumeMotion: 'Retomar animação',
     scienceTabsLabel: 'Etapas da explicação', stageStructureTab: 'Estrutura', stageChargeTab: 'Cargas', stageDeviceTab: 'Dispositivos',
     labCaptionKicker: 'DO MICROSCÓPICO AO COTIDIANO', labDisclaimer: 'Ilustração conceitual, não representa dados experimentais.', schemaLabel: 'VISUALIZAÇÃO ESQUEMÁTICA',
@@ -32,6 +32,11 @@ const translations = {
     quickGovernance: 'História do INEO', quickGovernanceDesc: 'Da eletrônica orgânica à rede nacional',
     researchKicker: 'NOSSAS FRENTES DE PESQUISA', researchTitle: 'Da matéria fundamental <em>ao mundo real.</em>',
     researchLead: 'O novo projeto organiza suas aplicações em quatro eixos estratégicos. Todos combinam ciência fundamental, desenvolvimento de materiais e avaliação de seu impacto.',
+    homeFocusTitle: 'Quatro frentes. <em>Uma ciência em rede.</em>', homeFocusLead: 'Energia, saúde, agricultura e eletrônica sustentável: quatro caminhos para investigar como materiais orgânicos se transformam em tecnologia.',
+    homeFocus1Desc: 'Luz, cargas elétricas e novas formas de armazenar energia.', homeFocus2Desc: 'Interfaces sensíveis para monitorar sinais biológicos.',
+    homeFocus3Desc: 'Sensores para entender as condições do solo, da água e do ambiente.', homeFocus4Desc: 'Materiais e dispositivos avaliados ao longo de todo o ciclo de vida.',
+    homeFocusAction: 'Conheça esta pesquisa', homeFocusAll: 'Explorar as quatro frentes', homeFocusNote: 'Animações científicas conceituais. Explore as perguntas e os métodos por trás de cada frente.',
+    homeFocusGridLabel: 'Quatro frentes de pesquisa, deslize horizontalmente no celular',
     research1Category: 'ENERGIA RENOVÁVEL', research1Title: 'Conversão e armazenamento', research1Desc: 'Como transformar luz em eletricidade e armazená-la em dispositivos mais leves? A rede investiga células solares orgânicas (OPV), baterias flexíveis e supercapacitores, relacionando materiais, interfaces e arquitetura ao funcionamento.',
     research2Category: 'SAÚDE', research2Title: 'Biossensores e diagnóstico', research2Desc: 'Como identificar um sinal biológico com um dispositivo portátil? O projeto explora superfícies sensíveis, transdução elétrica e eletrônica vestível para detecção e acompanhamento de marcadores de interesse humano e animal.',
     research3Category: 'AGRICULTURA', research3Title: 'Sensoriamento ambiental', research3Desc: 'Que informações podemos obter diretamente do solo e da água? A proposta investiga sensores de parâmetros ambientais e interfaces com o meio real para apoiar decisões em agricultura de precisão e gestão dos recursos naturais.',
@@ -64,8 +69,10 @@ const translations = {
     discoveryCaveat: 'Um material orgânico não é automaticamente sustentável. O INEO investiga síntese mais verde, reuso, biodegradabilidade e impactos ao longo do ciclo de vida dos dispositivos.',
     networkKicker: 'UMA REDE, MUITAS PERSPECTIVAS', networkTitle: 'A ciência avança <em>em conexão.</em>',
     networkLead: 'A proposta do novo INEO articula sete polos científicos e administrativos, promovendo colaboração, formação e acesso compartilhado à infraestrutura de pesquisa em diferentes regiões do Brasil.',
-    networkFullList: 'Consultar lista de pesquisadores', networkSelectLabel: 'POLOS DA REDE', networkDetailKicker: 'POLO SELECIONADO',
+    networkFullList: 'Consultar o acervo histórico de pesquisadores', networkSelectLabel: 'POLOS DA REDE', networkDetailKicker: 'POLO SELECIONADO',
     networkDetailDesc: 'O polo integra o modelo de articulação proposto para o novo INEO. A composição atualizada de pesquisadores e coordenações será publicada após verificação institucional.',
+    homeMapAria: 'Mapa ilustrativo dos polos no Brasil', homeMapTitle: 'Rede de polos no Brasil', homeMapDesc: 'Mapa dos estados do Brasil. Selecione um polo para iluminar a região geográfica relacionada.',
+    homeMapNote: 'Os estados representam abrangência geográfica ilustrativa. Alguns pinos usam cidades de referência, não sedes confirmadas. Pesquisadores e instituições aguardam validação.',
     publicationsKicker: 'CONHECIMENTO COMPARTILHADO', publicationsTitle: 'A produção científica <em>em um só lugar.</em>',
     publicationsLead: 'Explore artigos e revisões publicados desde 1º de maio de 2025, início previsto da nova fase do INEO, recuperados pelo OpenAlex e organizados por ano. O vínculo de cada trabalho com o projeto requer validação.',
     trendKicker: '2000 ATÉ HOJE · OPENALEX', trendTitle: 'A trajetória da produção científica',
@@ -97,6 +104,8 @@ const translations = {
     footerFullName: 'Instituto Nacional de Eletrônica Orgânica e Sustentável', footerNavigate: 'Navegue', footerExplore: 'Descubra', footerLegacy: 'Acervo institucional anterior', footerContact: 'Contato e canais',
     footerPrototype: 'Protótipo de desenvolvimento. Informações institucionais em revisão.', backTop: 'Voltar ao topo',
     pageTitle: 'INEO | Eletrônica Orgânica e Sustentável', pageDescription: 'INEO: uma rede brasileira de pesquisa em eletrônica orgânica e sustentável para energia, saúde, agricultura e novas tecnologias.',
+    researchPageTitle: 'Pesquisa | INEO', researchPageDescription: 'Conheça os quatro eixos estratégicos de pesquisa do INEO, suas perguntas científicas e ilustrações interativas.',
+    publicationsPageTitle: 'Publicações | INEO', publicationsPageDescription: 'Explore o catálogo bibliográfico dos pesquisadores consultados e a evolução histórica da produção recuperada pelo OpenAlex.',
     historyPageTitle: 'História do INEO | Eletrônica Orgânica', historyPageDescription: 'Conheça as origens da eletrônica orgânica, os polímeros condutores e a trajetória do IMMP ao INEO.',
     galleryPageTitle: 'Galeria de fotos | INEO', galleryPageDescription: 'Fotografias do Encontro INEO 2026 e do acervo histórico da rede.',
     eventPageTitle: 'Encontro INEO Anual | INEO', eventPageDescription: 'Consulte os anais do Workshop INEO 2026 na Even3 e conheça os encontros da rede.',
@@ -159,7 +168,7 @@ const translations = {
     navHome: 'Home', navInstitute: 'The Institute', navResearch: 'Research', navNetwork: 'The Network', navPublications: 'Publications', navActivities: 'Activities', navExplore: 'Explore the science', navHistory: 'History', navGallery: 'Gallery', navAnnual: 'INEO Annual Meeting', navVirtualLab: 'Virtual Laboratory',
     heroEyebrow: 'BRAZILIAN SCIENCE, CONNECTED', heroTitle: 'The future of electronics <em>begins with molecules.</em>',
     heroLead: 'A Brazilian research network connecting advanced materials, devices and artificial intelligence to explore solutions for energy, health, agriculture and sustainability.',
-    heroCtaExplore: 'Start exploring', heroCtaInstitute: 'Meet INEO', heroTag1: 'Collaborative research', heroTag2: 'Science and education',
+    heroCtaExplore: 'Explore our research', heroCtaInstitute: 'Explore the network', heroTag1: 'Collaborative research', heroTag2: 'Science and education',
     sciencePanelLabel: 'Interactive organic electronics exploration', labLabel: 'EXPLORE THE INVISIBLE', pauseMotion: 'Pause animation', resumeMotion: 'Resume animation',
     scienceTabsLabel: 'Explanation stages', stageStructureTab: 'Structure', stageChargeTab: 'Charge', stageDeviceTab: 'Devices',
     labCaptionKicker: 'FROM MOLECULES TO EVERYDAY LIFE', labDisclaimer: 'Conceptual illustration; not experimental data.', schemaLabel: 'SCHEMATIC VISUALIZATION',
@@ -179,6 +188,11 @@ const translations = {
     quickGovernance: 'INEO history', quickGovernanceDesc: 'From organic electronics to a national network',
     researchKicker: 'OUR RESEARCH AREAS', researchTitle: 'From fundamental science <em>to the real world.</em>',
     researchLead: 'The renewed project focuses its applications on four strategic areas. Each brings together fundamental science, materials development and impact assessment.',
+    homeFocusTitle: 'Four research areas. <em>One connected network.</em>', homeFocusLead: 'Energy, health, agriculture and sustainable electronics: four approaches to investigate how organic materials become technologies.',
+    homeFocus1Desc: 'Light, electrical charges and new ways to store energy.', homeFocus2Desc: 'Sensitive interfaces for monitoring biological signals.',
+    homeFocus3Desc: 'Sensors to understand soil, water and environmental conditions.', homeFocus4Desc: 'Materials and devices assessed throughout their life cycle.',
+    homeFocusAction: 'Explore this research', homeFocusAll: 'Explore all four areas', homeFocusNote: 'Conceptual scientific animations. Discover the research questions and methods behind each area.',
+    homeFocusGridLabel: 'Four research areas, swipe horizontally on mobile',
     research1Category: 'RENEWABLE ENERGY', research1Title: 'Conversion and storage', research1Desc: 'How can light be converted into electricity and stored in lighter devices? The network investigates organic solar cells (OPVs), flexible batteries and supercapacitors, connecting materials, interfaces and device architecture to operation.',
     research2Category: 'HEALTH', research2Title: 'Biosensors and diagnostics', research2Desc: 'How can a portable device detect a biological signal? The project explores sensitive surfaces, electrical transduction and wearable electronics to detect and monitor markers relevant to human and animal health.',
     research3Category: 'AGRICULTURE', research3Title: 'Environmental sensing', research3Desc: 'What can we learn directly from soil and water? The proposal investigates sensors of environmental parameters and real-world interfaces to support precision agriculture and responsible management of natural resources.',
@@ -211,8 +225,10 @@ const translations = {
     discoveryCaveat: 'An organic material is not automatically sustainable. INEO investigates greener synthesis, reuse, biodegradability and environmental impacts across the device life cycle.',
     networkKicker: 'ONE NETWORK, MANY PERSPECTIVES', networkTitle: 'Science moves forward <em>through connections.</em>',
     networkLead: 'The renewed INEO proposal connects seven scientific and administrative hubs, fostering collaboration, training and shared access to research facilities across Brazil.',
-    networkFullList: 'Browse the researcher directory', networkSelectLabel: 'RESEARCH HUBS', networkDetailKicker: 'SELECTED HUB',
+    networkFullList: 'Browse the historical researcher directory', networkSelectLabel: 'RESEARCH HUBS', networkDetailKicker: 'SELECTED HUB',
     networkDetailDesc: 'This hub is part of the proposed network structure. Updated researcher and leadership rosters will be published after institutional verification.',
+    homeMapAria: 'Illustrative map of INEO research hubs in Brazil', homeMapTitle: 'Brazil research hubs', homeMapDesc: 'Map of Brazilian states. Select a hub to highlight the corresponding geographical area.',
+    homeMapNote: 'States show illustrative geographic coverage. Some markers use reference cities, not confirmed headquarters. Researchers and institutional affiliations still require validation.',
     publicationsKicker: 'KNOWLEDGE SHARED', publicationsTitle: 'Scientific output <em>in one place.</em>',
     publicationsLead: 'Explore articles and reviews published since May 1, 2025, the planned start of the renewed INEO, retrieved from OpenAlex and grouped by year. Project attribution for each work requires verification.',
     trendKicker: '2000 TO TODAY · OPENALEX', trendTitle: 'The journey of scientific publishing',
@@ -244,6 +260,8 @@ const translations = {
     footerFullName: 'National Institute of Organic and Sustainable Electronics', footerNavigate: 'Navigate', footerExplore: 'Discover', footerLegacy: 'Previous institutional archive', footerContact: 'Contact and channels',
     footerPrototype: 'Development prototype. Institutional information under review.', backTop: 'Back to top',
     pageTitle: 'INEO | Organic and Sustainable Electronics', pageDescription: 'INEO: a Brazilian research network advancing organic and sustainable electronics for energy, health, agriculture and emerging technologies.',
+    researchPageTitle: 'Research | INEO', researchPageDescription: 'Explore INEO’s four strategic research areas, their scientific questions and interactive conceptual illustrations.',
+    publicationsPageTitle: 'Publications | INEO', publicationsPageDescription: 'Explore the queried researchers’ bibliography and historical OpenAlex publication trends.',
     historyPageTitle: 'INEO History | Organic Electronics', historyPageDescription: 'Explore the origins of organic electronics, conducting polymers and the path from IMMP to INEO.',
     galleryPageTitle: 'Photo Gallery | INEO', galleryPageDescription: 'Photographs from the INEO 2026 Meeting and the network’s historical archive.',
     eventPageTitle: 'INEO Annual Meeting | INEO', eventPageDescription: 'Access the INEO Workshop 2026 proceedings on Even3 and learn about the network’s meetings.',
@@ -311,6 +329,16 @@ const regionNames = [
   { pt: 'São Carlos', en: 'São Carlos' },
   { pt: 'Santa Catarina', en: 'Santa Catarina' },
   { pt: 'São Paulo', en: 'São Paulo' }
+];
+// Geographical reference points, not verified institutional headquarters.
+const networkMapRegions = [
+  { states: ['SP'], cities: [['Campinas', -47.0608, -22.9056]] },
+  { states: ['AC','AP','AM','PA','RO','RR','TO','AL','BA','CE','MA','PB','PE','PI','RN','SE','DF','GO','MT','MS'], cities: [['Manaus',-60.0217,-3.119],['Recife',-34.877,-8.0476],['Brasília',-47.8828,-15.7939]] },
+  { states: ['PR'], cities: [['Curitiba', -49.2733, -25.4284]] },
+  { states: ['RJ','MG'], cities: [['Rio de Janeiro',-43.2096,-22.9035],['Belo Horizonte',-43.9378,-19.9208]] },
+  { states: ['SP'], cities: [['São Carlos', -47.8908, -22.0175]] },
+  { states: ['SC'], cities: [['Florianópolis', -48.5482, -27.5949]] },
+  { states: ['SP'], cities: [['São Paulo', -46.6333, -23.5505]] }
 ];
 
 const state = {
@@ -407,6 +435,41 @@ function renderRegions() {
   const description = document.createElement('p');
   description.textContent = t('networkDetailDesc');
   detail.append(kicker, title, description);
+  renderNetworkMap();
+}
+
+function renderNetworkMap() {
+  const markers = $('#home-map-pins');
+  if (!markers) return;
+  const selected = networkMapRegions[state.region];
+  const activeStates = new Set(selected.states);
+  document.querySelectorAll('.home-map-state').forEach(path => {
+    path.classList.toggle('is-highlighted', activeStates.has(path.dataset.uf));
+  });
+  markers.replaceChildren();
+  const svgNS = 'http://www.w3.org/2000/svg';
+  const svg = (tag, attrs) => {
+    const node = document.createElementNS(svgNS, tag);
+    for (const [key, value] of Object.entries(attrs)) node.setAttribute(key, value);
+    return node;
+  };
+  selected.cities.forEach(([city, lon, lat], index) => {
+    const x = 100 + (lon + 73.9856) * 18.4;
+    const y = 50 + (5.2673 - lat) * 18.4;
+    const marker = svg('g', { class: 'home-map-pin', transform: `translate(${x.toFixed(1)} ${y.toFixed(1)})` });
+    const glyph = svg('g', { class: 'home-map-pin-glyph', style: `animation-delay:${index * 140}ms` });
+    glyph.append(
+      svg('circle', { class: 'home-map-pin-wave', cx: 0, cy: 0, r: 16 }),
+      svg('circle', { class: 'home-map-pin-anchor', cx: 0, cy: 0, r: 7 }),
+      svg('line', { x1: 0, y1: -7, x2: 0, y2: -40, class: 'home-map-pin-stem' }),
+      svg('circle', { class: 'home-map-pin-head', cx: 0, cy: -46, r: 14 })
+    );
+    const label = svg('text', { class: 'home-map-pin-label', x: 0, y: -72, 'text-anchor': 'middle' });
+    label.textContent = city;
+    glyph.append(label);
+    marker.append(glyph);
+    markers.append(marker);
+  });
 }
 
 function normalize(text) {
