@@ -51,6 +51,20 @@ const labTranslations = {
     responseSignal: 'Sinal relativo (unidades arbitrárias)',
     sensorChallenge: 'O que acontece quando aumentamos a concentração, mas o receptor não reconhece o alvo? Compare os dois casos.',
     sensorExplanation: 'A curva didática usa uma função saturante simples, inspirada em modelos de ocupação de sítios. A resposta de sensores reais depende de afinidade, interferentes, ruído, arquitetura e calibração. O gráfico não representa limite de detecção nem desempenho de diagnóstico.',
+    notebookKicker: 'MODO INVESTIGAÇÃO', notebookTitle: 'Seu caderno de cientista',
+    notebookLead: 'Escreva uma hipótese, registre dois cenários e compare os resultados antes de concluir.',
+    notebookHypothesis: 'MINHA HIPÓTESE', notebookHypothesisHint: 'O que eu acho que vai acontecer?',
+    notebookTrials: 'REGISTRE DOIS TESTES', notebookTrialHint: 'Ajuste os controles acima e salve o cenário A. Mude apenas uma variável, se possível, e salve o cenário B.',
+    notebookTrialA: 'Cenário A', notebookTrialB: 'Cenário B', notebookCaptureA: 'Registrar A', notebookCaptureB: 'Registrar B',
+    notebookEmpty: 'Ainda não registrado. Configure o experimento e use o botão acima.', notebookResponse: 'Resposta ilustrativa',
+    notebookCompareEmpty: 'Registre A e B para comparar a mudança na resposta do modelo.',
+    notebookComparison: 'Diferença B − A:', notebookUnchanged: 'Nenhum controle foi alterado.',
+    notebookSingleChange: 'Só uma variável foi alterada:', notebookMultipleChanges: 'Mais de uma variável mudou. Para isolar uma causa, altere apenas uma por vez.',
+    notebookConclusion: 'MINHA CONCLUSÃO', notebookConclusionHint: 'A hipótese foi confirmada? O que este modelo não consegue explicar?',
+    notebookDownload: 'Baixar relatório (.txt)', notebookClear: 'Limpar caderno',
+    notebookPrivacy: 'As anotações ficam nesta página enquanto ela estiver aberta. O relatório é gerado no seu dispositivo, sem enviar respostas ao INEO. Os valores são ilustrativos.',
+    notebookReportTitle: 'INEO | Caderno de investigação', notebookNotWritten: '(não preenchido)',
+    notebookModelNotice: 'Simulação qualitativa, sem medições reais. Não usar como dado experimental.',
     teacherKicker: 'PARA ALUNOS E PROFESSORES', teacherTitle: 'Leve a investigação <em>para a sala de aula.</em>',
     teacherDescription: 'Comece com uma previsão, varie um parâmetro por vez, registre observações e discuta onde o modelo simplificado deixa de representar um dispositivo real. Os controles também funcionam com teclado e em celulares.',
     teacherStep1: 'Formule uma hipótese', teacherStep2: 'Teste os controles', teacherStep3: 'Compare e explique',
@@ -118,6 +132,20 @@ const labTranslations = {
     responseSignal: 'Relative signal (arbitrary units)',
     sensorChallenge: 'What happens when concentration increases but the receptor does not recognize the target? Compare both cases.',
     sensorExplanation: 'The educational curve uses a simple saturating function inspired by site-occupancy models. Real sensor responses depend on affinity, interferents, noise, architecture and calibration. The curve does not represent detection limits or diagnostic performance.',
+    notebookKicker: 'INVESTIGATION MODE', notebookTitle: 'Your scientist’s notebook',
+    notebookLead: 'Write a hypothesis, record two setups and compare the results before drawing a conclusion.',
+    notebookHypothesis: 'MY HYPOTHESIS', notebookHypothesisHint: 'What do I think will happen?',
+    notebookTrials: 'RECORD TWO TRIALS', notebookTrialHint: 'Adjust the controls above and save setup A. If possible, change only one variable and save setup B.',
+    notebookTrialA: 'Setup A', notebookTrialB: 'Setup B', notebookCaptureA: 'Record A', notebookCaptureB: 'Record B',
+    notebookEmpty: 'Not recorded yet. Adjust the experiment and use the button above.', notebookResponse: 'Illustrative response',
+    notebookCompareEmpty: 'Record A and B to compare changes in the model response.',
+    notebookComparison: 'Difference B − A:', notebookUnchanged: 'No control was changed.',
+    notebookSingleChange: 'Only one variable changed:', notebookMultipleChanges: 'More than one variable changed. To isolate a cause, change only one at a time.',
+    notebookConclusion: 'MY CONCLUSION', notebookConclusionHint: 'Was the hypothesis supported? What can this model not explain?',
+    notebookDownload: 'Download report (.txt)', notebookClear: 'Clear notebook',
+    notebookPrivacy: 'Notes stay on this page while it is open. Your device generates the report without sending answers to INEO. All values are illustrative.',
+    notebookReportTitle: 'INEO | Investigation notebook', notebookNotWritten: '(not filled in)',
+    notebookModelNotice: 'Qualitative simulation, not real measurements. Do not use as experimental data.',
     teacherKicker: 'FOR STUDENTS AND TEACHERS', teacherTitle: 'Bring investigation <em>into the classroom.</em>',
     teacherDescription: 'Start with a prediction, change one parameter at a time, record observations and discuss where the simplified model stops representing a real device. Controls work with keyboards and on phones.',
     teacherStep1: 'Make a hypothesis', teacherStep2: 'Test the controls', teacherStep3: 'Compare and explain',
@@ -174,8 +202,141 @@ function sensorSignal(concentration, matching) {
   const occupancy = concentration / (concentration + 30);
   return 0.04 + occupancy * (matching ? 0.95 : 0.065);
 }
+function labScenario(type, values) {
+  if (type === 'oled') return { values: { oledVoltage: values.oledVoltage, oledColor: values.oledColor, oledContact: values.oledContact }, score: oledIntensity(values.oledVoltage, values.oledColor, values.oledContact) };
+  if (type === 'solar') return { values: { solarLight: values.solarLight, solarCollection: values.solarCollection }, score: solarSignal(values.solarLight, values.solarCollection) };
+  if (type === 'sensor') return { values: { sensorConcentration: values.sensorConcentration, sensorSpecificity: values.sensorSpecificity }, score: sensorSignal(values.sensorConcentration, values.sensorSpecificity === 'matching') };
+  throw new Error('Unknown laboratory experiment');
+}
 
 const number = (value, digits) => new Intl.NumberFormat(labState.lang === 'pt' ? 'pt-BR' : 'en-US', { minimumFractionDigits: digits, maximumFractionDigits: digits }).format(value);
+const labNotebooks = new Map();
+
+function scenarioParameters(type, values) {
+  if (type === 'oled') return [
+    [labText('voltage'), `${number(values.oledVoltage, 1)} V`],
+    [labText('emissionColor'), labText(values.oledColor)],
+    [labText('oledContactLabel'), labText(`oledContact${values.oledContact[0].toUpperCase()}${values.oledContact.slice(1)}`)]
+  ];
+  if (type === 'solar') return [
+    [labText('illumination'), `${values.solarLight}%`],
+    [labText('collection'), `${values.solarCollection}%`]
+  ];
+  return [
+    [labText('concentration'), String(values.sensorConcentration)],
+    [labText('recognition'), labText(values.sensorSpecificity)]
+  ];
+}
+
+function scenarioResult(type, score) {
+  return type === 'sensor' ? `${number(score, 2)} ${labState.lang === 'pt' ? 'u.a.' : 'a.u.'}` : `${number(score * 100, 1)}%`;
+}
+
+function notebookComparison(type, a, b) {
+  if (!a || !b) return labText('notebookCompareEmpty');
+  const changeKeys = Object.keys(a.values).filter(key => a.values[key] !== b.values[key]);
+  const delta = b.score - a.score;
+  const magnitude = type === 'sensor' ? number(Math.abs(delta), 2) : number(Math.abs(delta) * 100, 1);
+  const units = type === 'sensor' ? (labState.lang === 'pt' ? 'u.a.' : 'a.u.') : (labState.lang === 'pt' ? 'pontos percentuais' : 'percentage points');
+  let explanation = labText('notebookMultipleChanges');
+  if (changeKeys.length === 0) explanation = labText('notebookUnchanged');
+  if (changeKeys.length === 1) {
+    const index = Object.keys(b.values).indexOf(changeKeys[0]);
+    const changed = scenarioParameters(type, b.values)[index];
+    explanation = `${labText('notebookSingleChange')} ${changed?.[0] ?? changeKeys[0]}.`;
+  }
+  return `${labText('notebookComparison')} ${delta < -0.000001 ? '−' : delta > 0.000001 ? '+' : ''}${magnitude} ${units}. ${explanation}`;
+}
+
+function renderNotebook(type) {
+  const notebook = labNotebooks.get(type);
+  const { node, trials } = notebook;
+  for (const slot of ['a', 'b']) {
+    const target = node.querySelector(`[data-trial="${slot}"]`);
+    const trial = trials[slot];
+    target.replaceChildren();
+    if (!trial) { target.textContent = labText('notebookEmpty'); continue; }
+    const list = document.createElement('dl');
+    for (const [label, value] of scenarioParameters(type, trial.values)) {
+      const item = document.createElement('div');
+      const term = document.createElement('dt');
+      const detail = document.createElement('dd');
+      term.textContent = label;
+      detail.textContent = value;
+      item.append(term, detail);
+      list.append(item);
+    }
+    const result = document.createElement('p');
+    result.className = 'lab-trial-score';
+    result.textContent = `${labText('notebookResponse')}: ${scenarioResult(type, trial.score)}`;
+    target.append(list, result);
+  }
+  node.querySelector('.lab-comparison').textContent = notebookComparison(type, trials.a, trials.b);
+}
+
+function notebookReport(type) {
+  const { node, trials, section } = labNotebooks.get(type);
+  const report = [labText('notebookReportTitle'), section.querySelector('h2').textContent.trim(), '',
+    labText('notebookHypothesis'), node.querySelector('.lab-hypothesis').value.trim() || labText('notebookNotWritten'), ''];
+  for (const slot of ['a', 'b']) {
+    report.push(labText(slot === 'a' ? 'notebookTrialA' : 'notebookTrialB'));
+    const trial = trials[slot];
+    if (!trial) { report.push(labText('notebookEmpty'), ''); continue; }
+    report.push(...scenarioParameters(type, trial.values).map(([label, value]) => `${label}: ${value}`));
+    report.push(`${labText('notebookResponse')}: ${scenarioResult(type, trial.score)}`, '');
+  }
+  report.push(notebookComparison(type, trials.a, trials.b), '', labText('notebookConclusion'),
+    node.querySelector('.lab-conclusion').value.trim() || labText('notebookNotWritten'), '', labText('notebookModelNotice'));
+  return report.join('\n');
+}
+
+function initLabNotebooks() {
+  const template = labElement('lab-notebook-template');
+  for (const [sectionId, type] of [['oled', 'oled'], ['solar', 'solar'], ['biossensor', 'sensor']]) {
+    const section = labElement(sectionId);
+    const node = template.content.firstElementChild.cloneNode(true);
+    section.append(node);
+    const trials = { a: null, b: null };
+    labNotebooks.set(type, { node, trials, section });
+    node.querySelectorAll('[data-capture]').forEach(button => button.addEventListener('click', () => {
+      trials[button.dataset.capture] = labScenario(type, labState);
+      renderNotebook(type);
+    }));
+    node.querySelector('.lab-clear').addEventListener('click', () => {
+      trials.a = null;
+      trials.b = null;
+      node.querySelectorAll('textarea').forEach(field => { field.value = ''; });
+      renderNotebook(type);
+    });
+    node.querySelector('.lab-download').addEventListener('click', () => {
+      const blob = new Blob([notebookReport(type)], { type: 'text/plain;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const link = document.createElement('a');
+      link.href = url;
+      link.download = `ineo-investigacao-${type}.txt`;
+      document.body.append(link);
+      link.click();
+      link.remove();
+      window.setTimeout(() => URL.revokeObjectURL(url), 1000);
+    });
+  }
+}
+
+function initLabMobileFeedback() {
+  for (const [type, sectionId] of [['oled', 'oled'], ['solar', 'solar'], ['sensor', 'biossensor']]) {
+    const controls = labElement(sectionId).querySelector('.experiment-controls');
+    const feedback = document.createElement('div');
+    feedback.className = 'lab-mobile-feedback';
+    feedback.innerHTML = '<span data-lab="notebookResponse"></span><strong aria-live="polite"></strong>';
+    feedback.dataset.mobileFeedback = type;
+    controls.insertBefore(feedback, controls.querySelector('.control-kicker').nextSibling);
+  }
+}
+
+function updateMobileFeedback(type, score) {
+  const feedback = document.querySelector(`[data-mobile-feedback="${type}"] strong`);
+  if (feedback) feedback.textContent = scenarioResult(type, score);
+}
 
 function updateOled() {
   const { oledVoltage: voltage, oledColor: color, oledContact: contact } = labState;
@@ -183,6 +344,7 @@ function updateOled() {
   const value = oledIntensity(voltage, color, contact);
   const carriers = oledCarrierActivity(voltage, color, contact);
   const active = value > .001;
+  updateMobileFeedback('oled', value);
   labElement('oled-voltage-output').textContent = `${number(labState.oledVoltage, 1)} V`;
   labElement('oled-meter').style.width = `${Math.round(100 * value)}%`;
   labElement('oled-photons').style.opacity = String(active ? Math.min(1, .15 + value * 1.1) : 0);
@@ -219,6 +381,7 @@ function updateOled() {
 
 function updateSolar() {
   const signal = solarSignal(labState.solarLight, labState.solarCollection);
+  updateMobileFeedback('solar', signal);
   labElement('solar-light-output').textContent = `${labState.solarLight}%`;
   labElement('solar-collection-output').textContent = `${labState.solarCollection}%`;
   labElement('solar-meter').style.width = `${Math.round(signal * 100)}%`;
@@ -234,6 +397,7 @@ function updateSensor() {
   const matching = labState.sensorSpecificity === 'matching';
   const concentration = labState.sensorConcentration;
   const signal = sensorSignal(concentration, matching);
+  updateMobileFeedback('sensor', signal);
   const occupancy = concentration / (concentration + 30);
   labElement('sensor-concentration-output').textContent = String(concentration);
   labElement('sensor-readout').textContent = number(signal, 2);
@@ -259,8 +423,10 @@ function setLabLanguage(language) {
   document.querySelectorAll('[data-lab]').forEach(node => { node.textContent = labText(node.dataset.lab); });
   document.querySelectorAll('[data-lab-html]').forEach(node => { node.innerHTML = labText(node.dataset.labHtml); });
   document.querySelectorAll('[data-lab-aria]').forEach(node => { node.setAttribute('aria-label', labText(node.dataset.labAria)); });
+  document.querySelectorAll('[data-lab-placeholder]').forEach(node => { node.setAttribute('placeholder', labText(node.dataset.labPlaceholder)); });
   labElement('lab-motion').textContent = labText(labState.paused ? 'resumeMotion' : 'pauseMotion');
   updateAllExperiments();
+  for (const type of labNotebooks.keys()) renderNotebook(type);
 }
 
 function updateMotion() {
@@ -270,6 +436,8 @@ function updateMotion() {
 }
 
 function initLaboratory() {
+  initLabNotebooks();
+  initLabMobileFeedback();
   const bindSlider = (id, field, update) => labElement(id).addEventListener('input', event => {
     labState[field] = Number(event.target.value);
     update();

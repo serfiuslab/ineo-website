@@ -11,9 +11,9 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="styles.css" />
-    <link rel="stylesheet" href="laboratorio.css?v=20261128-oled-physics" />
+    <link rel="stylesheet" href="laboratorio.css?v=20261128-inquiry" />
     <script src="app.js?v=20261128-virtual-lab" defer></script>
-    <script src="laboratorio.js?v=20261128-oled-physics" defer></script>
+    <script src="laboratorio.js?v=20261128-inquiry" defer></script>
   </head>
   <body data-page="lab">
     <a class="skip-link" href="#main" data-i18n="skip">Pular para o conteúdo</a>
@@ -123,6 +123,22 @@
         </div>
         <div class="investigation-strip"><div><small data-lab="challenge">DESAFIO PARA INVESTIGAR</small><p data-lab="sensorChallenge">O que acontece quando aumentamos a concentração, mas o receptor não reconhece o alvo? Compare os dois casos.</p></div><details><summary data-lab="understand">Entenda o fenômeno</summary><p data-lab="sensorExplanation">A curva didática usa uma função saturante simples, inspirada em modelos de ocupação de sítios. A resposta de sensores reais depende de afinidade, interferentes, ruído, arquitetura e calibração. O gráfico não representa limite de detecção nem desempenho de diagnóstico.</p></details></div>
       </section>
+
+      <template id="lab-notebook-template">
+        <div class="lab-notebook">
+          <div class="lab-notebook-heading"><div><p class="section-kicker" data-lab="notebookKicker">MODO INVESTIGAÇÃO</p><h3 data-lab="notebookTitle">Seu caderno de cientista</h3><p data-lab="notebookLead">Escreva uma hipótese, registre dois cenários e compare os resultados antes de concluir.</p></div><span class="lab-notebook-mark" aria-hidden="true">A ↔ B</span></div>
+          <label class="lab-note-field"><span data-lab="notebookHypothesis">MINHA HIPÓTESE</span><textarea class="lab-hypothesis" rows="3" maxlength="800" placeholder="O que eu acho que vai acontecer?" data-lab-placeholder="notebookHypothesisHint"></textarea></label>
+          <div class="lab-capture-heading"><strong data-lab="notebookTrials">REGISTRE DOIS TESTES</strong><p data-lab="notebookTrialHint">Ajuste os controles acima e salve o cenário A. Mude apenas uma variável, se possível, e salve o cenário B.</p></div>
+          <div class="lab-trial-grid">
+            <article class="lab-trial"><div class="lab-trial-top"><strong data-lab="notebookTrialA">Cenário A</strong><button type="button" data-capture="a" data-lab="notebookCaptureA">Registrar A</button></div><div class="lab-trial-result" data-trial="a" aria-live="polite"></div></article>
+            <article class="lab-trial"><div class="lab-trial-top"><strong data-lab="notebookTrialB">Cenário B</strong><button type="button" data-capture="b" data-lab="notebookCaptureB">Registrar B</button></div><div class="lab-trial-result" data-trial="b" aria-live="polite"></div></article>
+          </div>
+          <p class="lab-comparison" aria-live="polite"></p>
+          <label class="lab-note-field"><span data-lab="notebookConclusion">MINHA CONCLUSÃO</span><textarea class="lab-conclusion" rows="3" maxlength="1200" placeholder="A hipótese foi confirmada? O que este modelo não consegue explicar?" data-lab-placeholder="notebookConclusionHint"></textarea></label>
+          <div class="lab-notebook-footer"><button type="button" class="lab-download" data-lab="notebookDownload">Baixar relatório (.txt)</button><button type="button" class="lab-clear" data-lab="notebookClear">Limpar caderno</button></div>
+          <p class="lab-notebook-privacy" data-lab="notebookPrivacy">As anotações ficam nesta página enquanto ela estiver aberta. O relatório é gerado no seu dispositivo, sem enviar respostas ao INEO. Os valores são ilustrativos.</p>
+        </div>
+      </template>
 
       <section class="lab-classroom container" aria-labelledby="classroom-title"><div><p class="section-kicker" data-lab="teacherKicker">PARA ALUNOS E PROFESSORES</p><h2 id="classroom-title" data-lab-html="teacherTitle">Leve a investigação <em>para a sala de aula.</em></h2><p data-lab="teacherDescription">Comece com uma previsão, varie um parâmetro por vez, registre observações e discuta onde o modelo simplificado deixa de representar um dispositivo real. Os controles também funcionam com teclado e em celulares.</p></div><div class="lab-classroom-steps"><span data-lab="teacherStep1">Formule uma hipótese</span><span data-lab="teacherStep2">Teste os controles</span><span data-lab="teacherStep3">Compare e explique</span></div></section>
       <section class="lab-end container"><p data-lab="scienceDisclaimer">Estas simulações são recursos didáticos qualitativos desenvolvidos para divulgação científica. Valores, curvas, limiares, seletividade e trajetórias são ilustrativos, não medições do INEO nem previsões validadas para dispositivos reais.</p><a href="index.html#publicacoes" class="text-link" data-lab="readResearch">Explorar publicações dos pesquisadores</a></section>

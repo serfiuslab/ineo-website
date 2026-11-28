@@ -6,7 +6,7 @@ import vm from 'node:vm';
 const file = fs.readFileSync(path.resolve(import.meta.dirname, '../laboratorio.js'), 'utf8');
 const models = file.slice(file.indexOf('const clamp ='), file.indexOf('const number ='));
 assert.ok(models.includes('function oledIntensity'), 'Model source missing');
-const { oledIntensity, oledOnset, oledPhotonEnergy, oledCarrierActivity, solarSignal, sensorSignal } = vm.runInNewContext(`${models}\n({ oledIntensity, oledOnset, oledPhotonEnergy, oledCarrierActivity, solarSignal, sensorSignal })`);
+const { oledIntensity, oledOnset, oledPhotonEnergy, oledCarrierActivity, solarSignal, sensorSignal, labScenario } = vm.runInNewContext(`${models}\n({ oledIntensity, oledOnset, oledPhotonEnergy, oledCarrierActivity, solarSignal, sensorSignal, labScenario })`);
 
 assert.equal(oledIntensity(0), 0, 'OLED should show no modeled emission with no voltage');
 assert.equal(oledCarrierActivity(0, 'blue', 'standard'), 0, 'No OLED carriers should be visible at zero applied bias');
@@ -27,5 +27,13 @@ assert.equal(sensorSignal(0, true), sensorSignal(0, false), 'Sensor background s
 assert.ok(sensorSignal(100, true) > sensorSignal(20, true), 'Sensor response should rise with concentration');
 assert.ok(sensorSignal(60, true) > sensorSignal(60, false) * 2, 'Matched sensor should respond much more than an unmatched sensor');
 assert.ok(sensorSignal(100, true) < 1, 'Illustrative sensor output should saturate below one');
+const startingState = { oledVoltage: 3.5, oledColor: 'blue', oledContact: 'standard', solarLight: 70, solarCollection: 75, sensorConcentration: 50, sensorSpecificity: 'matching' };
+const firstOledTrial = labScenario('oled', startingState);
+const changedOledTrial = labScenario('oled', { ...startingState, oledColor: 'red' });
+assert.ok(firstOledTrial.score < changedOledTrial.score, 'Notebook should capture the model response under different OLED materials');
+assert.equal(firstOledTrial.values.oledColor, 'blue', 'Notebook should retain the first scenario independently');
+assert.equal(labScenario('solar', startingState).score, solarSignal(70, 75), 'Notebook should report the actual solar simulation score');
+assert.equal(labScenario('sensor', startingState).score, sensorSignal(50, true), 'Notebook should report the actual sensor simulation score');
+assert.equal(labScenario('sensor', { ...startingState, sensorSpecificity: 'nonmatching' }).score, sensorSignal(50, false), 'Recorded sensor selectivity must match the model');
 
-console.log('Virtual Laboratory models passed: OLED emitters, injection barriers, onset, carriers, solar collection, biosensor specificity and saturation.');
+console.log('Virtual Laboratory models passed: OLED emitters, injection barriers, onset, carriers, solar collection, biosensor specificity, saturation and scenario capture.');
