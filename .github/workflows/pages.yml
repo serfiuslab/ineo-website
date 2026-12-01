@@ -46,9 +46,32 @@ jobs:
           touch dist/.nojekyll
 
       - name: Refresh OpenAlex publication catalogue
+        id: openalex
+        continue-on-error: true
         env:
           OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
         run: node scripts/sync-openalex.mjs --output dist/content/openalex.json
+
+      # A temporary API quota failure must not block gallery/text-only releases.
+      # Reuse the last successfully published catalogue, never the empty source fixture.
+      - name: Preserve last published OpenAlex data if refresh fails
+        if: ${{ steps.openalex.outcome == 'failure' }}
+        run: |
+          echo "::warning::OpenAlex refresh failed; preserving the previous public catalogue. Configure OPENALEX_API_KEY to restore normal updates."
+          curl --fail --silent --show-error --location --retry 3 --retry-delay 3 --max-time 60 \
+            'https://serfiuslab.github.io/ineo-website/content/openalex.json' \
+            --output dist/content/openalex.json
+          node -e '
+            const data = require("./dist/content/openalex.json");
+            if (data.schemaVersion !== 1 || data.periodStart !== "2025-05-01" ||
+                data.historicalTrend?.periodStart !== "2000-01-01" ||
+                data.coverage?.queriedOrcids !== 101 ||
+                !Array.isArray(data.historicalTrend.years) || !Array.isArray(data.publications) ||
+                !data.generatedAt) {
+              throw new Error("The published OpenAlex data is missing or incompatible; deployment safely stopped.");
+            }
+            console.log(`Reused previously published OpenAlex catalogue from ${data.generatedAt}.`);
+          '
 
       - name: Configure Pages
         uses: actions/configure-pages@v5
