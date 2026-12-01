@@ -4,7 +4,7 @@ import path from 'node:path';
 import vm from 'node:vm';
 
 const root = path.resolve(import.meta.dirname, '..');
-const htmlFiles = ['index.html', 'pesquisa.html', 'publicacoes.html', 'historia.html', 'galeria.html', 'encontro.html', 'laboratorio.html'];
+const htmlFiles = ['index.html', 'pesquisa.html', 'publicacoes.html', 'historia.html', 'galeria.html', 'galeria-2023.html', 'encontro.html', 'laboratorio.html'];
 const htmlSources = Object.fromEntries(htmlFiles.map(file => [file, fs.readFileSync(path.join(root, file), 'utf8')]));
 const html = htmlSources['index.html'];
 const researchHtml = htmlSources['pesquisa.html'];
@@ -14,6 +14,7 @@ const css = fs.readFileSync(path.join(root, 'styles.css'), 'utf8');
 const subpageCss = fs.readFileSync(path.join(root, 'subpages.css'), 'utf8');
 const historyJs = fs.readFileSync(path.join(root, 'history.js'), 'utf8');
 const galleryJs = fs.readFileSync(path.join(root, 'gallery.js'), 'utf8');
+const albumJs = fs.readFileSync(path.join(root, 'album.js'), 'utf8');
 const laboratoryJs = fs.readFileSync(path.join(root, 'laboratorio.js'), 'utf8');
 const laboratoryCss = fs.readFileSync(path.join(root, 'laboratorio.css'), 'utf8');
 const publications = JSON.parse(fs.readFileSync(path.join(root, 'content/publications.json'), 'utf8'));
@@ -156,16 +157,18 @@ assert.ok(subpageCss.includes('.timeline-scene-bio') && subpageCss.includes('pre
 const galleryMatch = galleryJs.match(/const galleryPhotos = ([\s\S]+?);/);
 assert.ok(galleryMatch, 'Cannot locate gallery data');
 const galleryPhotos = vm.runInNewContext(`(${galleryMatch[1]})`);
-assert.equal(galleryPhotos.length, 18, 'Expected 18 photographs across the 2002–2026 network archive');
+assert.equal(galleryPhotos.length, 12, 'Main gallery should stay concise after adding the annual album');
 assert.equal(new Set(galleryPhotos.map(photo => photo.src)).size, galleryPhotos.length, 'Gallery photos must not be duplicated');
 assert.ok(galleryPhotos.every(photo => photo.src.startsWith('assets/gallery/') && fs.existsSync(path.join(root, photo.src))), 'Gallery photos must be bundled locally');
 assert.ok(galleryPhotos.every(photo => fs.statSync(path.join(root, photo.src)).size > 10000), 'Gallery photo files must not be empty');
 assert.ok(galleryPhotos.every(photo => ['recent', 'annual2024', 'workshop', 'archive'].includes(photo.group) && photo.pt?.length > 10 && photo.en?.length > 10), 'Every gallery photo needs a known section and bilingual caption');
-for (const [group, expected] of [['recent', 3], ['annual2024', 1], ['workshop', 8], ['archive', 6]]) {
+for (const [group, expected] of [['recent', 3], ['annual2024', 1], ['workshop', 2], ['archive', 6]]) {
   assert.equal(galleryPhotos.filter(photo => photo.group === group).length, expected, `Unexpected gallery count in ${group}`);
 }
 assert.equal(galleryPhotos.filter(photo => photo.src.startsWith('assets/gallery/encontro-ineo-2026-')).length, 3, 'Only three nonduplicated 2026 photographs must be included');
-assert.equal(galleryPhotos.filter(photo => photo.src.startsWith('assets/gallery/workshop-ineo-2023-')).length, 6, 'Six restored Workshop INEO 2023 photos must be included');
+for (let index = 1; index <= 6; index += 1) {
+  assert.ok(fs.existsSync(path.join(root, `assets/gallery/workshop-ineo-2023-0${index}.webp`)), 'Previously restored Workshop INEO 2023 photos must remain archived');
+}
 for (const src of ['encontro-immp-2002.jpg', 'workshop-ineo-2010.jpg', 'encontro-ineo-2023-grupo.webp', 'encontro-ineo-2024-grupo.webp']) {
   assert.ok(galleryPhotos.some(photo => photo.src === `assets/gallery/${src}`), `Missing new historical or annual meeting photo ${src}`);
 }
@@ -173,7 +176,32 @@ assert.ok(htmlSources['galeria.html'].includes('id="gallery-recent-grid"'), 'The
 assert.ok(htmlSources['galeria.html'].includes('id="gallery-2024-grid"'), 'The 2024 meeting gallery must be present');
 assert.ok(htmlSources['galeria.html'].includes('id="gallery-workshop-grid"'), 'The 2023 workshop gallery must be present');
 assert.ok(galleryJs.includes('Encontro INEO 2026') && galleryJs.includes('INEO Meeting 2026'), 'Both gallery languages need meeting captions');
-assert.ok(galleryJs.includes('Boas-vindas ao Workshop INEO 2023') && galleryJs.includes('Welcome to INEO Workshop 2023'), 'Workshop captions must be bilingual');
+assert.ok(galleryJs.includes('Workshop INEO 2023') && galleryJs.includes('INEO Workshop 2023'), 'Workshop captions must be bilingual');
+assert.ok(htmlSources['galeria.html'].includes('href="galeria-2023.html"'), 'The complete 2023 album must be linked from the main gallery');
+assert.ok(htmlSources['galeria-2023.html'].includes('data-album-year="2023"') && htmlSources['galeria-2023.html'].includes('id="album-grid"'), 'The standalone 2023 album must exist');
+assert.ok(htmlSources['galeria-2023.html'].includes('id="album-load-more"') && albumJs.includes('batchSize = 30'), 'The large album needs incremental loading');
+const album2023 = JSON.parse(fs.readFileSync(path.join(root, 'content/gallery-albums/2023.json'), 'utf8'));
+assert.equal(album2023.schemaVersion, 2, 'Unknown gallery album schema');
+assert.equal(album2023.year, '2023', 'Unexpected album year');
+assert.equal(album2023.photos.length, 302, 'The 2023 ZIP contains 302 photos');
+assert.equal(album2023.packs.length, 19, 'The 2023 gallery should have 19 on-demand packs');
+assert.equal(new Set(album2023.photos.map(photo => photo.name)).size, album2023.photos.length, 'Duplicate filenames in the 2023 album');
+const packBytes = album2023.packs.map(pack => {
+  assert.ok(/^[\w.-]+\.pack$/.test(pack.file), 'Unsafe album pack filename');
+  const fullPath = path.join(root, 'assets/gallery/album-packs/2023', pack.file);
+  assert.ok(fs.existsSync(fullPath), `Missing album pack ${pack.file}`);
+  assert.equal(fs.statSync(fullPath).size, pack.bytes, `Incorrect album pack size ${pack.file}`);
+  return fs.readFileSync(fullPath);
+});
+for (const photo of album2023.photos) {
+  assert.ok(/^[\w.-]+\.webp$/i.test(photo.name) && !photo.name.includes('..'), 'Unsafe image filename in the album');
+  assert.ok(Number.isInteger(photo.pack) && photo.pack >= 0 && photo.pack < album2023.packs.length, 'Invalid image pack reference');
+  assert.ok(Number.isInteger(photo.offset) && Number.isInteger(photo.bytes) && photo.bytes > 10000, 'Invalid image byte range');
+  const buffer = packBytes[photo.pack];
+  assert.ok(photo.offset >= 0 && photo.offset + photo.bytes <= buffer.byteLength, 'Album image extends outside its pack');
+  assert.equal(buffer.toString('ascii', photo.offset, photo.offset + 4), 'RIFF', 'Photo payload needs a valid WebP container');
+  assert.equal(buffer.toString('ascii', photo.offset + 8, photo.offset + 12), 'WEBP', 'Photo payload needs a valid WebP signature');
+}
 assert.ok(historyJs.includes("'assets/gallery/research-network-group.jpg'"), 'History photograph must be bundled locally');
 
 for (const item of publications.publications) {
