@@ -168,3 +168,7 @@ Filipe supplied 103 name/ORCID records matching all 103 people in the published 
 ## How to collaborate in future conversations
 
 When a new Codex task starts, read `AGENTS.md`, `PROJECT_CONTEXT.md` and `README.md`, inspect the current files, and continue from the repository state. Do not require Filipe to re-explain the white-background rule, bilingual requirement, official logo or scientific-portal concept. For new major decisions, ask one focused question at a time and keep the dialogue in Brazilian Portuguese unless requested otherwise.
+
+### 2024 annual meeting album (December 1, 2026)
+
+Filipe supplied `INEO_2024_Web.zip` with 68 photographs and approved reusing the 2023 album design. The 2024 album uses the same metadata-stripped WebP optimization, shared bilingual viewer, incremental display of 30 photos, lightbox and downloads, with eight packs totaling 8,927,826 bytes. Keep the 12 main-gallery previews unchanged, and link the 2024 album below its existing group photo. The original ZIP stays outside the public repository. The 2026 album awaits its own ZIP.

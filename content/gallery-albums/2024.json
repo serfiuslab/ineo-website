@@ -1,0 +1,448 @@
+{
+  "schemaVersion": 2,
+  "year": "2024",
+  "packs": [
+    {
+      "file": "2024-001.pack",
+      "bytes": 1223024
+    },
+    {
+      "file": "2024-002.pack",
+      "bytes": 1236026
+    },
+    {
+      "file": "2024-003.pack",
+      "bytes": 1164816
+    },
+    {
+      "file": "2024-004.pack",
+      "bytes": 1240746
+    },
+    {
+      "file": "2024-005.pack",
+      "bytes": 973728
+    },
+    {
+      "file": "2024-006.pack",
+      "bytes": 994912
+    },
+    {
+      "file": "2024-007.pack",
+      "bytes": 1105002
+    },
+    {
+      "file": "2024-008.pack",
+      "bytes": 989572
+    }
+  ],
+  "photos": [
+    {
+      "name": "IMG_5088.webp",
+      "pack": 0,
+      "offset": 0,
+      "bytes": 119008
+    },
+    {
+      "name": "IMG_5089.webp",
+      "pack": 0,
+      "offset": 119008,
+      "bytes": 68766
+    },
+    {
+      "name": "IMG_5090.webp",
+      "pack": 0,
+      "offset": 187774,
+      "bytes": 118254
+    },
+    {
+      "name": "IMG_5091.webp",
+      "pack": 0,
+      "offset": 306028,
+      "bytes": 71778
+    },
+    {
+      "name": "IMG_5092.webp",
+      "pack": 0,
+      "offset": 377806,
+      "bytes": 125506
+    },
+    {
+      "name": "IMG_5093.webp",
+      "pack": 0,
+      "offset": 503312,
+      "bytes": 137354
+    },
+    {
+      "name": "IMG_5094.webp",
+      "pack": 0,
+      "offset": 640666,
+      "bytes": 128608
+    },
+    {
+      "name": "IMG_5095.webp",
+      "pack": 0,
+      "offset": 769274,
+      "bytes": 100886
+    },
+    {
+      "name": "IMG_5096.webp",
+      "pack": 0,
+      "offset": 870160,
+      "bytes": 110898
+    },
+    {
+      "name": "IMG_5097.webp",
+      "pack": 0,
+      "offset": 981058,
+      "bytes": 90484
+    },
+    {
+      "name": "IMG_5098.webp",
+      "pack": 0,
+      "offset": 1071542,
+      "bytes": 62404
+    },
+    {
+      "name": "IMG_5099.webp",
+      "pack": 0,
+      "offset": 1133946,
+      "bytes": 89078
+    },
+    {
+      "name": "IMG_5100.webp",
+      "pack": 1,
+      "offset": 0,
+      "bytes": 86460
+    },
+    {
+      "name": "IMG_5101.webp",
+      "pack": 1,
+      "offset": 86460,
+      "bytes": 121050
+    },
+    {
+      "name": "IMG_5102.webp",
+      "pack": 1,
+      "offset": 207510,
+      "bytes": 54852
+    },
+    {
+      "name": "IMG_5103.webp",
+      "pack": 1,
+      "offset": 262362,
+      "bytes": 102110
+    },
+    {
+      "name": "IMG_5104.webp",
+      "pack": 1,
+      "offset": 364472,
+      "bytes": 73754
+    },
+    {
+      "name": "IMG_5105.webp",
+      "pack": 1,
+      "offset": 438226,
+      "bytes": 56438
+    },
+    {
+      "name": "IMG_5106.webp",
+      "pack": 1,
+      "offset": 494664,
+      "bytes": 78086
+    },
+    {
+      "name": "IMG_5107.webp",
+      "pack": 1,
+      "offset": 572750,
+      "bytes": 79212
+    },
+    {
+      "name": "IMG_5108.webp",
+      "pack": 1,
+      "offset": 651962,
+      "bytes": 61404
+    },
+    {
+      "name": "IMG_5109.webp",
+      "pack": 1,
+      "offset": 713366,
+      "bytes": 103752
+    },
+    {
+      "name": "IMG_5110.webp",
+      "pack": 1,
+      "offset": 817118,
+      "bytes": 122282
+    },
+    {
+      "name": "IMG_5111.webp",
+      "pack": 1,
+      "offset": 939400,
+      "bytes": 96864
+    },
+    {
+      "name": "IMG_5112.webp",
+      "pack": 1,
+      "offset": 1036264,
+      "bytes": 105398
+    },
+    {
+      "name": "IMG_5113.webp",
+      "pack": 1,
+      "offset": 1141662,
+      "bytes": 94364
+    },
+    {
+      "name": "IMG_5114.webp",
+      "pack": 2,
+      "offset": 0,
+      "bytes": 92532
+    },
+    {
+      "name": "IMG_5115.webp",
+      "pack": 2,
+      "offset": 92532,
+      "bytes": 105866
+    },
+    {
+      "name": "IMG_5116.webp",
+      "pack": 2,
+      "offset": 198398,
+      "bytes": 97340
+    },
+    {
+      "name": "IMG_5117.webp",
+      "pack": 2,
+      "offset": 295738,
+      "bytes": 88508
+    },
+    {
+      "name": "IMG_5118.webp",
+      "pack": 2,
+      "offset": 384246,
+      "bytes": 70294
+    },
+    {
+      "name": "IMG_5119.webp",
+      "pack": 2,
+      "offset": 454540,
+      "bytes": 91708
+    },
+    {
+      "name": "IMG_5120.webp",
+      "pack": 2,
+      "offset": 546248,
+      "bytes": 103904
+    },
+    {
+      "name": "IMG_5121.webp",
+      "pack": 2,
+      "offset": 650152,
+      "bytes": 109556
+    },
+    {
+      "name": "IMG_5122.webp",
+      "pack": 2,
+      "offset": 759708,
+      "bytes": 105982
+    },
+    {
+      "name": "IMG_5123.webp",
+      "pack": 2,
+      "offset": 865690,
+      "bytes": 99130
+    },
+    {
+      "name": "IMG_5124.webp",
+      "pack": 2,
+      "offset": 964820,
+      "bytes": 110980
+    },
+    {
+      "name": "IMG_5125.webp",
+      "pack": 2,
+      "offset": 1075800,
+      "bytes": 89016
+    },
+    {
+      "name": "IMG_5126.webp",
+      "pack": 3,
+      "offset": 0,
+      "bytes": 129874
+    },
+    {
+      "name": "IMG_5127.webp",
+      "pack": 3,
+      "offset": 129874,
+      "bytes": 129610
+    },
+    {
+      "name": "IMG_5128.webp",
+      "pack": 3,
+      "offset": 259484,
+      "bytes": 138626
+    },
+    {
+      "name": "IMG_5129.webp",
+      "pack": 3,
+      "offset": 398110,
+      "bytes": 100984
+    },
+    {
+      "name": "IMG_5130.webp",
+      "pack": 3,
+      "offset": 499094,
+      "bytes": 98244
+    },
+    {
+      "name": "IMG_5131.webp",
+      "pack": 3,
+      "offset": 597338,
+      "bytes": 96642
+    },
+    {
+      "name": "IMG_5132.webp",
+      "pack": 3,
+      "offset": 693980,
+      "bytes": 118822
+    },
+    {
+      "name": "IMG_5133.webp",
+      "pack": 3,
+      "offset": 812802,
+      "bytes": 86596
+    },
+    {
+      "name": "IMG_5134.webp",
+      "pack": 3,
+      "offset": 899398,
+      "bytes": 50100
+    },
+    {
+      "name": "IMG_5135.webp",
+      "pack": 3,
+      "offset": 949498,
+      "bytes": 64120
+    },
+    {
+      "name": "IMG_5136.webp",
+      "pack": 3,
+      "offset": 1013618,
+      "bytes": 227128
+    },
+    {
+      "name": "IMG_5137.webp",
+      "pack": 4,
+      "offset": 0,
+      "bytes": 170098
+    },
+    {
+      "name": "IMG_5138.webp",
+      "pack": 4,
+      "offset": 170098,
+      "bytes": 170818
+    },
+    {
+      "name": "IMG_5139.webp",
+      "pack": 4,
+      "offset": 340916,
+      "bytes": 281918
+    },
+    {
+      "name": "IMG_5140.webp",
+      "pack": 4,
+      "offset": 622834,
+      "bytes": 140724
+    },
+    {
+      "name": "IMG_5141.webp",
+      "pack": 4,
+      "offset": 763558,
+      "bytes": 87366
+    },
+    {
+      "name": "IMG_5142.webp",
+      "pack": 4,
+      "offset": 850924,
+      "bytes": 122804
+    },
+    {
+      "name": "IMG_5143.webp",
+      "pack": 5,
+      "offset": 0,
+      "bytes": 280354
+    },
+    {
+      "name": "IMG_5144.webp",
+      "pack": 5,
+      "offset": 280354,
+      "bytes": 202398
+    },
+    {
+      "name": "IMG_5145.webp",
+      "pack": 5,
+      "offset": 482752,
+      "bytes": 237666
+    },
+    {
+      "name": "IMG_5146.webp",
+      "pack": 5,
+      "offset": 720418,
+      "bytes": 274494
+    },
+    {
+      "name": "IMG_5147.webp",
+      "pack": 6,
+      "offset": 0,
+      "bytes": 263916
+    },
+    {
+      "name": "IMG_5148.webp",
+      "pack": 6,
+      "offset": 263916,
+      "bytes": 276828
+    },
+    {
+      "name": "IMG_5149.webp",
+      "pack": 6,
+      "offset": 540744,
+      "bytes": 279904
+    },
+    {
+      "name": "IMG_5150.webp",
+      "pack": 6,
+      "offset": 820648,
+      "bytes": 284354
+    },
+    {
+      "name": "IMG_5151.webp",
+      "pack": 7,
+      "offset": 0,
+      "bytes": 224474
+    },
+    {
+      "name": "IMG_5152.webp",
+      "pack": 7,
+      "offset": 224474,
+      "bytes": 226454
+    },
+    {
+      "name": "IMG_5153.webp",
+      "pack": 7,
+      "offset": 450928,
+      "bytes": 230090
+    },
+    {
+      "name": "IMG_5154.webp",
+      "pack": 7,
+      "offset": 681018,
+      "bytes": 192326
+    },
+    {
+      "name": "IMG_5155.webp",
+      "pack": 7,
+      "offset": 873344,
+      "bytes": 116228
+    }
+  ]
+}
