@@ -156,15 +156,24 @@ assert.ok(subpageCss.includes('.timeline-scene-bio') && subpageCss.includes('pre
 const galleryMatch = galleryJs.match(/const galleryPhotos = ([\s\S]+?);/);
 assert.ok(galleryMatch, 'Cannot locate gallery data');
 const galleryPhotos = vm.runInNewContext(`(${galleryMatch[1]})`);
-assert.equal(galleryPhotos.length, 14, 'Expected three INEO 2026 photographs, seven from 2023 and four other historical photographs');
-assert.ok(galleryPhotos.every(src => src.startsWith('assets/gallery/') && fs.existsSync(path.join(root, src))), 'Gallery photos must be bundled locally');
-assert.ok(galleryPhotos.every(src => fs.statSync(path.join(root, src)).size > 10000), 'Gallery photo files must not be empty');
-assert.equal(galleryPhotos.filter(src => src.startsWith('assets/gallery/encontro-ineo-2026-') && src.endsWith('.webp')).length, 3, 'Three INEO 2026 images must be included');
-assert.equal(galleryPhotos.filter(src => src.startsWith('assets/gallery/workshop-ineo-2023-') && src.endsWith('.webp')).length, 6, 'Six restored Workshop INEO 2023 photos must be included');
+assert.equal(galleryPhotos.length, 18, 'Expected 18 photographs across the 2002–2026 network archive');
+assert.equal(new Set(galleryPhotos.map(photo => photo.src)).size, galleryPhotos.length, 'Gallery photos must not be duplicated');
+assert.ok(galleryPhotos.every(photo => photo.src.startsWith('assets/gallery/') && fs.existsSync(path.join(root, photo.src))), 'Gallery photos must be bundled locally');
+assert.ok(galleryPhotos.every(photo => fs.statSync(path.join(root, photo.src)).size > 10000), 'Gallery photo files must not be empty');
+assert.ok(galleryPhotos.every(photo => ['recent', 'annual2024', 'workshop', 'archive'].includes(photo.group) && photo.pt?.length > 10 && photo.en?.length > 10), 'Every gallery photo needs a known section and bilingual caption');
+for (const [group, expected] of [['recent', 3], ['annual2024', 1], ['workshop', 8], ['archive', 6]]) {
+  assert.equal(galleryPhotos.filter(photo => photo.group === group).length, expected, `Unexpected gallery count in ${group}`);
+}
+assert.equal(galleryPhotos.filter(photo => photo.src.startsWith('assets/gallery/encontro-ineo-2026-')).length, 3, 'Only three nonduplicated 2026 photographs must be included');
+assert.equal(galleryPhotos.filter(photo => photo.src.startsWith('assets/gallery/workshop-ineo-2023-')).length, 6, 'Six restored Workshop INEO 2023 photos must be included');
+for (const src of ['encontro-immp-2002.jpg', 'workshop-ineo-2010.jpg', 'encontro-ineo-2023-grupo.webp', 'encontro-ineo-2024-grupo.webp']) {
+  assert.ok(galleryPhotos.some(photo => photo.src === `assets/gallery/${src}`), `Missing new historical or annual meeting photo ${src}`);
+}
 assert.ok(htmlSources['galeria.html'].includes('id="gallery-recent-grid"'), 'The recent meeting gallery must be present');
+assert.ok(htmlSources['galeria.html'].includes('id="gallery-2024-grid"'), 'The 2024 meeting gallery must be present');
 assert.ok(htmlSources['galeria.html'].includes('id="gallery-workshop-grid"'), 'The 2023 workshop gallery must be present');
-assert.ok(galleryJs.includes("'Encontro INEO 2026'") && galleryJs.includes("'INEO Meeting 2026'"), 'Both gallery languages need meeting captions');
-assert.ok(galleryJs.includes("'Boas-vindas ao Workshop INEO 2023'") && galleryJs.includes("'Welcome to INEO Workshop 2023'"), 'Workshop captions must be bilingual');
+assert.ok(galleryJs.includes('Encontro INEO 2026') && galleryJs.includes('INEO Meeting 2026'), 'Both gallery languages need meeting captions');
+assert.ok(galleryJs.includes('Boas-vindas ao Workshop INEO 2023') && galleryJs.includes('Welcome to INEO Workshop 2023'), 'Workshop captions must be bilingual');
 assert.ok(historyJs.includes("'assets/gallery/research-network-group.jpg'"), 'History photograph must be bundled locally');
 
 for (const item of publications.publications) {

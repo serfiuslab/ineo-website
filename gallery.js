@@ -1,67 +1,38 @@
-/* Recent meeting photos were supplied and cleared for public publication by INEO.
- * Workshop 2023 photos come from the public 2023 album on the legacy INEO site.
- * Other historical photos are web-resolution captures from its homepage carousel.
- * People and locations are not inferred without source verification.
+/* Event photos supplied by Filipe are identified by year. The 2002 IMMP and
+ * 2010 INEO photographs are original JPEGs extracted from supplied PDFs.
+ * The 2023 workshop album and remaining undated archival photos came from
+ * the legacy INEO site. Do not infer people or unverified event locations.
+ * Each entry keeps its own source, section and bilingual caption for editing.
  */
 
 const galleryPhotos = [
-  'assets/gallery/encontro-ineo-2026-01.webp',
-  'assets/gallery/encontro-ineo-2026-02.webp',
-  'assets/gallery/encontro-ineo-2026-03.webp',
-  'assets/gallery/ineo-workshop-2023.jpg',
-  'assets/gallery/workshop-ineo-2023-01.webp',
-  'assets/gallery/workshop-ineo-2023-02.webp',
-  'assets/gallery/workshop-ineo-2023-03.webp',
-  'assets/gallery/workshop-ineo-2023-04.webp',
-  'assets/gallery/workshop-ineo-2023-05.webp',
-  'assets/gallery/workshop-ineo-2023-06.webp',
-  'assets/gallery/research-network-group.jpg',
-  'assets/gallery/scientific-presentation.jpg',
-  'assets/gallery/laboratory-equipment.jpg',
-  'assets/gallery/flexible-electronics.jpg'
+  { src: 'assets/gallery/encontro-ineo-2026-01.webp', group: 'recent', pt: 'Encontro INEO 2026', en: 'INEO Meeting 2026' },
+  { src: 'assets/gallery/encontro-ineo-2026-02.webp', group: 'recent', pt: 'Encontro INEO 2026', en: 'INEO Meeting 2026' },
+  { src: 'assets/gallery/encontro-ineo-2026-03.webp', group: 'recent', pt: 'Encontro INEO 2026', en: 'INEO Meeting 2026' },
+  { src: 'assets/gallery/encontro-ineo-2024-grupo.webp', group: 'annual2024', pt: 'Encontro Anual do INEO 2024: fotografia coletiva', en: 'INEO Annual Meeting 2024: group photograph' },
+  { src: 'assets/gallery/encontro-ineo-2023-grupo.webp', group: 'workshop', pt: 'Encontro Anual do INEO 2023: fotografia coletiva', en: 'INEO Annual Meeting 2023: group photograph' },
+  { src: 'assets/gallery/ineo-workshop-2023.jpg', group: 'workshop', pt: 'Workshop INEO 2023', en: 'INEO Workshop 2023' },
+  { src: 'assets/gallery/workshop-ineo-2023-01.webp', group: 'workshop', pt: 'Boas-vindas ao Workshop INEO 2023', en: 'Welcome to INEO Workshop 2023' },
+  { src: 'assets/gallery/workshop-ineo-2023-02.webp', group: 'workshop', pt: 'Apresentação científica no Workshop INEO 2023', en: 'Scientific presentation at INEO Workshop 2023' },
+  { src: 'assets/gallery/workshop-ineo-2023-03.webp', group: 'workshop', pt: 'Público durante uma sessão do Workshop INEO 2023, registro 1', en: 'Audience during an INEO Workshop 2023 session, view 1' },
+  { src: 'assets/gallery/workshop-ineo-2023-04.webp', group: 'workshop', pt: 'Público durante uma sessão do Workshop INEO 2023, registro 2', en: 'Audience during an INEO Workshop 2023 session, view 2' },
+  { src: 'assets/gallery/workshop-ineo-2023-05.webp', group: 'workshop', pt: 'Público durante uma sessão do Workshop INEO 2023, registro 3', en: 'Audience during an INEO Workshop 2023 session, view 3' },
+  { src: 'assets/gallery/workshop-ineo-2023-06.webp', group: 'workshop', pt: 'Público durante uma sessão do Workshop INEO 2023, registro 4', en: 'Audience during an INEO Workshop 2023 session, view 4' },
+  { src: 'assets/gallery/workshop-ineo-2010.jpg', group: 'archive', pt: 'Workshop INEO 2010, Nazaré Paulista (SP), 29 a 31 de março', en: 'INEO Workshop 2010, Nazaré Paulista (SP), March 29–31' },
+  { src: 'assets/gallery/encontro-immp-2002.jpg', group: 'archive', pt: 'Encontro do IMMP, 2002: origens da rede', en: 'IMMP Meeting, 2002: origins of the network' },
+  { src: 'assets/gallery/research-network-group.jpg', group: 'archive', pt: 'Pesquisadores e integrantes da rede', en: 'Researchers and network participants' },
+  { src: 'assets/gallery/scientific-presentation.jpg', group: 'archive', pt: 'Apresentação em encontro científico', en: 'Presentation at a scientific meeting' },
+  { src: 'assets/gallery/laboratory-equipment.jpg', group: 'archive', pt: 'Infraestrutura de laboratório', en: 'Laboratory infrastructure' },
+  { src: 'assets/gallery/flexible-electronics.jpg', group: 'archive', pt: 'Dispositivo eletrônico flexível', en: 'Flexible electronic device' }
 ];
-const recentPhotoCount = 3;
-const workshopPhotoCount = 7;
 
-const photoCaptions = {
-  pt: [
-    'Encontro INEO 2026',
-    'Encontro INEO 2026',
-    'Encontro INEO 2026',
-    'Workshop INEO 2023',
-    'Boas-vindas ao Workshop INEO 2023',
-    'Apresentação científica no Workshop INEO 2023',
-    'Público durante uma sessão do Workshop INEO 2023 — registro 1',
-    'Público durante uma sessão do Workshop INEO 2023 — registro 2',
-    'Público durante uma sessão do Workshop INEO 2023 — registro 3',
-    'Público durante uma sessão do Workshop INEO 2023 — registro 4',
-    'Pesquisadores e integrantes da rede',
-    'Apresentação em encontro científico',
-    'Infraestrutura de laboratório',
-    'Dispositivo eletrônico flexível'
-  ],
-  en: [
-    'INEO Meeting 2026',
-    'INEO Meeting 2026',
-    'INEO Meeting 2026',
-    'INEO Workshop 2023',
-    'Welcome to INEO Workshop 2023',
-    'Scientific presentation at INEO Workshop 2023',
-    'Audience during a session of INEO Workshop 2023 — view 1',
-    'Audience during a session of INEO Workshop 2023 — view 2',
-    'Audience during a session of INEO Workshop 2023 — view 3',
-    'Audience during a session of INEO Workshop 2023 — view 4',
-    'Researchers and network participants',
-    'Presentation at a scientific meeting',
-    'Laboratory infrastructure',
-    'Flexible electronic device'
-  ]
-};
+const gallerySourceKeys = { recent: 'sourceRecent', annual2024: 'source2024', workshop: 'sourceWorkshop', archive: 'sourceArchive' };
 
 const galleryCopy = {
   pt: {
     title: 'Encontros e atividades da rede',
     sourceRecent: 'ENCONTRO INEO 2026',
+    source2024: 'ENCONTRO INEO 2024',
     sourceWorkshop: 'WORKSHOP INEO 2023',
     sourceArchive: 'ACERVO HISTÓRICO',
     count: (index, total) => `Foto ${index} de ${total}`
@@ -69,6 +40,7 @@ const galleryCopy = {
   en: {
     title: 'Network meetings and activities',
     sourceRecent: 'INEO MEETING 2026',
+    source2024: 'INEO MEETING 2024',
     sourceWorkshop: 'INEO WORKSHOP 2023',
     sourceArchive: 'HISTORICAL ARCHIVE',
     count: (index, total) => `Photo ${index} of ${total}`
@@ -78,24 +50,26 @@ const galleryCopy = {
 let galleryIndex = 0;
 let galleryLanguage = document.documentElement.lang === 'en' ? 'en' : 'pt';
 let lastPhotoTrigger = null;
-const galleryGrid = document.getElementById('gallery-grid');
-const galleryRecentGrid = document.getElementById('gallery-recent-grid');
-const galleryWorkshopGrid = document.getElementById('gallery-workshop-grid');
+const galleryGrids = {
+  recent: document.getElementById('gallery-recent-grid'),
+  annual2024: document.getElementById('gallery-2024-grid'),
+  workshop: document.getElementById('gallery-workshop-grid'),
+  archive: document.getElementById('gallery-grid')
+};
 const photoDialog = document.getElementById('photo-dialog');
 
 function photoSource(index, copy) {
-  if (index < recentPhotoCount) return copy.sourceRecent;
-  if (index < recentPhotoCount + workshopPhotoCount) return copy.sourceWorkshop;
-  return copy.sourceArchive;
+  return copy[gallerySourceKeys[galleryPhotos[index].group]];
 }
 
 function updateLightbox() {
   const copy = galleryCopy[galleryLanguage];
   const current = galleryIndex + 1;
-  document.getElementById('lightbox-image').src = galleryPhotos[galleryIndex];
-  document.getElementById('lightbox-image').alt = `${photoCaptions[galleryLanguage][galleryIndex]}, ${copy.count(current, galleryPhotos.length)}`;
+  const photo = galleryPhotos[galleryIndex];
+  document.getElementById('lightbox-image').src = photo.src;
+  document.getElementById('lightbox-image').alt = `${photo[galleryLanguage]}, ${copy.count(current, galleryPhotos.length)}`;
   document.getElementById('lightbox-counter').textContent = copy.count(current, galleryPhotos.length);
-  document.getElementById('lightbox-caption').textContent = photoCaptions[galleryLanguage][galleryIndex];
+  document.getElementById('lightbox-caption').textContent = photo[galleryLanguage];
 }
 
 function openPhoto(index, trigger) {
@@ -113,27 +87,23 @@ function shiftPhoto(offset) {
 function renderGallery(lang) {
   galleryLanguage = lang;
   const copy = galleryCopy[lang];
-  galleryGrid.replaceChildren();
-  galleryRecentGrid.replaceChildren();
-  galleryWorkshopGrid.replaceChildren();
-  galleryPhotos.forEach((src, index) => {
+  Object.values(galleryGrids).forEach(grid => grid.replaceChildren());
+  galleryPhotos.forEach((photo, index) => {
     const button = document.createElement('button');
     button.type = 'button';
     button.className = 'photo-tile';
-    button.setAttribute('aria-label', `${translations[lang].galleryOpen}: ${photoCaptions[lang][index]}, ${copy.count(index + 1, galleryPhotos.length)}`);
+    button.setAttribute('aria-label', `${translations[lang].galleryOpen}: ${photo[lang]}, ${copy.count(index + 1, galleryPhotos.length)}`);
     const image = document.createElement('img');
-    image.src = src;
+    image.src = photo.src;
     image.loading = index < 2 ? 'eager' : 'lazy';
-    image.alt = `${photoCaptions[lang][index]}, ${copy.count(index + 1, galleryPhotos.length)}`;
+    image.alt = `${photo[lang]}, ${copy.count(index + 1, galleryPhotos.length)}`;
     const content = document.createElement('span'); content.className = 'photo-tile-copy';
     const source = document.createElement('small'); source.textContent = photoSource(index, copy);
-    const title = document.createElement('strong'); title.textContent = photoCaptions[lang][index];
+    const title = document.createElement('strong'); title.textContent = photo[lang];
     content.append(source, title);
     button.append(image, content);
     button.addEventListener('click', () => openPhoto(index, button));
-    const group = index < recentPhotoCount ? galleryRecentGrid
-      : index < recentPhotoCount + workshopPhotoCount ? galleryWorkshopGrid : galleryGrid;
-    group.append(button);
+    galleryGrids[photo.group].append(button);
   });
   if (photoDialog.open) updateLightbox();
 }
