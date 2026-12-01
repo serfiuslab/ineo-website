@@ -4,7 +4,7 @@ import path from 'node:path';
 import vm from 'node:vm';
 
 const root = path.resolve(import.meta.dirname, '..');
-const htmlFiles = ['index.html', 'pesquisa.html', 'publicacoes.html', 'historia.html', 'galeria.html', 'galeria-2023.html', 'galeria-2024.html', 'encontro.html', 'laboratorio.html'];
+const htmlFiles = ['index.html', 'pesquisa.html', 'publicacoes.html', 'historia.html', 'galeria.html', 'galeria-2023.html', 'galeria-2024.html', 'galeria-2026.html', 'encontro.html', 'laboratorio.html'];
 const htmlSources = Object.fromEntries(htmlFiles.map(file => [file, fs.readFileSync(path.join(root, file), 'utf8')]));
 const html = htmlSources['index.html'];
 const researchHtml = htmlSources['pesquisa.html'];
@@ -151,29 +151,39 @@ for (const item of milestones) {
   }
 }
 assert.ok(htmlSources['historia.html'].includes('id="timeline-figure"') && htmlSources['historia.html'].includes('id="timeline-play"'), 'Interactive scientific timeline illustration or playback missing');
-assert.ok(htmlSources['galeria.html'].includes('href="galeria-2024.html"'), 'The complete 2024 album must be linked from the main gallery');
-assert.ok(htmlSources['galeria-2024.html'].includes('data-album-year="2024"') && htmlSources['galeria-2024.html'].includes('id="album-grid"') && htmlSources['galeria-2024.html'].includes('id="album-load-more"'), 'The standalone 2024 album must exist');
-const album2024 = JSON.parse(fs.readFileSync(path.join(root, 'content/gallery-albums/2024.json'), 'utf8'));
-assert.equal(album2024.schemaVersion, 2, 'Unknown gallery album schema');
-assert.equal(album2024.year, '2024', 'Unexpected album year');
-assert.equal(album2024.photos.length, 68, 'The 2024 ZIP contains 68 photos');
-assert.equal(album2024.packs.length, 8, 'The 2024 gallery should have eight on-demand packs');
-assert.equal(new Set(album2024.photos.map(photo => photo.name)).size, album2024.photos.length, 'Duplicate filenames in the 2024 album');
-const packBytes2024 = album2024.packs.map(pack => {
-  assert.ok(/^[\w.-]+\.pack$/.test(pack.file), 'Unsafe album pack filename');
-  const fullPath = path.join(root, 'assets/gallery/album-packs/2024', pack.file);
-  assert.ok(fs.existsSync(fullPath), `Missing album pack ${pack.file}`);
-  assert.equal(fs.statSync(fullPath).size, pack.bytes, `Incorrect album pack size ${pack.file}`);
-  return fs.readFileSync(fullPath);
-});
-for (const photo of album2024.photos) {
-  assert.ok(/^[\w.-]+\.webp$/i.test(photo.name) && !photo.name.includes('..'), 'Unsafe image filename in the album');
-  assert.ok(Number.isInteger(photo.pack) && photo.pack >= 0 && photo.pack < album2024.packs.length, 'Invalid image pack reference');
-  assert.ok(Number.isInteger(photo.offset) && Number.isInteger(photo.bytes) && photo.bytes > 10000, 'Invalid image byte range');
-  const buffer = packBytes2024[photo.pack];
-  assert.ok(photo.offset >= 0 && photo.offset + photo.bytes <= buffer.byteLength, 'Album image extends outside its pack');
-  assert.equal(buffer.toString('ascii', photo.offset, photo.offset + 4), 'RIFF', 'Photo payload needs a valid WebP container');
-  assert.equal(buffer.toString('ascii', photo.offset + 8, photo.offset + 12), 'WEBP', 'Photo payload needs a valid WebP signature');
+for (const [year, count] of [['2024', 68], ['2026', 399]]) {
+  const filename = `galeria-${year}.html`;
+  assert.ok(htmlSources['galeria.html'].includes(`href="${filename}"`), `The ${year} album must be linked from the main gallery`);
+  const page = htmlSources[filename];
+  assert.ok(page.includes(`data-album-year="${year}"`) && page.includes('id="album-grid"') && page.includes('id="album-load-more"'), `The standalone ${year} album must exist`);
+  const album = JSON.parse(fs.readFileSync(path.join(root, 'content/gallery-albums', `${year}.json`), 'utf8'));
+  assert.equal(album.schemaVersion, 2, 'Unknown gallery album schema');
+  assert.equal(album.year, year, 'Unexpected album year');
+  assert.equal(album.photos.length, count, `Unexpected photo count for ${year}`);
+  assert.equal(new Set(album.photos.map(photo => photo.name)).size, count, `Duplicate filenames in the ${year} album`);
+  if (year === '2026') {
+    assert.ok(album.photos.every(photo => photo.name !== 'IMG_5298.webp'), 'The 2026 overview group photo must not be repeated in the album');
+  }
+
+  const buffers = album.packs.map(pack => {
+    assert.ok(/^[\w.-]+\.pack$/.test(pack.file), 'Unsafe album pack filename');
+    const fullPath = path.join(root, 'assets/gallery/album-packs', year, pack.file);
+    const buffer = fs.readFileSync(fullPath);
+    assert.equal(buffer.length, pack.bytes, `Incorrect album pack size ${pack.file}`);
+    return buffer;
+  });
+  const offsets = buffers.map(() => 0);
+  for (const photo of album.photos) {
+    assert.ok(/^[\w.-]+\.webp$/i.test(photo.name) && !photo.name.includes('..'), 'Unsafe image filename in the album');
+    assert.ok(Number.isInteger(photo.pack) && photo.pack >= 0 && photo.pack < buffers.length, 'Invalid image pack reference');
+    const buffer = buffers[photo.pack];
+    assert.equal(photo.offset, offsets[photo.pack], 'Album image ranges must be consecutive');
+    assert.ok(Number.isInteger(photo.bytes) && photo.bytes > 10000 && photo.offset + photo.bytes <= buffer.length, 'Invalid image byte range');
+    assert.equal(buffer.toString('ascii', photo.offset, photo.offset + 4), 'RIFF', 'Photo payload needs a valid WebP container');
+    assert.equal(buffer.toString('ascii', photo.offset + 8, photo.offset + 12), 'WEBP', 'Photo payload needs a valid WebP signature');
+    offsets[photo.pack] += photo.bytes;
+  }
+  assert.deepEqual(offsets, buffers.map(buffer => buffer.length), 'All pack bytes must be indexed');
 }
 assert.ok(historyJs.includes('stopTimelinePlayback()') && historyJs.includes("['ArrowRight', 'ArrowLeft', 'Home', 'End']"), 'Timeline playback and keyboard navigation must remain available');
 assert.ok(subpageCss.includes('.timeline-scene-bio') && subpageCss.includes('prefers-reduced-motion'), 'Scientific timeline scenes must support reduced motion');
