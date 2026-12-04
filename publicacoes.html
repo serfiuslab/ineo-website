@@ -13,8 +13,8 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="styles.css?v=20261204-observatorio-publico" />
-    <script src="app.js?v=20261204-observatorio-publico" defer></script>
+    <link rel="stylesheet" href="styles.css?v=20261204-ineo-global-publico" />
+    <script src="app.js?v=20261204-ineo-global-publico" defer></script>
   </head>
   <body data-page="publications">
     <a class="skip-link" href="#main" data-i18n="skip">Pular para o conteúdo</a>
@@ -65,6 +65,13 @@
             <p data-i18n="observatoryFeatureLead">Acompanhe a evolução das publicações dos pesquisadores da rede. Explore dados do OpenAlex por ano, polo, instituição e tema, compare indicadores de acesso aberto e exporte o recorte em CSV.</p>
           </div>
           <a class="button button-primary" href="observatorio.html" data-i18n="openObservatory">Explorar o Observatório Científico</a>
+        </section>
+        <section class="observatory-feature global-feature" aria-labelledby="global-feature-title">
+          <div>
+            <h2 id="global-feature-title">INEO Global</h2>
+            <p data-i18n="globalFeature">Explore no mapa as coautorias internacionais dos pesquisadores da rede e as publicações que sustentam cada conexão.</p>
+          </div>
+          <a class="button button-primary" href="ineo-global.html" data-i18n="openGlobal">Explorar o INEO Global</a>
         </section>
         <div class="publication-trend" aria-labelledby="trend-heading">
           <div class="trend-heading"><div><p class="section-kicker" data-i18n="trendKicker">2000 ATÉ HOJE · OPENALEX</p><h3 id="trend-heading" data-i18n="trendTitle">A trajetória da produção científica</h3><p data-i18n="trendLead">Explore os artigos e revisões dos pesquisadores consultados, ano a ano. Os marcos históricos mostram as fases do IMMP e do INEO.</p></div><div class="trend-actions"><div class="trend-view" role="group" aria-label="Visualização do gráfico" data-i18n-aria="trendViewLabel"><button type="button" data-trend-mode="annual" class="is-selected" aria-pressed="true" data-i18n="trendAnnual">Por ano</button><button type="button" data-trend-mode="cumulative" aria-pressed="false" data-i18n="trendCumulative">Acumulado</button></div><button type="button" class="trend-replay" id="trend-replay" data-i18n="trendReplay">Reproduzir evolução</button></div></div>

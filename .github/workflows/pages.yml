@@ -37,6 +37,8 @@ jobs:
           node scripts/validate.mjs
           node scripts/test-openalex.mjs
           node scripts/test-laboratorio.mjs
+          node scripts/test-global.mjs
+          node --check ineo-global.js
 
       - name: Prepare static site
         run: |
@@ -72,6 +74,37 @@ jobs:
             }
             console.log(`Reused previously published OpenAlex catalogue from ${data.generatedAt}.`);
           '
+
+      - name: Refresh INEO Global snapshot
+        env:
+          OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
+          CATALOGUE_OUTCOME: ${{ steps.openalex.outcome }}
+        run: |
+          set -euo pipefail
+          stage=$(mktemp -d)
+          seed=content/global.json
+          base='https://serfiuslab.github.io/ineo-website/content'
+          fetch_snapshot() {
+            curl -fsSL --max-time 20 "$base/$1" -o "$stage/$1"
+          }
+          if fetch_snapshot global.json && fetch_snapshot global-publications.json &&
+            node --input-type=module -e '
+              import fs from "node:fs";
+              const [data, publications] = process.argv.slice(1).map(file => JSON.parse(fs.readFileSync(file)));
+              if (data.schemaVersion !== 1 || publications.schemaVersion !== 1 ||
+                  !data.syncedAt || data.syncedAt !== publications.syncedAt || !data.rows?.length ||
+                  !data.rows.every(row => publications.works?.[row.key]?.title)) process.exit(1);
+            ' "$stage/global.json" "$stage/global-publications.json"; then
+            cp "$stage/global.json" "$stage/global-publications.json" dist/content/
+            seed="$stage/global.json"
+          fi
+          if [ "$CATALOGUE_OUTCOME" != success ]; then
+            echo "::warning::Keeping the last valid INEO Global snapshot because the catalogue refresh failed."
+          elif ! INEO_GLOBAL_PREVIOUS="$seed" timeout 180s node scripts/build-global.mjs dist/content/openalex.json "$stage/next"; then
+            echo "::warning::INEO Global refresh failed; keeping the last valid snapshot."
+          else
+            cp "$stage/next/global.json" "$stage/next/global-publications.json" dist/content/
+          fi
 
       - name: Configure Pages
         uses: actions/configure-pages@v5

@@ -89,6 +89,12 @@ function setupFilters() {
   }
 }
 function updateUrl() {
+  const {from,to,person,hub,institution,topic,oa}=filters;
+  const global=new URLSearchParams();
+  for(const [key,value] of Object.entries({from,to,researcher:person,hub,affiliation:institution,topic,oa:oa==='any-open'?'open':oa})) {
+    if(value) global.set(key,value);
+  }
+  $('#intel-global-link').href='ineo-global.html'+(global.size?'?'+global:'');
   const state = new URLSearchParams();
   for (const [key,value] of Object.entries(filters)) {
     if (value) state.set(key,value);

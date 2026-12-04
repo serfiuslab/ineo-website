@@ -1,3 +1,5 @@
+export const normalize = value => String(value ?? '').normalize('NFD').replace(/\p{M}/gu, '').toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
+
 export function normalizeWorks(input, allowed, metadata = new Map()) {
   const byKey = new Map();
   const byId = new Map();

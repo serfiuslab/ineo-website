@@ -176,3 +176,7 @@ Filipe supplied `INEO_2024_Web.zip` with 68 photographs and approved reusing the
 ### Scientific Observatory publication (December 4, 2026)
 
 Filipe approved publishing the standalone scientific observatory linked from the Publications page. It uses a dated OpenAlex snapshot refreshed separately from the daily catalogue. The collaboration network and expertise explorer remain in the closed beta. The public snapshot contains the fields used by the observatory and omits the beta-only abstracts, keywords, and researcher profile links.
+
+### INEO Global (public website)
+
+The standalone international coauthorship map and its link under the Observatory in Publications were approved for the official site. The map and Observatory preserve supported filters when linking to each other. The daily Pages workflow refreshes the map only after a successful OpenAlex catalogue refresh and retains validated data when a refresh fails.

@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#ffffff" />
+    <meta name="description" content="Explore o catálogo bibliográfico dos pesquisadores consultados e a evolução histórica da produção recuperada pelo OpenAlex." />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="INEO Global | Publicações" />
+    <meta property="og:description" content="Publicações dos pesquisadores consultados, gráfico histórico e catálogo atualizado pelo OpenAlex." />
+    <title>INEO Global | Publicações</title>
+    <link rel="icon" href="assets/ineo-logo.png" type="image/png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css?v=20261204-ineo-global-publico" />
+    <script src="app.js?v=20261204-ineo-global-publico" defer></script>
+    <link rel="stylesheet" href="ineo-global.css" />
+    <script type="module" src="ineo-global.js"></script>
+  </head>
+  <body data-page="global">
+    <a class="skip-link" href="#main" data-i18n="skip">Pular para o conteúdo</a>
+    <div class="reading-progress" aria-hidden="true"><span id="reading-progress-bar"></span></div>
+
+    <header class="site-header" id="top">
+      <div class="header-inner container">
+        <a class="brand" href="./?v=20261128-network#inicio" aria-label="INEO, início" data-i18n-aria="brandHome">
+          <span class="brand-crop"><img src="assets/ineo-logo.png" alt="INEO, Instituto Nacional de Eletrônica Orgânica e Sustentável" data-i18n-alt="officialLogoAlt" /></span>
+        </a>
+        <nav class="desktop-nav" aria-label="Navegação principal" data-i18n-aria="navLabel">
+          <a href="pesquisa.html" data-i18n="navResearch">Pesquisa</a>
+          <a href="./?v=20261128-network#rede" data-i18n="navNetwork">A Rede</a>
+          <a href="publicacoes.html" aria-current="page" data-i18n="navPublications">Publicações</a>
+          <a href="laboratorio.html" data-i18n="navVirtualLab">Laboratório Virtual</a>
+          <a href="historia.html" data-i18n="navHistory">História</a>
+          <a href="galeria.html" data-i18n="navGallery">Galeria</a>
+        </nav>
+        <div class="header-actions">
+          <div class="language-switch" role="group" aria-label="Idioma / Language">
+            <button type="button" data-lang="pt" class="is-active" aria-pressed="true">PT</button>
+            <span aria-hidden="true"></span>
+            <button type="button" data-lang="en" aria-pressed="false">EN</button>
+          </div>
+          <a href="encontro.html" class="header-explore" data-i18n="navAnnual">Encontro INEO Anual</a>
+          <button class="menu-toggle" id="menu-toggle" type="button" aria-controls="mobile-nav" aria-expanded="false" aria-label="Abrir menu" data-i18n-aria="openMenu">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+      <nav class="mobile-nav" id="mobile-nav" aria-label="Navegação móvel" data-i18n-aria="mobileNavLabel" hidden>
+        <a href="./?v=20261128-network#inicio" data-i18n="navHome">Início</a>
+        <a href="pesquisa.html" data-i18n="navResearch">Pesquisa</a>
+        <a href="./?v=20261128-network#rede" data-i18n="navNetwork">A Rede</a>
+        <a href="publicacoes.html" aria-current="page" data-i18n="navPublications">Publicações</a>
+        <a href="laboratorio.html" data-i18n="navVirtualLab">Laboratório Virtual</a>
+        <a href="historia.html" data-i18n="navHistory">História</a>
+        <a href="galeria.html" data-i18n="navGallery">Galeria</a>
+        <a href="encontro.html" data-i18n="navAnnual">Encontro INEO Anual</a>
+      </nav>
+    </header>
+
+    <main id="main" class="container global-page">
+      <nav class="global-crumb" aria-label="Trilha de navegação" data-global-aria="breadcrumb"><a href="publicacoes.html" data-i18n="navPublications">Publicações</a> / <span aria-current="page">INEO Global</span></nav>
+      <header class="global-hero"><h1>INEO Global</h1><p data-global="tagline">Ciência brasileira conectada ao mundo.</p></header>
+      <p id="global-status" role="status"></p>
+      <section class="global-atlas" aria-labelledby="atlas-title">
+        <div class="global-atlas-head">
+          <div><h2 id="atlas-title" data-global="atlas">Mapa de coautorias</h2><p data-global="mapNote"></p></div>
+          <div class="global-tools">
+            <label><span data-global="mode"></span><select id="map-mode"><option value="links" data-global="links"></option><option value="heat" data-global="heat"></option><option value="institutions" data-global="institutions"></option></select></label>
+            <label><span data-global="mapSearch"></span><input type="search" id="map-search" autocomplete="off"></label>
+            <button id="global-reset" type="button" data-global="reset"></button>
+          </div>
+        </div>
+        <div id="map-search-results" class="global-search-results" hidden></div>
+        <div class="global-map-shell">
+          <div class="global-zoom"><button id="map-plus" type="button" aria-label="Zoom +" title="Zoom +">+</button><button id="map-minus" type="button" aria-label="Zoom −" title="Zoom −">−</button><button id="map-home" type="button" data-global="mapHome"></button></div>
+          <svg id="global-map" viewBox="0 0 1000 480" role="img" tabindex="0" aria-labelledby="atlas-title"></svg>
+          <div id="map-tooltip" hidden></div>
+          <div class="global-scale"><span data-global="lower"></span><i></i><span data-global="higher"></span></div>
+        </div>
+        <div class="global-timeline">
+          <label><span data-global="timeMode"></span><select id="time-mode"><option value="range" data-global="range"></option><option value="year" data-global="year"></option><option value="cumulative" data-global="cumulative"></option></select></label>
+          <label class="global-time-range"><span id="time-label"></span><input id="time-year" type="range" step="1"></label>
+          <button id="time-play" type="button" data-global="play"></button><button id="time-pause" type="button" data-global="pause"></button><button id="time-reset" type="button" data-global="restart"></button>
+          <label><span data-global="speed"></span><select id="time-speed"><option value="2500">0.5×</option><option value="1250" selected>1×</option><option value="625">2×</option></select></label>
+          <label class="global-check"><input id="map-motion" type="checkbox"><span data-global="animate"></span></label>
+        </div>
+      </section>
+      <form id="global-filters" class="global-filters" aria-labelledby="global-filters-title">
+        <h2 id="global-filters-title" data-global="filters"></h2>
+      </form>
+      <dl class="global-metrics" id="global-metrics"></dl>
+      <section id="global-detail" class="global-detail" aria-live="polite"></section>
+      <section class="global-analysis" aria-labelledby="analysis-title">
+        <h2 id="analysis-title" data-global="analysis"></h2>
+        <div id="global-analysis"></div>
+      </section>
+      <section id="global-method" class="global-method">
+        <h2 data-global="method"></h2><p data-global="method1"></p><p data-global="method2"></p><p data-global="method3"></p><p data-global="method4"></p><p id="global-coverage"></p>
+        <div class="global-tools"><a href="observatorio.html" data-i18n="openObservatory">Explorar o Observatório Científico</a><button type="button" id="global-export" disabled data-global="export"></button></div>
+      </section>
+    </main>
+    <footer class="site-footer"><div class="container footer-grid"><div class="footer-brand"><strong>INEO<span class="footer-dot">.</span></strong><p data-i18n="footerFullName">Instituto Nacional de Eletrônica Orgânica e Sustentável</p></div><div class="footer-links"><strong data-i18n="footerNavigate">Navegue</strong><a href="historia.html" data-i18n="navInstitute">O Instituto</a><a href="pesquisa.html" data-i18n="navResearch">Pesquisa</a><a href="./?v=20261128-network#rede" data-i18n="navNetwork">A Rede</a><a href="publicacoes.html" data-i18n="navPublications">Publicações</a><a href="historia.html" data-i18n="navHistory">História</a></div><div class="footer-links"><strong data-i18n="footerExplore">Descubra</strong><a href="laboratorio.html" data-i18n="navVirtualLab">Laboratório Virtual</a><a href="laboratorio.html" data-i18n="navExplore">Explorar a ciência</a><a href="galeria.html" data-i18n="navGallery">Galeria</a><a href="encontro.html" data-i18n="navAnnual">Encontro INEO Anual</a><a href="https://sites.google.com/unesp.br/ineo2020/in%C3%ADcio" target="_blank" rel="noopener noreferrer" data-i18n="footerLegacy">Acervo institucional anterior</a></div><div class="footer-links"><strong data-i18n="footerContact">Contato e canais</strong><a href="mailto:ineo.social@gmail.com">ineo.social@gmail.com</a><a href="https://www.youtube.com/channel/UCWodZrO5kmt6QFDrZiXugHg" target="_blank" rel="noopener noreferrer">YouTube INEO</a></div></div><div class="container footer-bottom"><span>© <span id="current-year"></span> INEO.</span><span data-i18n="footerPrototype">Protótipo de desenvolvimento. Informações institucionais em revisão.</span><a href="#top" data-i18n="backTop">Voltar ao topo</a></div></footer>
+  </body>
+</html>

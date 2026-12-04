@@ -583,3 +583,6 @@ p { line-height: 1.75; }
   *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; transition-delay: 0ms !important; }
   .home-focus-grid { scroll-snap-type: none; }
 }
+
+.global-feature { background:#eef8f5; border-inline-start-color:#167866; }
+.global-feature .button { color:#fff; }
