@@ -172,3 +172,7 @@ When a new Codex task starts, read `AGENTS.md`, `PROJECT_CONTEXT.md` and `README
 ### 2024 annual meeting album (December 1, 2026)
 
 Filipe supplied `INEO_2024_Web.zip` with 68 photographs and approved reusing the 2023 album design. The 2024 album uses the same metadata-stripped WebP optimization, shared bilingual viewer, incremental display of 30 photos, lightbox and downloads, with eight packs totaling 8,927,826 bytes. Keep the 12 main-gallery previews unchanged, and link the 2024 album below its existing group photo. The original ZIP stays outside the public repository. The 2026 album uses 399 of the 400 photographs supplied in `INEO_2026_Web.zip`. The existing three overview photos are retained and linked to the album. `IMG_5298.jpg` is excluded from the album because it is the same photograph as the overview group image `encontro-ineo-2026-03.webp`. Distinct frames from group-photo sequences are retained.
+
+### Scientific Observatory publication (December 4, 2026)
+
+Filipe approved publishing the standalone scientific observatory linked from the Publications page. It uses a dated OpenAlex snapshot refreshed separately from the daily catalogue. The collaboration network and expertise explorer remain in the closed beta. The public snapshot contains the fields used by the observatory and omits the beta-only abstracts, keywords, and researcher profile links.

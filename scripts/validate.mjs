@@ -4,7 +4,7 @@ import path from 'node:path';
 import vm from 'node:vm';
 
 const root = path.resolve(import.meta.dirname, '..');
-const htmlFiles = ['index.html', 'pesquisa.html', 'publicacoes.html', 'historia.html', 'galeria.html', 'galeria-2023.html', 'galeria-2024.html', 'galeria-2026.html', 'encontro.html', 'laboratorio.html'];
+const htmlFiles = ['index.html', 'pesquisa.html', 'publicacoes.html', 'observatorio.html', 'historia.html', 'galeria.html', 'galeria-2023.html', 'galeria-2024.html', 'galeria-2026.html', 'encontro.html', 'laboratorio.html'];
 const htmlSources = Object.fromEntries(htmlFiles.map(file => [file, fs.readFileSync(path.join(root, file), 'utf8')]));
 const html = htmlSources['index.html'];
 const researchHtml = htmlSources['pesquisa.html'];

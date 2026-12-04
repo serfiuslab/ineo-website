@@ -9,6 +9,8 @@ const translations = {
   pt: {
     skip: 'Pular para o conteúdo', navLabel: 'Navegação principal', mobileNavLabel: 'Navegação móvel', openMenu: 'Abrir menu', closeMenu: 'Fechar menu',
     brandHome: 'INEO, início', officialLogoAlt: 'INEO, Instituto Nacional de Eletrônica Orgânica e Sustentável',
+    observatoryFeatureTitle: 'Observatório Científico', observatoryFeatureLead: 'Acompanhe a evolução das publicações dos pesquisadores da rede. Explore dados do OpenAlex por ano, polo, instituição e tema, compare indicadores de acesso aberto e exporte o recorte em CSV.',
+    openObservatory: 'Explorar o Observatório Científico', observatoryPageTitle: 'Observatório Científico | INEO', observatoryPageDescription: 'Explore a produção dos pesquisadores da rede INEO.',
     navHome: 'Início', navInstitute: 'O Instituto', navResearch: 'Pesquisa', navNetwork: 'A Rede', navPublications: 'Publicações', navActivities: 'Atividades', navExplore: 'Explorar a ciência', navHistory: 'História', navGallery: 'Galeria', navAnnual: 'Encontro INEO Anual', navVirtualLab: 'Laboratório Virtual',
     heroEyebrow: 'CIÊNCIA BRASILEIRA EM REDE', heroTitle: 'O futuro da eletrônica <em>começa nas moléculas.</em>',
     heroLead: 'Uma rede brasileira que conecta materiais avançados, dispositivos e inteligência artificial para investigar soluções em energia, saúde, agricultura e sustentabilidade.',
@@ -187,6 +189,8 @@ const translations = {
   en: {
     skip: 'Skip to content', navLabel: 'Main navigation', mobileNavLabel: 'Mobile navigation', openMenu: 'Open menu', closeMenu: 'Close menu',
     brandHome: 'INEO, home', officialLogoAlt: 'INEO, National Institute of Organic and Sustainable Electronics',
+    observatoryFeatureTitle: 'Scientific Observatory', observatoryFeatureLead: 'Track how publications by researchers in the network have evolved. Explore OpenAlex data by year, hub, institution, and topic, compare open-access indicators, and export the filtered data as CSV.',
+    openObservatory: 'Explore the Scientific Observatory', observatoryPageTitle: 'Scientific Observatory | INEO', observatoryPageDescription: 'Explore research output across the INEO roster.',
     navHome: 'Home', navInstitute: 'The Institute', navResearch: 'Research', navNetwork: 'The Network', navPublications: 'Publications', navActivities: 'Activities', navExplore: 'Explore the science', navHistory: 'History', navGallery: 'Gallery', navAnnual: 'INEO Annual Meeting', navVirtualLab: 'Virtual Laboratory',
     heroEyebrow: 'BRAZILIAN SCIENCE, CONNECTED', heroTitle: 'The future of electronics <em>begins with molecules.</em>',
     heroLead: 'A Brazilian research network connecting advanced materials, devices and artificial intelligence to explore solutions for energy, health, agriculture and sustainability.',

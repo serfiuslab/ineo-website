@@ -151,3 +151,9 @@ Original INEO website: <https://sites.google.com/unesp.br/ineo2020/in%C3%ADcio>
 
 The project includes semantic landmarks, keyboard-operated tabs, visible focus, bilingual labels, responsive layout, live text updates, a skip link and a motion pause button. SVG scientific figures are explicitly marked as schematic and not experimental results.
 
+
+## Scientific Observatory
+
+`observatorio.html` uses the dated, versioned snapshot at `content/observatorio.json`. It covers the same detailed period as the publications catalogue and uses the annual cohort series back to 2000. Current roster institutions and hubs are counted in full per group, so a work may contribute to multiple groups. Geographic counts use the countries reported in each work's authorships. Works from OpenAlex are not institutionally verified outputs.
+
+Refresh independently of the daily publications deployment by downloading the current OpenAlex catalogue from the public site's `content/openalex.json` and running `node scripts/build-observatorio.mjs /path/to/openalex.json --enrich`. The script fetches additional metadata locally and replaces the snapshot only after a successful build. The optional `OPENALEX_API_KEY` belongs in the process environment. Run `node scripts/validate.mjs` before publishing the updated snapshot.

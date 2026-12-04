@@ -308,6 +308,24 @@ p { line-height: 1.75; }
 .network-directory p.network-empty { padding: 12px; color: #657e90; }
 .network-roster-caveat { margin: 17px 1px 0; padding-left: 12px; border-left: 3px solid #6bc6a2; color: #687f90; font-size: 12px; line-height: 1.6; }
 
+.observatory-feature {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px 30px;
+  margin: 0 0 30px;
+  padding: clamp(20px, 3vw, 34px);
+  border: 1px solid #c8deed;
+  border-inline-start: 5px solid var(--blue);
+  border-radius: 16px;
+  background: #eff7fd;
+}
+.observatory-feature > div { flex: 1 1 360px; }
+.observatory-feature h2 { margin: 0 0 6px; color: var(--navy); font-size: clamp(23px, 3vw, 31px); line-height: 1.2; }
+.observatory-feature p { margin: 0; max-width: 66ch; color: #40586e; }
+.observatory-feature .button { text-align: center; }
+
 .publication-trend { margin: 0 0 34px; padding: clamp(24px, 3.3vw, 42px); border: 1px solid #d9eaf4; border-radius: 23px; background: radial-gradient(circle at 88% -30%, #e8f8ee 0, transparent 36%), linear-gradient(165deg, #f7fbff 0, #fff 58%); overflow: hidden; }
 .trend-heading { display: flex; justify-content: space-between; align-items: flex-end; gap: 24px; }
 .trend-heading h3 { font-size: clamp(24px, 3vw, 36px); line-height: 1.2; letter-spacing: -.045em; color: var(--navy); margin: 11px 0 12px; }
