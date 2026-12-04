@@ -3,7 +3,7 @@ import { normalizeWorks } from '../observatorio-dados.js';
 
 const read = async file => JSON.parse(await fs.readFile(file, 'utf8'));
 const [sourceFile, option] = process.argv.slice(2);
-if (!sourceFile) throw new Error('Usage: node scripts/build-intelligence.js OPENALEX_CATALOGUE [--enrich]');
+if (!sourceFile) throw new Error('Usage: node scripts/build-observatorio.mjs OPENALEX_CATALOGUE [--enrich]');
 const source = await read(sourceFile);
 const registry = await read('content/researchers.json');
 const roster = await read('content/network.json');
@@ -30,7 +30,7 @@ if (option === '--enrich') {
     const url = new URL('https://api.openalex.org/works');
     url.searchParams.set('filter', 'openalex:' + batch.join('|'));
     url.searchParams.set('per_page', String(batch.length));
-    url.searchParams.set('select', 'id,cited_by_count,topics,authorships,open_access');
+    url.searchParams.set('select', 'id,cited_by_count,topics,keywords,authorships,open_access,abstract_inverted_index');
     let response;
     for (let attempt = 0; attempt < 3; attempt++) {
       response = await fetch(url, {
@@ -44,9 +44,15 @@ if (option === '--enrich') {
     const { results } = await response.json();
     if (!Array.isArray(results)) throw new Error('Invalid enrichment response');
     for (const raw of results) {
+      const abstract = [];
+      for (const [word, positions] of Object.entries(raw.abstract_inverted_index ?? {})) {
+        for (const position of positions) if (Number.isInteger(position) && position < 2000) abstract[position] = word;
+      }
       metadata.set(raw.id, {
         citations: Number.isInteger(raw.cited_by_count) ? raw.cited_by_count : null,
         topics: (raw.topics ?? []).map(item => item.display_name).filter(Boolean),
+        keywords: (raw.keywords ?? []).map(item => item.display_name).filter(Boolean),
+        abstract: abstract.join(' '),
         countries: [...new Set((raw.authorships ?? []).flatMap(item => item.countries ?? []))].sort(),
         status: typeof raw.open_access?.is_oa === 'boolean' ? (raw.open_access.oa_status || (raw.open_access.is_oa ? 'open' : 'closed')) : null,
       });
@@ -55,12 +61,13 @@ if (option === '--enrich') {
   }
   refreshedAt = new Date().toISOString();
 }
+const profiles = new Map(source.researchers.map(person => [person.orcid, person.openalexId]));
 const identities = new Map([...registry.researchers, ...registry.pendingOrcids].map(person => [person.name, person]));
 const people = roster.researchers.map((person, i) => {
   const identity = identities.get(person.name);
   if (!identity) throw new Error(`Roster identity missing: ${person.name}`);
   const orcid = identity.orcid ?? null;
-  return { name:person.name, institution:person.institution, hub:person.hub, orcid, id:orcid ?? `pending-${i + 1}` };
+  return { name:person.name, institution:person.institution, hub:person.hub, orcid, id:orcid ?? `pending-${i + 1}`, profile:profiles.get(orcid) ?? null };
 });
 const allowed = new Set(people.filter(person => person.orcid).map(person => person.orcid));
 const works = normalizeWorks(source.publications, allowed, metadata);

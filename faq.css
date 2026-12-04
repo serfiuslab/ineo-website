@@ -1,0 +1,30 @@
+.faq-main { max-width: 960px; padding-block: clamp(35px, 6vw, 78px); }
+.faq-intro { padding-bottom: 24px; }
+.faq-intro h1 {
+  margin: 0;
+  color: var(--navy);
+  font-size: clamp(2.2rem, 5.4vw, 4.3rem);
+  letter-spacing: -.045em;
+  line-height: 1.08;
+}
+.faq-intro p, .faq-section p { margin: .6em 0 0; color: #40586e; }
+.faq-section { padding-block: 26px; border-top: 1px solid #dbe9f2; }
+.faq-section h2 { margin: 0; color: var(--navy); font-size: clamp(1.2rem, 3vw, 1.6rem); }
+.faq-grants {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr));
+  gap: 12px;
+  margin: 20px 0 0;
+}
+.faq-grants > div { padding: 16px; border-radius: 10px; background: #eef7fd; }
+.faq-grants dt { color: #40586e; font-weight: 700; }
+.faq-grants dd { margin: 0; color: var(--navy); font-size: 1.3rem; font-weight: 800; font-variant-numeric: tabular-nums; }
+.faq-logo-files { margin-top: 16px; display: flex; flex-wrap: wrap; gap: 14px 24px; align-items: center; }
+.faq-logo-files img { display: block; object-fit: contain; width: min(100%, 360px); height: auto; border: 1px solid #dbe9f2; border-radius: 10px; }
+.faq-downloads { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; padding: 0; list-style: none; }
+
+.faq-resource-links { display: grid; gap: .5rem; margin: 14px 0 0; padding-left: 1.25rem; }
+.faq-requirements { margin-top: 14px; width: 100%; border-collapse: collapse; table-layout: fixed; }
+.faq-requirements :is(th,td) { padding: .65rem clamp(8px, 2vw, 14px); border: 1px solid #dbe9f2; text-align: left; vertical-align: top; overflow-wrap: anywhere; }
+.faq-requirements th:first-child { width: 40%; }
+.faq-requirements thead { background: #eef7fd; color: var(--navy); }

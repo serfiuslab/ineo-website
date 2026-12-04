@@ -14,9 +14,9 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="styles.css?v=20261128-network" />
-    <script src="app.js?v=20261204-observatorio" defer></script>
-    <link rel="stylesheet" href="observatorio.css" />
-    <script type="module" src="observatorio.js?v=20261204-global"></script>
+    <script src="app.js?v=20261204-revisoes" defer></script>
+    <link rel="stylesheet" href="observatorio.css?v=20261204-revisoes" />
+    <script type="module" src="observatorio.js?v=20261204-revisoes"></script>
   </head>
   <body data-page="observatory">
     <a class="skip-link" href="#main" data-i18n="skip">Pular para o conteúdo</a>
@@ -33,7 +33,7 @@
           <a href="publicacoes.html" data-i18n="navPublications">Publicações</a>
           <a href="laboratorio.html" data-i18n="navVirtualLab">Laboratório Virtual</a>
           <a href="historia.html" data-i18n="navHistory">História</a>
-          <a href="galeria.html" data-i18n="navGallery">Galeria</a>
+          <a href="galeria.html" data-i18n="navGallery">Galeria</a><a href="faq.html" data-i18n="navFaq">FAQ</a>
         </nav>
         <div class="header-actions">
           <div class="language-switch" role="group" aria-label="Idioma / Language">
@@ -54,7 +54,7 @@
         <a href="publicacoes.html" data-i18n="navPublications">Publicações</a>
         <a href="laboratorio.html" data-i18n="navVirtualLab">Laboratório Virtual</a>
         <a href="historia.html" data-i18n="navHistory">História</a>
-        <a href="galeria.html" data-i18n="navGallery">Galeria</a>
+        <a href="galeria.html" data-i18n="navGallery">Galeria</a><a href="faq.html" data-i18n="navFaq">FAQ</a>
         <a href="encontro.html" data-i18n="navAnnual">Encontro INEO Anual</a>
       </nav>
     </header>
@@ -66,6 +66,7 @@
         <p data-intel="observatoryIntro">Explore a produção dos pesquisadores do INEO com indicadores, gráficos e filtros bibliográficos.</p>
         <nav aria-label="Módulos" data-intel-aria="modules">
           <a href="#observatorio" data-intel="observatory">Observatório científico</a>
+          <a href="#colaboracao" data-intel="collaboration">Rede de colaboração</a>
           <a href="#metodologia" data-intel="method">Metodologia</a>
         </nav>
       </header>
@@ -84,7 +85,33 @@
         <div class="intel-heading"><h2 data-intel="observatory">Observatório científico</h2><button id="intel-export" type="button" data-intel="csv" disabled>Exportar CSV</button></div>
         <p data-intel="periodNote">O catálogo detalhado reúne artigos e revisões desde 1º de maio de 2025. A série histórica de 2000 em diante usa totais agregados da coorte.</p>
         <dl id="intel-metrics" class="intel-metrics"></dl>
+        <p id="intel-calendar-scope" data-intel="calendarScope" hidden></p>
         <div id="intel-charts" class="intel-charts"></div>
+      </section>
+      <section id="colaboracao" class="intel-section">
+        <h2 data-intel="collaboration">Rede de colaboração</h2>
+        <p data-intel="networkNote">A rede mostra coautorias observadas entre pesquisadores cadastrados. Use o gráfico ou as listas para selecionar pesquisadores e conexões.</p>
+        <div class="intel-controls">
+          <label><span data-intel="findPerson">Localizar na rede</span><select id="graph-person"></select></label>
+          <label><span data-intel="minimum">Mínimo de trabalhos compartilhados</span><input id="graph-min" type="number" min="1" value="1"></label>
+          <label><span data-intel="size">Tamanho dos nós</span><select id="graph-size"><option value="works" data-intel="works">Publicações</option><option value="edges" data-intel="collaborators">Colaboradores</option></select></label>
+          <label class="intel-check"><input id="graph-cross" type="checkbox"><span data-intel="cross">Apenas entre polos</span></label>
+        </div>
+        <p id="graph-metrics"></p>
+        <div class="intel-network">
+          <div>
+            <div class="intel-zoom" role="group" aria-label="Controles da rede" data-intel-aria="graphControls">
+              <button id="graph-plus" type="button" data-intel-aria="zoomIn" aria-label="Ampliar">+</button>
+              <button id="graph-minus" type="button" data-intel-aria="zoomOut" aria-label="Reduzir">−</button>
+              <button id="graph-reset" type="button" data-intel="resetView">Restaurar visualização</button>
+            </div>
+            <svg id="intel-graph" viewBox="0 0 660 460" role="group" aria-label="Rede de coautorias" data-intel-aria="collaboration"></svg>
+            <div id="graph-legend" class="intel-legend"></div>
+          </div>
+          <aside id="graph-detail" class="intel-context" aria-live="polite"></aside>
+        </div>
+        <details><summary data-intel="edgeTable">Conexões e publicações compartilhadas</summary><div id="graph-edges"></div></details>
+        <details><summary data-intel="matrix">Matriz de colaboração entre polos</summary><div id="graph-matrix"></div></details>
       </section>
       <section id="metodologia" class="intel-section intel-method">
         <h2 data-intel="method">Metodologia</h2><p id="intel-source"></p>
