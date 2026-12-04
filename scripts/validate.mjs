@@ -56,7 +56,7 @@ assert.deepEqual(
   'The ORCID registry and pending names must cover all 103 network members'
 );
 const hubIds = ['campinas', 'north', 'parana', 'prudente', 'rio-minas', 'sao-carlos', 'santa-catarina', 'sao-paulo'];
-const hubCounts = [8, 15, 14, 12, 12, 17, 10, 15];
+const hubCounts = [8, 16, 14, 12, 11, 17, 10, 15];
 for (const [index, hub] of hubIds.entries()) {
   assert.equal(network.researchers.filter(person => person.hub === hub).length, hubCounts[index], `Researcher count mismatch in hub ${hub}`);
 }

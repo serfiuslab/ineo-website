@@ -14,6 +14,9 @@ São Paulo (15). The records represent 25 distinct institution labels after
 normalization. Institutional review of affiliations, hub membership and
 names is still pending. The interface states that qualification.
 
+On 2026-12-04, Filipe confirmed Alexandre Marletta’s move from Rio-Minas to
+North/Northeast/Central-West. The updated counts are 11 and 16, respectively.
+
 The submitted table also includes email addresses. **Email addresses are
 deliberately excluded from the public JSON**; names, institution labels,
 two-letter affiliation state codes and hub IDs are the only public person fields.
