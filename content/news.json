@@ -467,6 +467,24 @@
       }
     },
     {
+      "id": "filipe-dalmatti-foguetes-matao",
+      "date": "2026-05-14",
+      "category": "outreach",
+      "people": [
+        "Filipe Camargo Dalmatti Alves Lima"
+      ],
+      "source": "A Comarca",
+      "url": "https://acomarcanet.com.br/noticia/2026/05/ifsp-matao-realizou-lancamento-de-foguetes",
+      "pt": {
+        "title": "Filipe Dalmatti organiza atividade da Olimpíada Brasileira de Foguetes em Matão",
+        "summary": "O pesquisador e Ana Carolina Gandini Panegossi organizaram o lançamento de foguetes construídos por três equipes do ensino médio técnico do IFSP Matão."
+      },
+      "en": {
+        "title": "Filipe Dalmatti helps organize a Brazilian Rocket Olympiad activity in Matão",
+        "summary": "The researcher and Ana Carolina Gandini Panegossi organized the launch of rockets built by three technical high school teams at IFSP Matão."
+      }
+    },
+    {
       "id": "inclusao-fct-seia",
       "date": "2026-05-11",
       "category": "events",
@@ -561,6 +579,26 @@
       }
     },
     {
+      "id": "clarissa-olivati-posse-fct-unesp",
+      "date": "2026-03-21",
+      "category": "press",
+      "people": [
+        "Clarissa de Almeida Olivati",
+        "Carlos JosÉ Leopoldo Constantino",
+        "Priscila Alessio Constantino"
+      ],
+      "source": "O Imparcial",
+      "url": "https://www.imparcial.com.br/noticias/cezar-leal-e-clarissa-olivati-assumem-direcao-da-unesp-de-prudente,79598",
+      "pt": {
+        "title": "Clarissa Olivati assume a vice-direção da FCT-Unesp",
+        "summary": "A cerimônia de posse em Presidente Prudente contou com a participação de Priscila Aléssio. Carlos Constantino falou em nome da congregação da faculdade sobre os avanços da unidade."
+      },
+      "en": {
+        "title": "Clarissa Olivati takes office as deputy director of FCT-Unesp",
+        "summary": "Priscila Aléssio took part in the ceremony in Presidente Prudente. Carlos Constantino spoke on behalf of the faculty council about the campus’s recent progress."
+      }
+    },
+    {
       "id": "memorias-ifsc-yvonne-osvaldo",
       "date": "2026-02-24",
       "category": "outreach",
@@ -595,6 +633,24 @@
       "en": {
         "title": "UFSCar announces a panel discussion with Yvonne Mascarenhas",
         "summary": "The USP professor was on the programme for the Global Women’s Breakfast in São Carlos, which included a discussion marking the International Day of Women and Girls in Science."
+      }
+    },
+    {
+      "id": "clarissa-olivati-parcerias-prudente",
+      "date": "2026-01-16",
+      "category": "press",
+      "people": [
+        "Clarissa de Almeida Olivati"
+      ],
+      "source": "Diário de Prudente",
+      "url": "https://www.diariodeprudente.com/tupa-recebe-diretor-e-vice-diretora-eleitos-da-fct-unesp-para-discutirem-parcerias-em-2026/",
+      "pt": {
+        "title": "Clarissa Olivati discute parcerias entre a Unesp e a Prefeitura de Presidente Prudente",
+        "summary": "A vice-diretora eleita da FCT-Unesp participou de uma reunião com a Prefeitura para discutir convênios em andamento e novos projetos para o campus."
+      },
+      "en": {
+        "title": "Clarissa Olivati discusses partnerships between Unesp and the city of Presidente Prudente",
+        "summary": "The incoming FCT-Unesp vice director met with city officials to discuss existing agreements and new projects for the campus."
       }
     },
     {
@@ -669,6 +725,42 @@
       "en": {
         "title": "Luiza Mercante and Eduard Westphal elected as ABC affiliate members",
         "summary": "The Brazilian Academy of Sciences announced the election of the UFBA and UFSC researchers in Chemical Sciences for the 2026–2030 term."
+      }
+    },
+    {
+      "id": "filipe-dalmatti-finep-prime",
+      "date": "2025-11-17",
+      "category": "press",
+      "people": [
+        "Filipe Camargo Dalmatti Alves Lima"
+      ],
+      "source": "A Comarca",
+      "url": "https://acomarcanet.com.br/noticia/2025/11/ifsp-e-contemplado-com-r-2-6-milhoes-da-finep",
+      "pt": {
+        "title": "Filipe Dalmatti coordena projeto de manutenção de equipamentos do IFSP",
+        "summary": "A Finep destinou R$ 2,6 milhões a um projeto coordenado pelo pesquisador para recuperar e calibrar equipamentos científicos de dez campi do IFSP, incluindo Matão."
+      },
+      "en": {
+        "title": "Filipe Dalmatti leads a project to maintain IFSP research equipment",
+        "summary": "Finep awarded R$2.6 million to the project he leads to repair and calibrate research equipment at ten IFSP campuses, including Matão."
+      }
+    },
+    {
+      "id": "ana-nogueira-cop30-unicamp",
+      "date": "2025-11-07",
+      "category": "events",
+      "people": [
+        "Ana Flávia Nogueira"
+      ],
+      "source": "Portal Unicamp",
+      "url": "https://www.unicamp.br/noticias/2025/11/07/na-cop-unicamp-mira-construcao-de-redes-universitarias-para-questoes-climaticas/",
+      "pt": {
+        "title": "Ana Flávia Nogueira é convidada a integrar painéis na COP30",
+        "summary": "A Unicamp anunciou que a diretora do CINE integraria e moderaria painéis de uma iniciativa sobre soluções climáticas em Belém, com foco em transição energética."
+      },
+      "en": {
+        "title": "Ana Flávia Nogueira is invited to join COP30 panels",
+        "summary": "Unicamp announced that the CINE director would speak on and moderate panels at a climate solutions initiative in Belém, with a focus on the energy transition."
       }
     },
     {
@@ -785,6 +877,44 @@
       }
     },
     {
+      "id": "uepg-bolsas-cnpq-2025",
+      "date": "2025-07-25",
+      "category": "press",
+      "people": [
+        "Christiana Andrade Pessôa",
+        "Jarem Raul Garcia",
+        "Karen Wohnrath"
+      ],
+      "source": "UEPG",
+      "url": "https://www.uepg.br/bolsa-produtividade-cnpq-25/",
+      "pt": {
+        "title": "Três pesquisadores do polo Paraná têm propostas aprovadas para bolsas de produtividade",
+        "summary": "A UEPG incluiu Christiana Andrade Pessôa, Jarem Raul Garcia e Karen Wohnrath entre os docentes com propostas aprovadas na seleção de bolsas de produtividade do CNPq em 2025."
+      },
+      "en": {
+        "title": "Three INEO researchers in Paraná are selected for CNPq productivity fellowships",
+        "summary": "UEPG listed Christiana Andrade Pessôa, Jarem Raul Garcia and Karen Wohnrath among the faculty members selected in the 2025 CNPq research productivity fellowship call."
+      }
+    },
+    {
+      "id": "ana-nogueira-ct-energ",
+      "date": "2025-07-18",
+      "category": "press",
+      "people": [
+        "Ana Flávia Nogueira"
+      ],
+      "source": "Portal Unicamp",
+      "url": "https://www.unicamp.br/noticias/2025/07/18/professora-da-unicamp-e-nomeada-membro-do-comite-gestor-do-fundo-setorial-de-energia/",
+      "pt": {
+        "title": "Ana Flávia Nogueira é nomeada para o Comitê Gestor do Fundo Setorial de Energia",
+        "summary": "A pesquisadora da Unicamp foi nomeada para um mandato de dois anos no CT-Energ, comitê ligado ao MCTI que define os planos anuais de investimento do fundo."
+      },
+      "en": {
+        "title": "Ana Flávia Nogueira joins the Energy Sector Fund management committee",
+        "summary": "The Unicamp researcher was appointed to a two-year term on CT-Energ, the committee that sets the fund’s annual investment plans under Brazil’s science ministry."
+      }
+    },
+    {
       "id": "silesia-educar-para-inovar",
       "date": "2025-07-02",
       "category": "outreach",
@@ -800,6 +930,96 @@
       "en": {
         "title": "Silésia Curcino leads an outreach project at a public school in Lavras",
         "summary": "The Educar para Inovar project, which started in July 2025, brings together UFLA and Firmino Costa State School. Students carried out physics experiments and created educational games."
+      }
+    },
+    {
+      "id": "cine-missao-hidrogenio-paises-baixos",
+      "date": "2025-06-13",
+      "category": "events",
+      "people": [
+        "Ana Flávia Nogueira"
+      ],
+      "source": "CINE",
+      "url": "https://www.cine.org.br/pb/cine-participa-de-missao-brasileira-na-holanda-na-area-de-hidrogenio-verde/",
+      "pt": {
+        "title": "Ana Flávia Nogueira participa de missão sobre hidrogênio verde nos Países Baixos",
+        "summary": "A diretora do CINE integrou uma missão brasileira para trocar experiências com instituições neerlandesas e discutir oportunidades de cooperação na área de hidrogênio verde."
+      },
+      "en": {
+        "title": "Ana Flávia Nogueira joins a green hydrogen mission to the Netherlands",
+        "summary": "The CINE director joined a Brazilian delegation to exchange experience with Dutch institutions and explore opportunities for cooperation on green hydrogen."
+      }
+    },
+    {
+      "id": "leonardo-furini-lamaf-ufsc",
+      "date": "2025-06-06",
+      "category": "press",
+      "people": [
+        "Leonardo Negri Furini"
+      ],
+      "source": "NSC Total",
+      "url": "https://www.nsctotal.com.br/cotidiano/de-marte-para-sc-ufsc-traz-tecnologia-de-analise-de-solo-utilizada-pela-nasa-ao-estado",
+      "pt": {
+        "title": "Leonardo Furini colabora com laboratório da UFSC para análise de solos",
+        "summary": "O NSC Total registrou a colaboração do pesquisador no Laboratório Multiusuário de Agro-Fotônica, que reúne técnicas de espectroscopia para analisar solos, vegetais e outros materiais."
+      },
+      "en": {
+        "title": "Leonardo Furini collaborates with UFSC’s soil analysis laboratory",
+        "summary": "NSC Total reported the researcher’s involvement with UFSC’s Multiuser Agrophotonics Laboratory, which uses spectroscopy to analyze soils, plants and other materials."
+      }
+    },
+    {
+      "id": "ana-nogueira-cine-empreendedorismo-2025",
+      "date": "2025-05-30",
+      "category": "events",
+      "people": [
+        "Ana Flávia Nogueira"
+      ],
+      "source": "CINE",
+      "url": "https://www.cine.org.br/pb/cine-realiza-evento-de-formacao-de-empreendedores-para-a-transicao-energetica/",
+      "pt": {
+        "title": "Ana Flávia Nogueira abre evento de formação em empreendedorismo na área de energia",
+        "summary": "A diretora do CINE participou da abertura de um encontro sobre como transformar pesquisa em soluções e negócios para a transição energética."
+      },
+      "en": {
+        "title": "Ana Flávia Nogueira opens an energy entrepreneurship training event",
+        "summary": "The CINE director helped open an event on turning research into solutions and businesses for the energy transition."
+      }
+    },
+    {
+      "id": "osvaldo-novais-vem-saber-descalvado",
+      "date": "2025-05-21",
+      "category": "outreach",
+      "people": [
+        "Osvaldo Novais de Oliveira Jr"
+      ],
+      "source": "Portal IFSC",
+      "url": "https://www2.ifsc.usp.br/portal-ifsc/programa-vem-saber-inaugura-laboratorio-de-fisica-na-ee-jose-ferreira-da-silva-descalvado/",
+      "pt": {
+        "title": "Osvaldo Novais participa da inauguração de laboratório de física em escola pública",
+        "summary": "O então diretor do IFSC participou da abertura do laboratório do programa Vem Saber na Escola Estadual José Ferreira da Silva, em Descalvado, e destacou o trabalho da equipe na formação de jovens estudantes."
+      },
+      "en": {
+        "title": "Osvaldo Novais joins the opening of a public school physics laboratory",
+        "summary": "The then director of IFSC attended the opening of the Vem Saber laboratory at José Ferreira da Silva State School in Descalvado and recognized the team’s work with young students."
+      }
+    },
+    {
+      "id": "paulo-miranda-direcionamento-academico-2025",
+      "date": "2025-05-21",
+      "category": "events",
+      "people": [
+        "Paulo Miranda"
+      ],
+      "source": "Portal IFSC",
+      "url": "https://www2.ifsc.usp.br/portal-ifsc/direcionamento-academico-mostrou-a-interconexao-entre-a-teoria-e-a-pratica-experimental-em-fisica/",
+      "pt": {
+        "title": "Paulo Miranda fala a ingressantes do IFSC sobre teoria e experimento em física",
+        "summary": "Na programação de Direcionamento Acadêmico do IFSC, o pesquisador apresentou exemplos da relação entre modelos teóricos e experimentos para estudantes que ingressaram em 2025."
+      },
+      "en": {
+        "title": "Paulo Miranda speaks to incoming IFSC students about theory and experiments in physics",
+        "summary": "As part of the IFSC Academic Orientation program, the researcher showed students who enrolled in 2025 how theoretical models and experiments inform each other."
       }
     }
   ]
