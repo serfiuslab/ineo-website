@@ -163,3 +163,7 @@ Refresh independently of the daily publications deployment by downloading the cu
 `ineo-global.html` is linked from Publications and shares OpenAlex catalogue data with the Scientific Observatory. The Pages workflow rebuilds its coauthorship snapshot after a successful catalogue refresh, using a local cache and the last validated public snapshot as a fallback. Run `node scripts/build-global.mjs /path/to/openalex.json /path/to/output` to regenerate it locally. The map uses Natural Earth Admin 0 geometry, documented with the data source in `assets/global/world.json`.
 
 The module matches roster authors by ORCID or OpenAlex Author ID, and counts a foreign destination only when it belongs to an identified external coauthor on the work. The detailed period begins May 1, 2025. Incomplete affiliations may understate the observed rate, and works can count once per applicable destination in geographic categories. Coauthorship is bibliographic evidence. The module gives no indicator of formal collaboration agreements.
+
+## Network news
+
+The bilingual `noticias.html` page lists reviewed public-source coverage of researcher activities from May 1, 2025 onward. To add a story, confirm its date, the researchers' roles and the source, then update `content/news.json` with Portuguese and English titles and summaries. Use the exact roster names from `content/network.json` to link a story to its hubs and institutions. The page exports reviewed records matching the active filters as CSV. Run `node scripts/validate.mjs` to check the catalogue before publishing.

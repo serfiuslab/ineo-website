@@ -1,0 +1,806 @@
+{
+  "periodStart": "2025-05-01",
+  "items": [
+    {
+      "id": "osvaldo-oliveira-twas",
+      "date": "2026-12-02",
+      "category": "awards",
+      "people": [
+        "Osvaldo Novais de Oliveira Jr"
+      ],
+      "source": "SBPMat",
+      "url": "https://www.sbpmat.org.br/pt/boletim-da-sbpmat-165a-edicao/",
+      "pt": {
+        "title": "Osvaldo Novais de Oliveira Júnior é eleito Fellow da TWAS",
+        "summary": "A SBPMat registrou a eleição do pesquisador da USP para a Academia Mundial de Ciências, na área de Física, Astronomia e Ciências do Espaço."
+      },
+      "en": {
+        "title": "Osvaldo Novais de Oliveira Junior is elected a TWAS Fellow",
+        "summary": "B-MRS reported the election of the USP researcher to The World Academy of Sciences in Physics, Astronomy and Space Sciences."
+      }
+    },
+    {
+      "id": "ana-nogueira-sbpmat",
+      "date": "2026-11-30",
+      "category": "awards",
+      "people": [
+        "Ana Flávia Nogueira"
+      ],
+      "source": "Instituto de Química da Unicamp",
+      "url": "https://www.iqm.unicamp.br/destaques/professora-ana-flavia-nogueira-recebe-premio-da-sbpmat/",
+      "pt": {
+        "title": "Ana Flávia Nogueira recebe o Prêmio José Arana Varela",
+        "summary": "A Sociedade Brasileira de Pesquisa em Materiais reconheceu sua trajetória em materiais para tecnologias fotovoltaicas emergentes. A entrega ocorreu em Curitiba, durante o B-MRS Meeting."
+      },
+      "en": {
+        "title": "Ana Flávia Nogueira receives the José Arana Varela Award",
+        "summary": "The Brazilian Materials Research Society recognized her career in materials for emerging photovoltaic technologies. The award was presented in Curitiba during the B-MRS Meeting."
+      }
+    },
+    {
+      "id": "andreia-macedo-utem",
+      "date": "2026-11-26",
+      "category": "events",
+      "people": [
+        "Andreia Gerniski Macedo"
+      ],
+      "source": "UTEM",
+      "url": "https://www.utem.cl/invitados-internacionales-comparten-sus-investigaciones-con-estudiantes-de-postgrado-utem/",
+      "pt": {
+        "title": "Andreia Macedo apresenta seminário sobre células solares no Chile",
+        "summary": "A pesquisadora da UTFPR falou sobre células solares e física de materiais em um seminário de pós-graduação na Universidade Tecnológica Metropolitana. A visita abriu conversas sobre cooperação com a UTFPR."
+      },
+      "en": {
+        "title": "Andreia Macedo presents a seminar on solar cells in Chile",
+        "summary": "The UTFPR researcher discussed solar cells and materials physics at a graduate seminar at Universidad Tecnológica Metropolitana. The visit opened discussions on cooperation with UTFPR."
+      }
+    },
+    {
+      "id": "jilian-freitas-medalha-cti",
+      "date": "2026-11-25",
+      "category": "awards",
+      "people": [
+        "Jilian Nei de Freitas"
+      ],
+      "source": "Portal Unicamp",
+      "url": "https://www.unicamp.br/noticias/2026/11/25/medalha-zeferino-vaz-reconhece-60-contribuicoes-a-historia-da-universidade/",
+      "pt": {
+        "title": "Jilian de Freitas representa o CTI Renato Archer em homenagem da Unicamp",
+        "summary": "A Unicamp concedeu a Medalha Zeferino Vaz a pessoas e instituições que contribuíram para sua história. Jilian Nei de Freitas representou o CTI Renato Archer, uma das instituições homenageadas."
+      },
+      "en": {
+        "title": "Jilian de Freitas represents CTI Renato Archer at a Unicamp award ceremony",
+        "summary": "Unicamp awarded the Zeferino Vaz Medal to people and institutions that contributed to its history. Jilian Nei de Freitas represented CTI Renato Archer, one of the institutions honored."
+      }
+    },
+    {
+      "id": "karen-parana-faz-ciencia",
+      "date": "2026-11-17",
+      "category": "outreach",
+      "people": [
+        "Karen Wohnrath"
+      ],
+      "source": "UEPG",
+      "url": "https://www.uepg.br/parana-faz-ciencia-2026/",
+      "pt": {
+        "title": "Karen Wohnrath apresenta iniciativas de pesquisa no Paraná Faz Ciência",
+        "summary": "A coordenadora dos Novos Arranjos de Pesquisa e Inovação da UEPG apresentou avanços dessas iniciativas no evento estadual de ciência e tecnologia."
+      },
+      "en": {
+        "title": "Karen Wohnrath presents research initiatives at Paraná Faz Ciência",
+        "summary": "The UEPG coordinator for the New Research and Innovation Arrangements presented progress from those initiatives at the statewide science and technology event."
+      }
+    },
+    {
+      "id": "douglas-missao-asia-central",
+      "date": "2026-11-13",
+      "category": "outreach",
+      "people": [
+        "Douglas Soares Galvão"
+      ],
+      "source": "Coordenadoria Geral da Unicamp",
+      "url": "https://cgu.unicamp.br/unicamp-inaugura-sala-cultural-brasileira-na-universidade-de-linguas-do-uzbequistao/",
+      "pt": {
+        "title": "Douglas Galvão integra missão da Unicamp à Ásia Central",
+        "summary": "O pesquisador integrou a delegação que inaugurou uma sala de cultura brasileira no Uzbequistão. A missão também teve reuniões de cooperação acadêmica no Cazaquistão."
+      },
+      "en": {
+        "title": "Douglas Galvão joins Unicamp’s mission to Central Asia",
+        "summary": "He joined the delegation that opened a Brazilian cultural room in Uzbekistan. The mission also included meetings on academic cooperation in Kazakhstan."
+      }
+    },
+    {
+      "id": "eduard-diplomacao-abc",
+      "date": "2026-11-01",
+      "category": "events",
+      "people": [
+        "Eduard Westphal"
+      ],
+      "source": "GPM₃ UFSC",
+      "url": "https://gpm3.ufsc.br/2026/11/01/prof-eduard-e-diplomado-como-membro-afiliado-da-academia-brasileira-de-ciencias/",
+      "pt": {
+        "title": "Eduard Westphal apresenta pesquisa no simpósio de diplomação da ABC",
+        "summary": "O pesquisador da UFSC apresentou seu trabalho e recebeu o diploma de membro afiliado da Academia Brasileira de Ciências na cerimônia da Regional Sul, realizada em 27 de outubro na UFPR."
+      },
+      "en": {
+        "title": "Eduard Westphal presents his research at the Brazilian Academy of Sciences induction symposium",
+        "summary": "The UFSC researcher presented his work and received his affiliate member diploma at the Academy’s southern regional ceremony, held at UFPR on October 27."
+      }
+    },
+    {
+      "id": "bmrs-curitiba",
+      "date": "2026-10-30",
+      "category": "events",
+      "people": [
+        "Gregório Couto Faria",
+        "Paula Cristina Rodrigues",
+        "Ivan Helmuth Bechtold"
+      ],
+      "source": "SBPMat",
+      "url": "https://www.sbpmat.org.br/pt/reportagem-do-xxiv-b-mrs-meeting-todas-as-geracoes-reunidas-numa-festa-da-ciencia-em-curitiba/",
+      "pt": {
+        "title": "Gregório Faria e Paula Rodrigues coordenam encontro de materiais em Curitiba",
+        "summary": "Os dois pesquisadores coordenaram o XXIV B-MRS Meeting, que reuniu estudantes e profissionais de diferentes áreas em uma programação de simpósios, oficinas e minicursos. Ivan Bechtold participou da abertura e foi homenageado como um dos presidentes da SBPMat lembrados pelos 25 anos da sociedade."
+      },
+      "en": {
+        "title": "Gregório Faria and Paula Rodrigues chair materials meeting in Curitiba",
+        "summary": "The two researchers chaired the 24th B-MRS Meeting, which brought together students and professionals from different fields for symposia, workshops and short courses. Ivan Bechtold took part in the opening and was among the B-MRS presidents honored on the society’s 25th anniversary."
+      }
+    },
+    {
+      "id": "helena-petrilli-versatus",
+      "date": "2026-10-28",
+      "category": "press",
+      "people": [
+        "Helena Maria Petrilli"
+      ],
+      "source": "Instituto de Física da USP",
+      "url": "https://portal.if.usp.br/dfmt/pt-br/node/1413",
+      "pt": {
+        "title": "Helena Petrilli discute computação científica em entrevista",
+        "summary": "Em entrevista à Versatus HPC divulgada pelo IFUSP, a pesquisadora discutiu o acesso à infraestrutura de computação de alto desempenho no Brasil e falou sobre spintrônica e materiais para baterias."
+      },
+      "en": {
+        "title": "Helena Petrilli discusses research computing in an interview",
+        "summary": "In an interview with Versatus HPC featured by IFUSP, she discussed access to high-performance computing in Brazil, spintronics and battery materials."
+      }
+    },
+    {
+      "id": "ufsc-chairs-bmrs-2028",
+      "date": "2026-10-04",
+      "category": "events",
+      "people": [
+        "Eduard Westphal",
+        "Juliana Eccher"
+      ],
+      "source": "GPM₃ UFSC",
+      "url": "https://gpm3.ufsc.br/2026/10/04/gpm%e2%82%83-na-xxiv-b-mrs-meeting-sbpmat/",
+      "pt": {
+        "title": "Eduard Westphal e Juliana Eccher são anunciados como coordenadores do B-MRS Meeting de 2028",
+        "summary": "Na edição de 2026, em Curitiba, foi anunciada a realização do encontro de 2028 em Florianópolis sob a coordenação dos dois pesquisadores da UFSC."
+      },
+      "en": {
+        "title": "Eduard Westphal and Juliana Eccher are announced as chairs of the 2028 B-MRS Meeting",
+        "summary": "At the 2026 meeting in Curitiba, organizers announced Florianópolis as the host city for 2028, with the two UFSC researchers as chairs."
+      }
+    },
+    {
+      "id": "marco-cremona-pibic",
+      "date": "2026-09-30",
+      "category": "press",
+      "people": [
+        "Marco Cremona"
+      ],
+      "source": "Diário do Rio",
+      "url": "https://diariodorio.com/educacao/2026/09/30/estudantes-da-puc-rio-recebem-premio-por-pesquisas-desenvolvidas-na-graduacao.html",
+      "pt": {
+        "title": "Marco Cremona comenta a formação na iniciação científica da PUC-Rio",
+        "summary": "Na cobertura do seminário de iniciação científica e tecnológica, o coordenador de pós-graduação destacou a oportunidade de os estudantes apresentarem seus trabalhos e receberem avaliações."
+      },
+      "en": {
+        "title": "Marco Cremona discusses undergraduate research training at PUC-Rio",
+        "summary": "In coverage of the university’s undergraduate research and technology seminar, the graduate studies coordinator highlighted the opportunity for students to present their work and receive feedback."
+      }
+    },
+    {
+      "id": "frank-iqsc-workshop-brasil-alemanha",
+      "date": "2026-09-30",
+      "category": "events",
+      "people": [
+        "Frank nelson crespilho"
+      ],
+      "source": "IQSC-USP",
+      "url": "https://www5.iqsc.usp.br/2026/iqsc-sedia-workshop-internacional-brasil-alemanha-em-bioeletroquimica/",
+      "pt": {
+        "title": "Frank Crespilho coordena workshop Brasil–Alemanha em bioeletroquímica",
+        "summary": "O IQSC anunciou para 13 e 14 de outubro o encontro coordenado pelo pesquisador em São Carlos, com sessões científicas e atividades práticas da rede de colaboração BioGrEdge."
+      },
+      "en": {
+        "title": "Frank Crespilho chairs a Brazil–Germany bioelectrochemistry workshop",
+        "summary": "IQSC announced the October 13–14 meeting in São Carlos, chaired by Crespilho, with scientific sessions and practical activities linked to the BioGrEdge collaboration."
+      }
+    },
+    {
+      "id": "priscila-workshop-divulgacao-bmrs-2026",
+      "date": "2026-09-28",
+      "category": "outreach",
+      "people": [
+        "Priscila Alessio Constantino"
+      ],
+      "source": "Programa do XXIV B-MRS Meeting",
+      "url": "https://www.sbpmat.org.br/24encontro/program/detailed/show.php?sigla=WC",
+      "pt": {
+        "title": "Priscila Aléssio modera sessão sobre divulgação científica no B-MRS Meeting",
+        "summary": "A programação do encontro de Curitiba identifica a pesquisadora da Unesp como presidente de uma sessão do workshop de comunicação científica e extensão, com relatos de projetos e iniciativas de divulgação."
+      },
+      "en": {
+        "title": "Priscila Aléssio chairs a science outreach session at the B-MRS Meeting",
+        "summary": "The Curitiba meeting program lists the Unesp researcher as chair of a science communication and outreach session featuring presentations on outreach projects."
+      }
+    },
+    {
+      "id": "ana-nogueira-entrevista-sbpmat",
+      "date": "2026-09-22",
+      "category": "press",
+      "people": [
+        "Ana Flávia Nogueira"
+      ],
+      "source": "SBPMat",
+      "url": "https://www.sbpmat.org.br/pt/entrevista-com-ana-flavia-nogueira-distinguida-pela-sbpmat-com-o-premio-jose-arana-varela/",
+      "pt": {
+        "title": "Ana Flávia Nogueira fala à SBPMat sobre sua trajetória em energia solar",
+        "summary": "Em entrevista, a pesquisadora da Unicamp conta como começou a trabalhar com células solares e discute o desenvolvimento de materiais para tecnologias fotovoltaicas."
+      },
+      "en": {
+        "title": "Ana Flávia Nogueira discusses her career in solar energy with B-MRS",
+        "summary": "In an interview, the Unicamp researcher describes how she began working on solar cells and discusses the development of materials for photovoltaic technologies."
+      }
+    },
+    {
+      "id": "ifsp-infra-finep",
+      "date": "2026-09-15",
+      "category": "press",
+      "people": [
+        "Filipe Camargo Dalmatti Alves Lima"
+      ],
+      "source": "A Comarca",
+      "url": "https://www.acomarcanet.com.br/materia.php?id_materia=15293",
+      "pt": {
+        "title": "Projeto coordenado por Filipe Dalmatti é selecionado pela Finep",
+        "summary": "A proposta do IFSP para ampliar a infraestrutura multiusuária em tecnologia de alimentos no Polo de Inovação de Matão ficou em segundo lugar no seu grupo de concorrência."
+      },
+      "en": {
+        "title": "Finep selects a project led by Filipe Dalmatti",
+        "summary": "IFSP’s proposal to expand shared food technology facilities at the Matão Innovation Hub ranked second in its funding group."
+      }
+    },
+    {
+      "id": "priscila-jornada-pesquisadoras-2026",
+      "date": "2026-09-10",
+      "category": "outreach",
+      "people": [
+        "Priscila Alessio Constantino"
+      ],
+      "source": "3ª Jornada de Pesquisadoras",
+      "url": "https://www.even3.com.br/anais/3jornadapesquisadoras/",
+      "pt": {
+        "title": "Priscila Aléssio integra a coordenação-geral da 3ª Jornada de Pesquisadoras",
+        "summary": "Realizado nos dias 10 e 11 de setembro na Unesp de Ilha Solteira, o encontro promoveu a formação científica e a visibilidade de mulheres nas áreas de ciência, tecnologia, engenharia e matemática."
+      },
+      "en": {
+        "title": "Priscila Aléssio co-organizes the third Jornada de Pesquisadoras",
+        "summary": "The event took place at Unesp in Ilha Solteira on September 10–11 and promoted research training and the visibility of women in science, technology, engineering and mathematics."
+      }
+    },
+    {
+      "id": "osvaldo-transicao-ifsc",
+      "date": "2026-09-08",
+      "category": "events",
+      "people": [
+        "Osvaldo Novais de Oliveira Jr"
+      ],
+      "source": "Portal do IFSC",
+      "url": "https://www2.ifsc.usp.br/portal-ifsc/honrar-uma-tradicao-nao-e-reproduzir-o-passado-e-manter-viva-a-capacidade-de-construir-o-futuro-posse-da-nova-diretoria-do-ifsc-usp/",
+      "pt": {
+        "title": "USP reconhece a atuação de Osvaldo Novais na direção do IFSC",
+        "summary": "Na posse da nova diretoria do IFSC, o reitor da USP agradeceu a Osvaldo Novais de Oliveira Júnior e Ana Paula Ulian de Araújo pelo trabalho à frente do instituto entre 2022 e 2025."
+      },
+      "en": {
+        "title": "USP recognizes Osvaldo Novais’s service in the leadership of IFSC",
+        "summary": "At the inauguration of the new IFSC leadership, the USP rector thanked Osvaldo Novais de Oliveira Junior and Ana Paula Ulian de Araújo for leading the institute from 2022 to 2025."
+      }
+    },
+    {
+      "id": "cnpem-premio-icsm",
+      "date": "2026-08-25",
+      "category": "awards",
+      "people": [
+        "Rafael Furlan de Oliveira"
+      ],
+      "source": "CNPEM",
+      "url": "https://cnpem.br/pesquisa-do-cnpem-e-premiada-em-conferencia-internacional-de-materiais-eletronicos-sinteticos/",
+      "pt": {
+        "title": "Doutoranda orientada por Rafael Furlan de Oliveira é premiada na ICSM",
+        "summary": "Ana Vitoria, do LNNano/CNPEM, recebeu um prêmio de pôster por um trabalho que combina transistores de grafeno e aprendizado de máquina. A conferência ocorreu no Rio de Janeiro."
+      },
+      "en": {
+        "title": "Doctoral student supervised by Rafael Furlan de Oliveira wins an ICSM award",
+        "summary": "Ana Vitoria of LNNano/CNPEM received a poster award for work combining graphene transistors with machine learning. The conference took place in Rio de Janeiro."
+      }
+    },
+    {
+      "id": "unesp-visitas-prudente",
+      "date": "2026-08-24",
+      "category": "outreach",
+      "people": [
+        "Clarissa de Almeida Olivati"
+      ],
+      "source": "Portal Prudentino",
+      "url": "https://portalprudentino.com.br/noticia/noticias/presidente-prudente-noticias/unesp-de-prudente-amplia-visitacao-no-campus-com-novo-itinerario",
+      "pt": {
+        "title": "Unesp amplia o circuito de visitas em Presidente Prudente",
+        "summary": "Coordenado por Clarissa de Almeida Olivati, o novo itinerário aproxima a comunidade do campus e inclui espaços de ensino, pesquisa, extensão, cultura e esporte."
+      },
+      "en": {
+        "title": "Unesp expands campus visits in Presidente Prudente",
+        "summary": "The new itinerary, coordinated by Clarissa de Almeida Olivati, connects the community with campus spaces for teaching, research, outreach, culture and sports."
+      }
+    },
+    {
+      "id": "helena-petrilli-seminario-nanomagnetismo",
+      "date": "2026-08-13",
+      "category": "events",
+      "people": [
+        "Helena Maria Petrilli"
+      ],
+      "source": "Instituto de Física da USP",
+      "url": "https://portal.if.usp.br/dfmt/pt-br/node/1346",
+      "pt": {
+        "title": "IFUSP anuncia seminário de Helena Petrilli sobre nanomagnetismo",
+        "summary": "O ciclo de seminários do Departamento de Física dos Materiais e Mecânica anunciou para 19 de agosto uma palestra sobre simulações computacionais de skyrmions, estruturas magnéticas em escala nanométrica."
+      },
+      "en": {
+        "title": "IFUSP announces Helena Petrilli’s nanomagnetism seminar",
+        "summary": "The Department of Materials Physics and Mechanics seminar series announced an August 19 talk on computational simulations of skyrmions, nanoscale magnetic structures."
+      }
+    },
+    {
+      "id": "frank-niede-guidon",
+      "date": "2026-08-06",
+      "category": "awards",
+      "people": [
+        "Frank nelson crespilho"
+      ],
+      "source": "Jaumais",
+      "url": "https://jaumais.com.br/camara-de-jahu-realiza-entrega-do-premio-niede-guidon-em-homenagem-ao-cientista-frank-nelson-crespilho/",
+      "pt": {
+        "title": "Câmara de Jahu homenageia Frank Crespilho",
+        "summary": "O químico da USP foi homenageado com o Prêmio Niède Guidon. A cobertura do Jaumais destaca sua trajetória de pesquisa e formação de novos pesquisadores."
+      },
+      "en": {
+        "title": "Jahu City Council honors Frank Crespilho",
+        "summary": "The USP chemist was honored with the Niède Guidon Award. Local coverage by Jaumais highlights his research career and work mentoring new researchers."
+      }
+    },
+    {
+      "id": "icsm-2026-organizacao",
+      "date": "2026-07-19",
+      "category": "events",
+      "people": [
+        "Marco Cremona",
+        "Ivan Helmuth Bechtold",
+        "Ana Flávia Nogueira",
+        "Ángel Alberto Hidalgo",
+        "Cristiano Legnani",
+        "Eduard Westphal",
+        "Jones Limberger",
+        "Juliana Eccher",
+        "Laura Oliveira Péres Philadelphi",
+        "Lucas Fugikawa Santos",
+        "Melissa Fabíola Siqueira Savedra",
+        "Tommaso Del Rosso",
+        "Marilia Junqueira Caldas"
+      ],
+      "source": "ICSM 2026",
+      "url": "https://www.icsm2026.com/",
+      "pt": {
+        "title": "Pesquisadores da rede organizam a ICSM 2026 no Rio de Janeiro",
+        "summary": "Marco Cremona e Ivan Bechtold coordenaram a conferência internacional de materiais eletrônicos sintéticos, realizada de 19 a 24 de julho. Outros pesquisadores do INEO integraram o comitê organizador. A programação registra uma apresentação oral de Marília Caldas sobre cristais líquidos colunares."
+      },
+      "en": {
+        "title": "Network researchers organize ICSM 2026 in Rio de Janeiro",
+        "summary": "Marco Cremona and Ivan Bechtold chaired the international conference on synthetic electronic materials, held July 19–24. Other INEO researchers served on the organizing committee. The program lists an oral presentation by Marília Caldas on columnar liquid crystals."
+      }
+    },
+    {
+      "id": "marletta-seminario-raman-ufu",
+      "date": "2026-06-16",
+      "category": "events",
+      "people": [
+        "Alexandre Marletta"
+      ],
+      "source": "Programa de Pós-Graduação em Física da UFU",
+      "url": "https://ppgfis.infis.ufu.br/acontece/2026/06/16/atividade-optica-raman-no-estudo-de-biomateriais",
+      "pt": {
+        "title": "UFU anuncia seminário de Alexandre Marletta sobre espectroscopia Raman",
+        "summary": "A pós-graduação em Física da UFU divulgou para 18 de junho o seminário do pesquisador sobre atividade óptica Raman no estudo de biomateriais. A programação previa participação presencial e transmissão on-line."
+      },
+      "en": {
+        "title": "UFU announces Alexandre Marletta’s seminar on Raman spectroscopy",
+        "summary": "UFU’s graduate physics program scheduled the researcher’s seminar on Raman optical activity in biomaterials for June 18, with in-person and online participation."
+      }
+    },
+    {
+      "id": "douglas-galvao-editores-icmit",
+      "date": "2026-06-10",
+      "category": "events",
+      "people": [
+        "Douglas Soares Galvão"
+      ],
+      "source": "VinUniversity",
+      "url": "https://cmit.vinuni.edu.vn/wp-content/uploads/2026/11/CMIT_First-Year-Progress-Report_27_11_2026.pdf#page=7",
+      "pt": {
+        "title": "Douglas Galvão participa de encontro de editores na ICMIT, no Vietnã",
+        "summary": "O relatório da VinUniversity registra o pesquisador da Unicamp no painel de editores de periódicos científicos durante a conferência internacional de inovação em materiais, realizada em Hanói de 10 a 12 de junho."
+      },
+      "en": {
+        "title": "Douglas Galvão joins an editors’ session at ICMIT in Vietnam",
+        "summary": "VinUniversity’s report lists the Unicamp researcher in a journal editors’ panel during the international materials innovation conference held in Hanoi on June 10–12."
+      }
+    },
+    {
+      "id": "eduard-westphal-redes-daad",
+      "date": "2026-05-30",
+      "category": "events",
+      "people": [
+        "Eduard Westphal"
+      ],
+      "source": "GPM₃ UFSC",
+      "url": "https://gpm3.ufsc.br/2026/05/30/gpm%e2%82%83-participa-do-encontro-redes-de-competencia-brasil-alemanha-do-daad/",
+      "pt": {
+        "title": "Eduard Westphal representa grupo da UFSC em encontro do DAAD",
+        "summary": "O pesquisador representou o Grupo de Pesquisa em Materiais Moleculares e Mesomórficos em Brasília, nos dias 28 e 29 de maio. O encontro reuniu ex-bolsistas e instituições para fortalecer a cooperação científica entre Brasil e Alemanha."
+      },
+      "en": {
+        "title": "Eduard Westphal represents his UFSC research group at a DAAD meeting",
+        "summary": "The researcher represented UFSC’s Molecular and Mesomorphic Materials Research Group in Brasília on May 28–29. The meeting brought together alumni and institutions to strengthen Brazil–Germany scientific cooperation."
+      }
+    },
+    {
+      "id": "inclusao-fct-seia",
+      "date": "2026-05-11",
+      "category": "events",
+      "people": [
+        "Clarissa de Almeida Olivati"
+      ],
+      "source": "Unoeste",
+      "url": "https://saladeimprensa.unoeste.br/releases/excelencia-na-educacao-exige-inclusao-em-construcao-coletiva/1107551",
+      "pt": {
+        "title": "Clarissa Olivati participa da abertura de simpósio de educação inclusiva",
+        "summary": "Na abertura dos encontros promovidos por Unesp e Unoeste, a vice-diretora da FCT-Unesp discutiu a inclusão como parte da qualidade da educação."
+      },
+      "en": {
+        "title": "Clarissa Olivati speaks at the opening of an inclusive education symposium",
+        "summary": "At events jointly organized by Unesp and Unoeste, the FCT-Unesp vice director discussed inclusion as part of educational quality."
+      }
+    },
+    {
+      "id": "osvaldo-centro-quantico-usp",
+      "date": "2026-05-08",
+      "category": "press",
+      "people": [
+        "Osvaldo Novais de Oliveira Jr"
+      ],
+      "source": "Portal do IFSC",
+      "url": "https://www2.ifsc.usp.br/portal-ifsc/usp-estabelecera-centro-em-sao-carlos-para-avancar-com-ciencias-e-tecnologias-quanticas-investimento-sera-de-r-30-milhoes/",
+      "pt": {
+        "title": "Osvaldo Novais comenta a proposta de centro de tecnologias quânticas da USP",
+        "summary": "O portal do IFSC identificou o pesquisador como integrante do centro anunciado para São Carlos. A proposta inclui infraestrutura de pesquisa, formação e colaboração internacional."
+      },
+      "en": {
+        "title": "Osvaldo Novais discusses USP’s proposed quantum technologies center",
+        "summary": "IFSC identified him as a member of the center announced for São Carlos. The proposal covers research infrastructure, training and international collaboration."
+      }
+    },
+    {
+      "id": "workshop-ineo-nazare-2026",
+      "date": "2026-04-08",
+      "category": "events",
+      "people": [
+        "Gregório Couto Faria",
+        "Roberto Mendonça Faria",
+        "Lucas Correia Ribas",
+        "Marilia Junqueira Caldas",
+        "Ivan Helmuth Bechtold"
+      ],
+      "source": "LAMOe / UFOP",
+      "url": "https://lamoe.ufop.br/news/workshop-do-ineo-2026",
+      "pt": {
+        "title": "Workshop do INEO reúne pesquisadores e estudantes em Nazaré Paulista",
+        "summary": "A UFOP registrou a participação de seus grupos no encontro, realizado de 30 de março a 1º de abril. Gregório Couto Faria e Roberto Mendonça Faria assinam um dos trabalhos convidados registrados nos anais do evento. Os anais também registram Lucas Ribas em contribuição convidada sobre inteligência artificial aplicada a sensores, e Marília Caldas e Ivan Bechtold como coautores de uma contribuição convidada sobre cristais líquidos."
+      },
+      "en": {
+        "title": "INEO workshop brings researchers and students together in Nazaré Paulista",
+        "summary": "UFOP reported its groups’ participation in the March 30–April 1 workshop. Gregório Couto Faria and Roberto Mendonça Faria are listed as the authors of an invited contribution in the conference proceedings. The proceedings also list Lucas Ribas for an invited contribution on artificial intelligence in sensors, and Marília Caldas and Ivan Bechtold as co-authors of an invited contribution on liquid crystals."
+      }
+    },
+    {
+      "id": "luiz-carlos-premio-ester-sabino",
+      "date": "2026-03-31",
+      "category": "awards",
+      "people": [
+        "Luiz Carlos da Silva Filho"
+      ],
+      "source": "Jornal da Unesp",
+      "url": "https://jornal.unesp.br/2026/03/31/docente-e-pesquisadora-da-unesp-sao-destaques-na-edicao-de-2026-do-premio-ester-sabino/",
+      "pt": {
+        "title": "Premiação de Caroline Gaglieri destaca pesquisa apoiada por Luiz Carlos da Silva Filho",
+        "summary": "A pós-doutoranda da Unesp recebeu o Prêmio Ester Sabino na categoria Jovem Pesquisadora. Na cobertura da cerimônia, o Jornal da Unesp registrou o apoio do professor Luiz Carlos da Silva Filho à pesquisa atual de Gaglieri."
+      },
+      "en": {
+        "title": "Caroline Gaglieri’s award highlights research supported by Luiz Carlos da Silva Filho",
+        "summary": "The Unesp postdoctoral researcher won the Ester Sabino Award in the Early-Career Researcher category. The university’s coverage identified Luiz Carlos da Silva Filho as a supporter of her current research."
+      }
+    },
+    {
+      "id": "filipe-dalmatti-startup-day-matao",
+      "date": "2026-03-27",
+      "category": "outreach",
+      "people": [
+        "Filipe Camargo Dalmatti Alves Lima"
+      ],
+      "source": "A Comarca",
+      "url": "https://www.acomarcanet.com.br/materia.php?id_materia=14552",
+      "pt": {
+        "title": "Filipe Dalmatti participa de painel do Startup Day em Matão",
+        "summary": "O coordenador de Pesquisa e Inovação do IFSP Matão participou da programação do evento do Sebrae, em 21 de março. A edição reuniu instituições locais para discutir empreendedorismo, tecnologia e os desafios da inovação no município."
+      },
+      "en": {
+        "title": "Filipe Dalmatti joins a Startup Day panel in Matão",
+        "summary": "The IFSP Matão research and innovation coordinator took part in the March 21 Sebrae event. Local institutions discussed entrepreneurship, technology and challenges for innovation in the city."
+      }
+    },
+    {
+      "id": "memorias-ifsc-yvonne-osvaldo",
+      "date": "2026-02-24",
+      "category": "outreach",
+      "people": [
+        "YvoneYvonne Primerano Mascarenhas",
+        "Osvaldo Novais de Oliveira Jr"
+      ],
+      "source": "Portal do IFSC",
+      "url": "https://www2.ifsc.usp.br/portal-ifsc/memorias-do-ifsc-a-historia-viva-do-ifsc-usp-das-raizes-a-ciencia-de-ponta/",
+      "pt": {
+        "title": "Projeto Memórias do IFSC homenageia Yvonne Mascarenhas",
+        "summary": "Na apresentação do projeto de memória institucional, em 13 de fevereiro, Osvaldo Novais de Oliveira Júnior e Ana Paula Ulian de Araújo homenagearam ex-dirigentes do instituto, entre eles Yvonne Mascarenhas."
+      },
+      "en": {
+        "title": "IFSC oral history project honors Yvonne Mascarenhas",
+        "summary": "At the February 13 presentation of the institutional history project, Osvaldo Novais de Oliveira Junior and Ana Paula Ulian de Araújo honored former institute leaders, including Yvonne Mascarenhas."
+      }
+    },
+    {
+      "id": "yvonne-mascarenhas-gwb",
+      "date": "2026-02-04",
+      "category": "outreach",
+      "people": [
+        "YvoneYvonne Primerano Mascarenhas"
+      ],
+      "source": "Agência FAPESP",
+      "url": "https://agencia.fapesp.br/na-ufscar-dia-internacional-das-mulheres-e-meninas-na-ciencia/57072",
+      "pt": {
+        "title": "UFSCar anuncia roda de conversa com Yvonne Mascarenhas",
+        "summary": "A professora da USP integrou a programação do Global Women’s Breakfast em São Carlos, com uma roda de conversa em celebração ao Dia Internacional das Mulheres e Meninas na Ciência."
+      },
+      "en": {
+        "title": "UFSCar announces a panel discussion with Yvonne Mascarenhas",
+        "summary": "The USP professor was on the programme for the Global Women’s Breakfast in São Carlos, which included a discussion marking the International Day of Women and Girls in Science."
+      }
+    },
+    {
+      "id": "gregorio-ivan-homenagem-heinz",
+      "date": "2026-01-15",
+      "category": "awards",
+      "people": [
+        "Gregório Couto Faria",
+        "Ivan Helmuth Bechtold"
+      ],
+      "source": "SBPMat",
+      "url": "https://www.sbpmat.org.br/pt/em-memoria-professor-heinz-von-seggern/",
+      "pt": {
+        "title": "Gregório Faria e Ivan Bechtold assinam homenagem a Heinz von Seggern",
+        "summary": "Em texto publicado pela SBPMat, os pesquisadores reuniram-se a antigos alunos e colaboradores brasileiros para recordar a contribuição de von Seggern à comunidade de eletrônica orgânica e à formação científica."
+      },
+      "en": {
+        "title": "Gregório Faria and Ivan Bechtold co-sign a tribute to Heinz von Seggern",
+        "summary": "In a tribute published by B-MRS, they joined Brazilian former students and collaborators in remembering von Seggern’s contributions to organic electronics and research training."
+      }
+    },
+    {
+      "id": "frank-crespilho-patente-niobio",
+      "date": "2026-01-13",
+      "category": "press",
+      "people": [
+        "Frank nelson crespilho"
+      ],
+      "source": "Portal do IFSC",
+      "url": "https://www2.ifsc.usp.br/portal-ifsc/usp-deposita-patente-da-primeira-bateria-de-niobio-alcancando-uma-nova-fronteira-estrategica-para-o-brasil/",
+      "pt": {
+        "title": "USP anuncia depósito de patente de bateria de nióbio em pesquisa liderada por Frank Crespilho",
+        "summary": "O IFSC divulgou o depósito de patente referente à tecnologia para uma bateria recarregável à base de nióbio desenvolvida na USP. O portal identifica Crespilho como líder do grupo de Bioeletroquímica e Interfaces."
+      },
+      "en": {
+        "title": "USP announces a patent filing for niobium battery research led by Frank Crespilho",
+        "summary": "IFSC reported a patent filing for rechargeable niobium-based battery technology developed at USP and identified Crespilho as head of its Bioelectrochemistry and Interfaces Group."
+      }
+    },
+    {
+      "id": "ana-nogueira-zeferino",
+      "date": "2025-12-12",
+      "category": "awards",
+      "people": [
+        "Ana Flávia Nogueira"
+      ],
+      "source": "Secretaria Geral da Unicamp",
+      "url": "https://www.sg.unicamp.br/consu/premiacoes-institucionais/premios-institucionais/premiados?nome=&pagina=1&tipo=&unidade=",
+      "pt": {
+        "title": "Unicamp concede o Prêmio Zeferino Vaz a Ana Flávia Nogueira",
+        "summary": "A lista institucional de 2025 registra o reconhecimento acadêmico à professora do Instituto de Química."
+      },
+      "en": {
+        "title": "Unicamp honors Ana Flávia Nogueira with the Zeferino Vaz Award",
+        "summary": "The university’s 2025 awards list records the academic distinction for the Institute of Chemistry professor."
+      }
+    },
+    {
+      "id": "abc-afiliados",
+      "date": "2025-11-27",
+      "category": "awards",
+      "people": [
+        "Luiza Amim Mercante",
+        "Eduard Westphal"
+      ],
+      "source": "Academia Brasileira de Ciências",
+      "url": "https://www.abc.org.br/2025/11/27/eleitos-novos-membros-afiliados-da-abc-para-o-mandato-2026-2030/",
+      "pt": {
+        "title": "Luiza Mercante e Eduard Westphal são eleitos membros afiliados da ABC",
+        "summary": "A Academia Brasileira de Ciências anunciou a eleição dos pesquisadores da UFBA e da UFSC na área de Ciências Químicas, para o mandato de 2026 a 2030."
+      },
+      "en": {
+        "title": "Luiza Mercante and Eduard Westphal elected as ABC affiliate members",
+        "summary": "The Brazilian Academy of Sciences announced the election of the UFBA and UFSC researchers in Chemical Sciences for the 2026–2030 term."
+      }
+    },
+    {
+      "id": "bmrs-salvador",
+      "date": "2025-10-31",
+      "category": "events",
+      "people": [
+        "Luiza Amim Mercante",
+        "Daniel Souza Corrêa",
+        "Ivan Helmuth Bechtold",
+        "Osvaldo Novais de Oliveira Jr",
+        "Gregório Couto Faria",
+        "Priscila Alessio Constantino"
+      ],
+      "source": "SBPMat",
+      "url": "https://www.sbpmat.org.br/pt/reportagem-do-xxiii-b-mrs-meeting-o-maior-evento-da-historia-da-sbpmat-na-alegria-da-bahia/",
+      "pt": {
+        "title": "Pesquisadores da rede coordenam e participam do B-MRS Meeting em Salvador",
+        "summary": "Luiza Mercante e Daniel Corrêa coordenaram o encontro. Ivan Bechtold e Osvaldo Novais participaram da abertura como presidentes da SBPMat e da IUMRS, respectivamente. No encerramento, Gregório Faria apresentou a edição seguinte. Em um painel de divulgação, Priscila Aléssio apresentou o projeto Praça da Ciência."
+      },
+      "en": {
+        "title": "Network researchers chair and take part in the Salvador B-MRS Meeting",
+        "summary": "Luiza Mercante and Daniel Corrêa co-chaired the meeting. Ivan Bechtold and Osvaldo Novais participated in the opening in their roles as B-MRS and IUMRS presidents, respectively. At the closing ceremony, Gregório Faria presented the next edition. In an outreach panel, Priscila Aléssio presented the Praça da Ciência project."
+      }
+    },
+    {
+      "id": "ivan-bechtold-reeleicao-sbpmat",
+      "date": "2025-10-31",
+      "category": "events",
+      "people": [
+        "Ivan Helmuth Bechtold"
+      ],
+      "source": "Notícias UFSC",
+      "url": "https://noticias.ufsc.br/2025/10/professor-da-ufsc-e-reeleito-presidente-da-sociedade-brasileira-de-pesquisa-em-materiais/",
+      "pt": {
+        "title": "Ivan Bechtold é reeleito presidente da SBPMat",
+        "summary": "A UFSC registrou a reeleição do pesquisador para um segundo mandato de dois anos, correspondente ao biênio 2026–2027."
+      },
+      "en": {
+        "title": "Ivan Bechtold is re-elected president of B-MRS",
+        "summary": "UFSC reported that Bechtold was re-elected to a second two-year term for 2026–2027."
+      }
+    },
+    {
+      "id": "carlos-constantino-congresso-microbiologia",
+      "date": "2025-10-31",
+      "category": "events",
+      "people": [
+        "Carlos JosÉ Leopoldo Constantino"
+      ],
+      "source": "Unoeste",
+      "url": "https://www.unoeste.br/noticia/estudo-em-ciencias-da-saude-e-premiado-em-congresso-nacional",
+      "pt": {
+        "title": "Trabalho com Carlos Constantino integra seleção no Congresso Brasileiro de Microbiologia",
+        "summary": "A Unoeste registrou a coautoria do pesquisador em um dos trabalhos apresentados no congresso em Aracaju e selecionados para concorrer ao prêmio ICFMH de cientistas em desenvolvimento."
+      },
+      "en": {
+        "title": "Work co-authored by Carlos Constantino is shortlisted at the Brazilian Congress of Microbiology",
+        "summary": "Unoeste reported his co-authorship of a contribution presented at the congress in Aracaju and shortlisted for the ICFMH developing scientists award."
+      }
+    },
+    {
+      "id": "ivan-bechtold-manifesto-posdoc",
+      "date": "2025-10-09",
+      "category": "press",
+      "people": [
+        "Ivan Helmuth Bechtold"
+      ],
+      "source": "SBPMat",
+      "url": "https://www.sbpmat.org.br/pt/manifesto-sobre-o-baixo-numero-de-bolsas-de-pos-doutorado-junior/",
+      "pt": {
+        "title": "Ivan Bechtold assina manifesto sobre bolsas de pós-doutorado",
+        "summary": "Como presidente da SBPMat, o pesquisador assinou um manifesto pedindo a ampliação da oferta de bolsas de pós-doutorado júnior para apoiar a continuidade da formação científica no Brasil."
+      },
+      "en": {
+        "title": "Ivan Bechtold signs a statement on postdoctoral fellowships",
+        "summary": "As president of B-MRS, he signed a statement calling for more junior postdoctoral fellowships to support the continuation of research training in Brazil."
+      }
+    },
+    {
+      "id": "marletta-palestra-ufu",
+      "date": "2025-09-25",
+      "category": "events",
+      "people": [
+        "Alexandre Marletta"
+      ],
+      "source": "UFU",
+      "url": "https://ppgea.feq.ufu.br/node/1101",
+      "pt": {
+        "title": "UFU anuncia palestra de Alexandre Marletta sobre biomateriais",
+        "summary": "O Programa de Pós-Graduação em Engenharia de Alimentos divulgou a palestra sobre atividade óptica Raman no estudo de biomateriais, programada para 28 de novembro no campus Patos de Minas."
+      },
+      "en": {
+        "title": "UFU announces a biomaterials lecture by Alexandre Marletta",
+        "summary": "The Food Engineering graduate program announced a lecture about Raman optical activity in biomaterials, scheduled for November 28 at the Patos de Minas campus."
+      }
+    },
+    {
+      "id": "priscila-jornada-pesquisadoras-2025",
+      "date": "2025-09-11",
+      "category": "outreach",
+      "people": [
+        "Priscila Alessio Constantino"
+      ],
+      "source": "2ª Jornada de Pesquisadoras",
+      "url": "https://www.even3.com.br/2jornadadepesquisadoras/",
+      "pt": {
+        "title": "Priscila Aléssio coordena a 2ª Jornada de Pesquisadoras em Bauru",
+        "summary": "A pesquisadora integrou a coordenação do encontro de 11 e 12 de setembro na Unesp, voltado a divulgar pesquisas de mulheres e fortalecer redes de colaboração científica."
+      },
+      "en": {
+        "title": "Priscila Aléssio co-organizes the second Jornada de Pesquisadoras in Bauru",
+        "summary": "She served on the organizing team for the September 11–12 meeting at Unesp, which featured research by women and fostered scientific collaboration."
+      }
+    },
+    {
+      "id": "silesia-educar-para-inovar",
+      "date": "2025-07-02",
+      "category": "outreach",
+      "people": [
+        "Silésia de Fátima Curcino da Silva"
+      ],
+      "source": "Instituto de Ciências Naturais da UFLA",
+      "url": "https://icn.ufla.br/extensao/55-extensao/572-extensao-steam",
+      "pt": {
+        "title": "Silésia Curcino coordena projeto de extensão em escola pública de Lavras",
+        "summary": "O projeto Educar para Inovar, iniciado em julho de 2025, reúne a UFLA e a Escola Estadual Firmino Costa. Os estudantes fizeram experimentos de física e criaram jogos educativos."
+      },
+      "en": {
+        "title": "Silésia Curcino leads an outreach project at a public school in Lavras",
+        "summary": "The Educar para Inovar project, which started in July 2025, brings together UFLA and Firmino Costa State School. Students carried out physics experiments and created educational games."
+      }
+    }
+  ]
+}

@@ -4,7 +4,7 @@ import path from 'node:path';
 import vm from 'node:vm';
 
 const root = path.resolve(import.meta.dirname, '..');
-const htmlFiles = ['index.html', 'pesquisa.html', 'publicacoes.html', 'observatorio.html', 'ineo-global.html', 'faq.html', 'historia.html', 'galeria.html', 'galeria-2023.html', 'galeria-2024.html', 'galeria-2026.html', 'encontro.html', 'laboratorio.html'];
+const htmlFiles = ['index.html', 'pesquisa.html', 'publicacoes.html', 'observatorio.html', 'ineo-global.html', 'faq.html', 'noticias.html', 'historia.html', 'galeria.html', 'galeria-2023.html', 'galeria-2024.html', 'galeria-2026.html', 'encontro.html', 'laboratorio.html'];
 const htmlSources = Object.fromEntries(htmlFiles.map(file => [file, fs.readFileSync(path.join(root, file), 'utf8')]));
 const html = htmlSources['index.html'];
 const researchHtml = htmlSources['pesquisa.html'];
@@ -27,6 +27,10 @@ for (const [filename, source] of Object.entries(htmlSources)) {
   assert.ok(source.includes('assets/ineo-logo.png'), `Missing official logo in ${filename}`);
   const desktopNavigation = source.match(/<nav class="desktop-nav"[^>]*>([\s\S]*?)<\/nav>/)?.[1];
   assert.ok(desktopNavigation?.includes('href="galeria.html" data-i18n="navGallery"') || desktopNavigation?.includes('href="galeria.html" aria-current="page" data-i18n="navGallery"'), `Gallery link missing from desktop navigation in ${filename}`);
+  const mobileNavigation = source.match(/<nav class="mobile-nav"[^>]*>([\s\S]*?)<\/nav>/)?.[1];
+  for (const navigation of [desktopNavigation, mobileNavigation]) {
+    assert.equal(navigation?.match(/href="noticias\.html"/g)?.length, 1, `Expected one news link in each menu in ${filename}`);
+  }
   const localIds = new Set([...source.matchAll(/\bid="([^"]+)"/g)].map(item => item[1]));
   for (const [, target] of source.matchAll(/href="#([^"]+)"/g)) {
     assert.ok(localIds.has(target), `Missing anchor #${target} in ${filename}`);
@@ -67,6 +71,19 @@ for (const person of network.researchers) {
   assert.deepEqual(Object.keys(person).sort(), ['hub', 'institution', 'name', 'state'], `Private fields must not be published for ${person.name}`);
 }
 assert.ok(!JSON.stringify(network).includes('mailto:') && !JSON.stringify(network).includes('@'), 'Do not publish the roster email addresses');
+const news = JSON.parse(fs.readFileSync(path.join(root, 'content/news.json'), 'utf8'));
+const rosterNames = new Set(network.researchers.map(person => person.name));
+assert.equal(news.periodStart, '2025-05-01', 'Unexpected news cutoff');
+assert.ok(news.items.length, 'No reviewed news records');
+assert.equal(new Set(news.items.map(item => item.id)).size, news.items.length, 'Duplicate news IDs');
+assert.equal(new Set(news.items.map(item => item.url)).size, news.items.length, 'Duplicate news URLs');
+for (const item of news.items) {
+  assert.ok(item.id && /^\d{4}-\d{2}-\d{2}$/.test(item.date) && item.date >= news.periodStart, `Invalid news date for ${item.id}`);
+  assert.ok(item.source && new URL(item.url).protocol === 'https:', `Invalid news source for ${item.id}`);
+  assert.ok(['awards', 'outreach', 'events', 'press'].includes(item.category), `Invalid news category for ${item.id}`);
+  assert.ok(item.people.length && item.people.every(name => rosterNames.has(name)), `Unknown news researcher for ${item.id}`);
+  assert.ok(item.pt?.title && item.pt?.summary && item.en?.title && item.en?.summary, `Missing bilingual news copy for ${item.id}`);
+}
 assert.equal(openalex.schemaVersion, 1, 'Unknown OpenAlex cache schema version');
 assert.equal(openalex.periodStart, '2025-05-01', 'Renewed INEO project cutoff must be documented');
 assert.ok(Array.isArray(openalex.publications), 'OpenAlex cache must contain a publications array');

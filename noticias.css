@@ -1,0 +1,22 @@
+.news-page { max-width:1050px; padding-block:clamp(34px,6vw,74px); }
+.news-intro h1 { margin:0; color:var(--navy); font-size:clamp(2.6rem,6vw,5rem); letter-spacing:-.06em; line-height:1.05; }
+.news-intro p { margin:.7rem 0 0; color:#40586e; }
+.news-intro > p:first-of-type { font-size:clamp(1rem,2vw,1.3rem); }
+.news-editorial-note { font-size:.9rem; }
+.news-filters { margin-top:27px; padding:16px; border:1px solid #d4e5ef; border-radius:12px; background:#f2f8fc; display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,160px),1fr)); align-items:end; gap:12px; }
+.news-filters label { display:grid; grid-template-columns:minmax(0,1fr); gap:5px; min-width:0; color:#264760; font-size:.8rem; font-weight:750; }
+.news-filters :is(input,select) { min-height:43px; min-width:0; width:100%; padding:6px 9px; border:1px solid #9fb9cf; border-radius:7px; background:white; color:var(--navy); font:inherit; text-overflow:ellipsis; }
+.news-filters button { text-align:center; padding-inline:10px; }
+.news-toolbar { display:flex; justify-content:space-between; flex-wrap:wrap; align-items:center; gap:10px; padding:13px 0; }
+.news-toolbar .button:disabled { opacity:.55; cursor:default; }
+#news-status { margin:0; color:#40586e; }
+.news-results { list-style:none; margin:0; padding:0; border-top:1px solid #d4e5ef; }
+.news-story { padding:clamp(18px,4vw,32px) 0; border-bottom:1px solid #d4e5ef; }
+.news-meta { display:flex; align-items:center; flex-wrap:wrap; gap:8px 14px; color:#40586e; font-size:.84rem; }
+.news-category { color:#09604c; font-weight:750; }
+.news-story h2 { color:var(--navy); max-width:38ch; margin:.35rem 0 .55rem; font-size:clamp(1.25rem,3vw,2.05rem); letter-spacing:-.025em; line-height:1.22; }
+.news-summary { max-width:78ch; color:#40586e; margin:0 0 13px; }
+.news-people { list-style:none; display:flex; flex-wrap:wrap; padding:0; margin:0 0 12px; gap:8px 20px; }
+.news-people li { display:grid; font-size:.82rem; color:#40586e; }
+.news-people strong { color:var(--navy); }
+.news-page :focus-visible { outline:3px solid #0c775f; outline-offset:3px; }

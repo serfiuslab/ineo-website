@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#ffffff" />
+    <meta name="description" content="Notícias e atividades dos pesquisadores do INEO desde 1º de maio de 2025." />
+    <title>Notícias da rede | INEO</title>
+    <link rel="icon" href="assets/ineo-logo.png" type="image/png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" /><link rel="stylesheet" href="subpages.css" />
+    <script src="app.js?v=20261204-noticias-oficial" defer></script>
+    <link rel="stylesheet" href="noticias.css?v=20261204-noticias-oficial" />
+    <script type="module" src="noticias.js?v=20261204-noticias-oficial"></script>
+  </head>
+  <body data-page="news">
+    <a class="skip-link" href="#main" data-i18n="skip">Pular para o conteúdo</a><div class="reading-progress" aria-hidden="true"><span id="reading-progress-bar"></span></div>
+    <header class="site-header" id="top"><div class="header-inner container">
+      <a class="brand" href="./?v=20261128-network#inicio" aria-label="INEO, início" data-i18n-aria="brandHome"><span class="brand-crop"><img src="assets/ineo-logo.png" alt="INEO, Instituto Nacional de Eletrônica Orgânica e Sustentável" data-i18n-alt="officialLogoAlt" /></span></a>
+      <nav class="desktop-nav" aria-label="Navegação principal" data-i18n-aria="navLabel"><a href="pesquisa.html" data-i18n="navResearch">Pesquisa</a><a href="./?v=20261128-network#rede" data-i18n="navNetwork">A Rede</a><a href="publicacoes.html" data-i18n="navPublications">Publicações</a><a href="laboratorio.html" data-i18n="navVirtualLab">Laboratório Virtual</a><a href="historia.html" data-i18n="navHistory">História</a><a href="galeria.html" data-i18n="navGallery">Galeria</a><a href="faq.html" data-i18n="navFaq">FAQ</a><a href="noticias.html" aria-current="page" data-i18n="navNews">Notícias</a></nav>
+      <div class="header-actions"><div class="language-switch" role="group" aria-label="Idioma / Language"><button type="button" data-lang="pt" class="is-active" aria-pressed="true">PT</button><span aria-hidden="true"></span><button type="button" data-lang="en" aria-pressed="false">EN</button></div><a href="encontro.html" class="header-explore" data-i18n="navAnnual">Encontro INEO Anual</a><button class="menu-toggle" id="menu-toggle" type="button" aria-controls="mobile-nav" aria-expanded="false" aria-label="Abrir menu" data-i18n-aria="openMenu"><span></span><span></span><span></span></button></div>
+    </div><nav class="mobile-nav" id="mobile-nav" aria-label="Navegação móvel" data-i18n-aria="mobileNavLabel" hidden><a href="./?v=20261128-network#inicio" data-i18n="navHome">Início</a><a href="historia.html" data-i18n="navInstitute">O Instituto</a><a href="pesquisa.html" data-i18n="navResearch">Pesquisa</a><a href="./?v=20261128-network#rede" data-i18n="navNetwork">A Rede</a><a href="publicacoes.html" data-i18n="navPublications">Publicações</a><a href="historia.html#ineo-em-movimento" data-i18n="navActivities">Atividades</a><a href="historia.html" data-i18n="navHistory">História</a><a href="galeria.html" data-i18n="navGallery">Galeria</a><a href="faq.html" data-i18n="navFaq">FAQ</a><a href="noticias.html" aria-current="page" data-i18n="navNews">Notícias</a><a href="encontro.html" data-i18n="navAnnual">Encontro INEO Anual</a></nav></header>
+
+    <main id="main" class="container news-page">
+      <header class="news-intro">
+        <h1 data-i18n="newsHeading">Notícias da rede</h1>
+        <p data-i18n="newsLead">Premiações, extensão, eventos e reportagens sobre pesquisadores do INEO.</p>
+        <p class="news-editorial-note" data-i18n="newsScope">Seleção manual de notícias com fonte identificada, desde 1º de maio de 2025. A cobertura ainda é parcial.</p>
+      </header>
+      <form class="news-filters" id="news-filters" aria-label="Filtrar notícias" data-i18n-aria="newsFilters">
+        <label><span data-i18n="newsResearcher">Nome do pesquisador</span><input type="search" name="q" data-i18n-placeholder="newsPlaceholder" placeholder="Ex.: Ana Flávia Nogueira"></label>
+        <label><span data-i18n="newsHub">Polo</span><select name="hub"></select></label>
+        <label><span data-i18n="newsYear">Ano</span><select name="year"></select></label>
+        <label><span data-i18n="newsCategory">Tipo de atividade</span><select name="category"></select></label>
+        <label><span data-i18n="newsFrom">A partir de</span><input type="date" name="from"></label>
+        <label><span data-i18n="newsTo">Até</span><input type="date" name="to"></label>
+        <button class="button button-outline" type="reset" data-i18n="newsReset">Limpar filtros</button>
+      </form>
+      <div class="news-toolbar">
+        <p id="news-status" role="status"></p>
+        <button class="button button-primary" id="news-export" type="button" disabled data-i18n="newsExport">Exportar CSV</button>
+      </div>
+      <ol id="news-results" class="news-results"></ol>
+    </main>
+    <footer class="site-footer"><div class="container footer-grid"><div class="footer-brand"><strong>INEO<span class="footer-dot">.</span></strong><p data-i18n="footerFullName">Instituto Nacional de Eletrônica Orgânica e Sustentável</p></div><div class="footer-links"><strong data-i18n="footerNavigate">Navegue</strong><a href="index.html" data-i18n="navHome">Início</a><a href="pesquisa.html" data-i18n="navResearch">Pesquisa</a><a href="publicacoes.html" data-i18n="navPublications">Publicações</a></div><div class="footer-links"><strong data-i18n="footerExplore">Descubra</strong><a href="laboratorio.html" data-i18n="navVirtualLab">Laboratório Virtual</a><a href="historia.html" data-i18n="navHistory">História</a><a href="galeria.html" data-i18n="navGallery">Galeria</a><a href="noticias.html" data-i18n="navNews">Notícias</a><a href="faq.html" data-i18n="navFaq">FAQ</a><a href="encontro.html" data-i18n="navAnnual">Encontro INEO Anual</a></div><div class="footer-links"><strong data-i18n="footerContact">Contato e canais</strong><a href="mailto:ineo.social@gmail.com">ineo.social@gmail.com</a><a href="https://www.youtube.com/channel/UCWodZrO5kmt6QFDrZiXugHg" target="_blank" rel="noopener noreferrer">YouTube INEO</a></div></div><div class="container footer-bottom"><span>© <span id="current-year"></span> INEO.</span><a href="#top" data-i18n="backTop">Voltar ao topo</a></div></footer>
+  </body>
+</html>

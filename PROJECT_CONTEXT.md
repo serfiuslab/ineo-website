@@ -180,3 +180,7 @@ Filipe approved publishing the standalone scientific observatory linked from the
 ### INEO Global (public website)
 
 The standalone international coauthorship map and its link under the Observatory in Publications were approved for the official site. The map and Observatory preserve supported filters when linking to each other. The daily Pages workflow refreshes the map only after a successful OpenAlex catalogue refresh and retains validated data when a refresh fails.
+
+## Public Network News (December 2026)
+
+Filipe approved publishing the reviewed researcher activity catalogue on `noticias.html`, accessible from both main menus. Coverage starts May 1, 2025 and includes awards, outreach, events and press coverage. The page filters by researcher, hub, year, date range and activity type, and exports the filtered reviewed records as CSV. The beta collector and its review queue operate locally.
