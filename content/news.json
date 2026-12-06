@@ -2,6 +2,24 @@
   "periodStart": "2025-05-01",
   "items": [
     {
+      "id": "noticia-1479aba9a04a8a",
+      "date": "2026-12-03",
+      "category": "outreach",
+      "people": [
+        "Edson Laureto"
+      ],
+      "source": "Agência UEL",
+      "url": "https://operobal.uel.br/ultimas/2026/12/03/mestrando-da-uel-conclui-intercambio-em-mocambique-e-aproxima-ensino-de-fisica-da-cultura-africana/",
+      "pt": {
+        "title": "Mestrando da UEL conclui intercâmbio em Moçambique e aproxima ensino de Física da cultura africana",
+        "summary": "Edson Laureto, coordenador do mestrado profissional em Ensino de Física na UEL, comentou o intercâmbio de um mestrando em Moçambique."
+      },
+      "en": {
+        "title": "UEL graduate student completes a physics education exchange in Mozambique",
+        "summary": "Edson Laureto, coordinator of UEL's professional master's program in physics education, discussed a graduate student's exchange in Mozambique."
+      }
+    },
+    {
       "id": "osvaldo-oliveira-twas",
       "date": "2026-12-02",
       "category": "awards",
@@ -35,6 +53,24 @@
       "en": {
         "title": "Ana Flávia Nogueira receives the José Arana Varela Award",
         "summary": "The Brazilian Materials Research Society recognized her career in materials for emerging photovoltaic technologies. The award was presented in Curitiba during the B-MRS Meeting."
+      }
+    },
+    {
+      "id": "noticia-e2f360a14406fb",
+      "date": "2026-11-30",
+      "category": "events",
+      "people": [
+        "Osvaldo Novais de Oliveira Jr"
+      ],
+      "source": "Portal IFSC",
+      "url": "https://www2.ifsc.usp.br/portal-ifsc/cerimonia-de-posse-da-diretoria-do-icmc-usp-reune-dirigentes-da-universidade-em-sao-carlos/",
+      "pt": {
+        "title": "Cerimônia de posse da diretoria do ICMC/USP reúne dirigentes da Universidade em São Carlos",
+        "summary": "Osvaldo Novais de Oliveira Jr. esteve entre os representantes da USP na posse da diretoria do Instituto de Ciências Matemáticas e de Computação, em São Carlos."
+      },
+      "en": {
+        "title": "USP leaders attend the inauguration of the ICMC board in São Carlos",
+        "summary": "Osvaldo Novais de Oliveira Jr. was among the USP representatives at the inauguration of the Institute of Mathematics and Computer Sciences board in São Carlos."
       }
     },
     {
@@ -74,6 +110,24 @@
       }
     },
     {
+      "id": "noticia-ff9be4ae0c43c2",
+      "date": "2026-11-20",
+      "category": "press",
+      "people": [
+        "Ana Flávia Nogueira"
+      ],
+      "source": "CINE",
+      "url": "https://www.cine.org.br/pb/cine-tem-dez-pesquisadores-em-rankings-internacionais-de-cientistas-mais-influentes/",
+      "pt": {
+        "title": "CINE tem dez pesquisadores em rankings internacionais de cientistas mais influentes",
+        "summary": "O CINE incluiu Ana Flávia Nogueira entre os pesquisadores do centro destacados por levantamentos internacionais de influência científica."
+      },
+      "en": {
+        "title": "CINE researchers featured in international research impact rankings",
+        "summary": "CINE named Ana Flávia Nogueira among its researchers featured in international research impact rankings."
+      }
+    },
+    {
       "id": "karen-parana-faz-ciencia",
       "date": "2026-11-17",
       "category": "outreach",
@@ -92,6 +146,42 @@
       }
     },
     {
+      "id": "noticia-c263b50b6c60c7",
+      "date": "2026-11-16",
+      "category": "events",
+      "people": [
+        "Douglas Soares Galvão"
+      ],
+      "source": "Coordenadoria Geral da Unicamp",
+      "url": "https://cgu.unicamp.br/unicamp-cooperacao-geologia-esporte-cazaquistao-2026/",
+      "pt": {
+        "title": "Unicamp discute cooperação em geologia e esporte no Cazaquistão",
+        "summary": "Douglas Soares Galvão integrou a delegação da Unicamp que discutiu oportunidades de cooperação em geologia e esporte no Cazaquistão."
+      },
+      "en": {
+        "title": "Unicamp discusses cooperation in geology and sports in Kazakhstan",
+        "summary": "Douglas Soares Galvão joined the Unicamp delegation that discussed opportunities for cooperation in geology and sports in Kazakhstan."
+      }
+    },
+    {
+      "id": "noticia-c2af767e9442bd",
+      "date": "2026-11-16",
+      "category": "press",
+      "people": [
+        "Ana Flávia Nogueira"
+      ],
+      "source": "CINE",
+      "url": "https://www.cine.org.br/pb/moleculas-que-se-auto-organizam-em-camadas-melhoram-desempenho-de-celulas-solares-de-perovskita/",
+      "pt": {
+        "title": "Camadas auto-organizadas melhoram desempenho de células solares de perovskita",
+        "summary": "O CINE apresentou uma pesquisa sobre camadas auto-organizadas em células solares de perovskita, com orientação de Ana Flávia Nogueira e Caio Costa Oliveira."
+      },
+      "en": {
+        "title": "CINE reports self-assembled layers for perovskite solar cells",
+        "summary": "CINE presented research on self-assembled layers in perovskite solar cells, supervised by Ana Flávia Nogueira and Caio Costa Oliveira."
+      }
+    },
+    {
       "id": "douglas-missao-asia-central",
       "date": "2026-11-13",
       "category": "outreach",
@@ -107,6 +197,24 @@
       "en": {
         "title": "Douglas Galvão joins Unicamp’s mission to Central Asia",
         "summary": "He joined the delegation that opened a Brazilian cultural room in Uzbekistan. The mission also included meetings on academic cooperation in Kazakhstan."
+      }
+    },
+    {
+      "id": "noticia-ee069b67fa1425",
+      "date": "2026-11-03",
+      "category": "press",
+      "people": [
+        "Osvaldo Novais de Oliveira Jr"
+      ],
+      "source": "Portal IFSC",
+      "url": "https://www2.ifsc.usp.br/portal-ifsc/com-participacao-da-usp-sao-carlos-pesquisadores-desenvolvem-sensor-capaz-de-monitorar-indicadores-importantes-da-saude-em-tempo-real/",
+      "pt": {
+        "title": "Com participação da USP São Carlos – Pesquisadores desenvolvem sensor capaz de monitorar indicadores importantes da saúde em tempo real",
+        "summary": "O IFSC registrou a participação de Osvaldo Novais de Oliveira Jr. no desenvolvimento de um sensor experimental para acompanhar indicadores de saúde em tempo real."
+      },
+      "en": {
+        "title": "Researchers develop an experimental sensor to monitor health indicators",
+        "summary": "IFSC reported that Osvaldo Novais de Oliveira Jr. took part in developing an experimental sensor to monitor health indicators in real time."
       }
     },
     {
@@ -163,6 +271,169 @@
       "en": {
         "title": "Helena Petrilli discusses research computing in an interview",
         "summary": "In an interview with Versatus HPC featured by IFUSP, she discussed access to high-performance computing in Brazil, spintronics and battery materials."
+      }
+    },
+    {
+      "id": "noticia-734d5bd445e9f3",
+      "date": "2026-10-27",
+      "category": "press",
+      "people": [
+        "Carlos JosÉ Leopoldo Constantino"
+      ],
+      "source": "Jornal da Unesp",
+      "url": "https://jornal.unesp.br/2026/10/27/cientistas-exploram-uso-de-ondas-sonoras-para-destruir-virus-responsavel-pela-pandemia/",
+      "pt": {
+        "title": "Jornal da Unesp destaca estudo experimental sobre ondas sonoras e o vírus da COVID-19",
+        "summary": "O Jornal da Unesp destacou a participação de Carlos José Leopoldo Constantino em um estudo experimental sobre efeitos de ondas sonoras no vírus da COVID-19."
+      },
+      "en": {
+        "title": "Unesp reports on experimental research into sound waves and the COVID-19 virus",
+        "summary": "The Jornal da Unesp highlighted Carlos José Leopoldo Constantino's role in an experimental study of the effects of sound waves on the virus that causes COVID-19."
+      }
+    },
+    {
+      "id": "noticia-d7f11878472e83",
+      "date": "2026-10-25",
+      "category": "events",
+      "people": [
+        "Paula Cristina Rodrigues",
+        "Gregório Couto Faria"
+      ],
+      "source": "SBPMat",
+      "url": "https://www.sbpmat.org.br/pt/xxiv-b-mrs-meeting-comentarios-de-organizadores/",
+      "pt": {
+        "title": "XXIV B-MRS Meeting: comentários de organizadores",
+        "summary": "Paula Cristina Rodrigues e Gregório Couto Faria comentaram a organização do XXIV B-MRS Meeting em uma publicação da SBPMat."
+      },
+      "en": {
+        "title": "Organizers reflect on the 24th B-MRS Meeting",
+        "summary": "Paula Cristina Rodrigues and Gregório Couto Faria reflected on organizing the 24th B-MRS Meeting in a B-MRS publication."
+      }
+    },
+    {
+      "id": "noticia-0a820577955ba6",
+      "date": "2026-10-22",
+      "category": "press",
+      "people": [
+        "Osvaldo Novais de Oliveira Jr"
+      ],
+      "source": "Portal IFSC",
+      "url": "https://www2.ifsc.usp.br/portal-ifsc/levantamento-da-universidade-de-stanford-aponta-284-pesquisadores-da-usp-entre-os-mais-citados-do-mundo-dez-sao-do-instituto-de-fisica-de-sao-carlos-usp/",
+      "pt": {
+        "title": "Levantamento da Universidade de Stanford aponta 284 pesquisadores da USP entre os mais citados do mundo – Dez são do Instituto de Física de São Carlos (USP)",
+        "summary": "O Portal IFSC registrou Osvaldo Novais de Oliveira Jr. em um levantamento internacional de impacto de citações que incluiu pesquisadores da USP."
+      },
+      "en": {
+        "title": "IFSC highlights USP researchers in an international citation survey",
+        "summary": "IFSC reported that Osvaldo Novais de Oliveira Jr. was included in an international citation survey featuring USP researchers."
+      }
+    },
+    {
+      "id": "boletim-1a1e96d7041f83",
+      "date": "2026-10-21",
+      "category": "bulletin",
+      "people": [
+        "Ana Flávia Nogueira"
+      ],
+      "source": "CINE",
+      "url": "https://www.cine.org.br/pb/edicao-no-66-19-10-2026/",
+      "pt": {
+        "title": "Boletim do CINE · Edição nº 66 – 19/10/2026",
+        "summary": "Edição do boletim institucional com menções a pesquisadores da rede."
+      },
+      "en": {
+        "title": "CINE newsletter · Issue 66",
+        "summary": "An institutional newsletter issue that mentions network researchers."
+      }
+    },
+    {
+      "id": "noticia-e0d263995006a7",
+      "date": "2026-10-19",
+      "category": "press",
+      "people": [
+        "Ana Flávia Nogueira"
+      ],
+      "source": "Instituto de Química da Unicamp",
+      "url": "https://www.iqm.unicamp.br/noticias/docentes-do-iq-unicamp-integram-ranking-mundial-de-influencia-cientifica/",
+      "pt": {
+        "title": "Docentes do IQ-Unicamp integram ranking mundial de influência científica",
+        "summary": "O Instituto de Química da Unicamp incluiu Ana Flávia Nogueira entre os docentes destacados por um levantamento de influência científica de 2026."
+      },
+      "en": {
+        "title": "Unicamp chemistry faculty featured in a 2026 research impact survey",
+        "summary": "Unicamp's Institute of Chemistry listed Ana Flávia Nogueira among faculty members featured in a 2026 research impact survey."
+      }
+    },
+    {
+      "id": "noticia-0a37f5244d2c2d",
+      "date": "2026-10-15",
+      "category": "events",
+      "people": [
+        "Ana Flávia Nogueira"
+      ],
+      "source": "CINE",
+      "url": "https://www.cine.org.br/pb/vinte-membros-do-cine-apresentam-pesquisas-em-evento-internacional-de-materiais/",
+      "pt": {
+        "title": "Membros do CINE apresentam pesquisas em evento internacional de materiais",
+        "summary": "O CINE registrou a participação de Ana Flávia Nogueira na organização de um dos simpósios de um encontro internacional de pesquisa em materiais."
+      },
+      "en": {
+        "title": "CINE researchers present work at an international materials meeting",
+        "summary": "CINE reported that Ana Flávia Nogueira helped organize one of the symposia at an international materials research meeting."
+      }
+    },
+    {
+      "id": "noticia-95f8c0e568729c",
+      "date": "2026-10-15",
+      "category": "events",
+      "people": [
+        "Ana Flávia Nogueira"
+      ],
+      "source": "CINE",
+      "url": "https://www.cine.org.br/pb/diretora-do-cine-recebe-premio-da-sbpmat-e-palestra-para-900-pessoas/",
+      "pt": {
+        "title": "CINE registra palestra de Ana Flávia Nogueira no encontro da SBPMat",
+        "summary": "O CINE publicou detalhes sobre a palestra de Ana Flávia Nogueira no encontro da SBPMat em que ela recebeu o Prêmio José Arana Varela."
+      },
+      "en": {
+        "title": "CINE reports on Ana Flávia Nogueira's lecture at the B-MRS Meeting",
+        "summary": "CINE published details of Ana Flávia Nogueira's lecture at the meeting where she received the José Arana Varela Award."
+      }
+    },
+    {
+      "id": "noticia-e8d40e9ebf0c15",
+      "date": "2026-10-14",
+      "category": "events",
+      "people": [
+        "YvoneYvonne Primerano Mascarenhas"
+      ],
+      "source": "UFNT – Notícias",
+      "url": "https://ufnt.edu.br/2026/10/14/ii-semana-academica-do-dfti-da-ufnt-destaca-mulheres-na-ciencia-plantas-medicinais-e-inovacao-tecnologica/",
+      "pt": {
+        "title": "II Semana Acadêmica do DFTI da UFNT destaca mulheres na ciência, plantas medicinais e inovação tecnológica",
+        "summary": "A UFNT destacou Yvonne Primerano Mascarenhas na programação da Semana Acadêmica do Departamento de Física e Tecnologias Interdisciplinares."
+      },
+      "en": {
+        "title": "UFNT academic week spotlights women in science",
+        "summary": "UFNT featured Yvonne Primerano Mascarenhas in its Physics and Interdisciplinary Technologies academic week."
+      }
+    },
+    {
+      "id": "noticia-cf3f35442cb6dc",
+      "date": "2026-10-13",
+      "category": "press",
+      "people": [
+        "Osvaldo Novais de Oliveira Jr"
+      ],
+      "source": "Portal IFSC",
+      "url": "https://www2.ifsc.usp.br/portal-ifsc/sobre-placas-mdf-antenas-produzidas-diretamente-em-madeira-abrem-caminho-para-moveis-conectados/",
+      "pt": {
+        "title": "Sobre placas MDF – Antenas produzidas diretamente em madeira abrem caminho para móveis conectados",
+        "summary": "O Portal IFSC registrou Osvaldo Novais de Oliveira Jr. em uma pesquisa sobre antenas produzidas diretamente em placas de MDF."
+      },
+      "en": {
+        "title": "USP researchers make antennas directly on MDF boards",
+        "summary": "IFSC reported that Osvaldo Novais de Oliveira Jr. participated in research on antennas fabricated directly on MDF boards."
       }
     },
     {
@@ -239,6 +510,26 @@
       }
     },
     {
+      "id": "boletim-7991dc62c60522",
+      "date": "2026-09-24",
+      "category": "bulletin",
+      "people": [
+        "Ana Flávia Nogueira",
+        "Paula Cristina Rodrigues",
+        "Gregório Couto Faria"
+      ],
+      "source": "SBPMat",
+      "url": "https://www.sbpmat.org.br/pt/boletim-da-sbpmat-163a-edicao/",
+      "pt": {
+        "title": "Boletim da SBPMat: 163ª edição",
+        "summary": "Edição do boletim institucional com menções a pesquisadores da rede."
+      },
+      "en": {
+        "title": "SBPMat newsletter · Issue 163",
+        "summary": "An institutional newsletter issue that mentions network researchers."
+      }
+    },
+    {
       "id": "ana-nogueira-entrevista-sbpmat",
       "date": "2026-09-22",
       "category": "press",
@@ -257,6 +548,43 @@
       }
     },
     {
+      "id": "boletim-c9e64c6afc8197",
+      "date": "2026-09-22",
+      "category": "bulletin",
+      "people": [
+        "Ana Flávia Nogueira"
+      ],
+      "source": "CINE",
+      "url": "https://www.cine.org.br/pb/edicao-no-65-21-09-2026/",
+      "pt": {
+        "title": "Boletim do CINE · Edição nº 65 – 21/09/2026",
+        "summary": "Edição do boletim institucional com menções a pesquisadores da rede."
+      },
+      "en": {
+        "title": "CINE newsletter · Issue 65",
+        "summary": "An institutional newsletter issue that mentions network researchers."
+      }
+    },
+    {
+      "id": "noticia-af9104ff239b95",
+      "date": "2026-09-17",
+      "category": "press",
+      "people": [
+        "Ana Flávia Nogueira",
+        "Jilian Nei de Freitas"
+      ],
+      "source": "CINE",
+      "url": "https://www.cine.org.br/pb/entrevista-com-jiliannei-de-freitas-vice-coordenadora-do-programa-geracao-de-energia-do-cine/",
+      "pt": {
+        "title": "Entrevista com Jilian de Freitas, vice-coordenadora do programa Geração de Energia",
+        "summary": "Jilian de Freitas falou ao CINE sobre sua trajetória e o trabalho no programa de Geração de Energia. A entrevista também menciona Ana Flávia Nogueira."
+      },
+      "en": {
+        "title": "CINE interviews energy generation deputy coordinator Jilian de Freitas",
+        "summary": "Jilian de Freitas discussed her career and work with CINE's Energy Generation program. The interview also mentions Ana Flávia Nogueira."
+      }
+    },
+    {
       "id": "ifsp-infra-finep",
       "date": "2026-09-15",
       "category": "press",
@@ -272,6 +600,24 @@
       "en": {
         "title": "Finep selects a project led by Filipe Dalmatti",
         "summary": "IFSP’s proposal to expand shared food technology facilities at the Matão Innovation Hub ranked second in its funding group."
+      }
+    },
+    {
+      "id": "noticia-ded0177fe3bbfe",
+      "date": "2026-09-14",
+      "category": "events",
+      "people": [
+        "Leonardo Negri Furini"
+      ],
+      "source": "Programa de Pós-Graduação em Física da UFSC",
+      "url": "https://ppgfsc.posgrad.ufsc.br/pt/2026/09/14/coloquio-leonardo-negri-furini-fisicaufsc/",
+      "pt": {
+        "title": "Colóquio: Leonardo Negri Furini (Física/UFSC) (18/09/2026)",
+        "summary": "O Programa de Pós-Graduação em Física da UFSC anunciou um colóquio de Leonardo Negri Furini sobre as técnicas Raman e SERS."
+      },
+      "en": {
+        "title": "Leonardo Furini presents a UFSC colloquium on Raman and SERS",
+        "summary": "UFSC's Physics Graduate Program announced a colloquium by Leonardo Negri Furini on Raman and SERS methods."
       }
     },
     {
@@ -311,6 +657,79 @@
       }
     },
     {
+      "id": "noticia-9c93c9e8f55c92",
+      "date": "2026-09-03",
+      "category": "press",
+      "people": [
+        "Odemir Martinez Bruno"
+      ],
+      "source": "Portal IFSC",
+      "url": "https://www2.ifsc.usp.br/portal-ifsc/inteligencia-artificial-tecnica-vortex-melhora-reconhecimento-de-texturas-em-imagens/",
+      "pt": {
+        "title": "Inteligência artificial – Técnica “VORTEX” melhora reconhecimento de texturas em imagens",
+        "summary": "O IFSC apresentou o VORTEX, uma técnica de reconhecimento de texturas em imagens. Odemir Martinez Bruno foi citado na reportagem."
+      },
+      "en": {
+        "title": "IFSC reports on VORTEX, a technique for recognizing image textures",
+        "summary": "IFSC presented VORTEX, an image texture recognition technique. Odemir Martinez Bruno was featured in the report."
+      }
+    },
+    {
+      "id": "noticia-ed2aee83bc6d07",
+      "date": "2026-09-03",
+      "category": "outreach",
+      "people": [
+        "Osvaldo Novais de Oliveira Jr"
+      ],
+      "source": "IQSC-USP",
+      "url": "https://www5.iqsc.usp.br/2026/iqsc-recebe-novos-alunos-de-pos-graduacao-com-programacao-de-palestras-sobre-carreira-e-pesquisa/",
+      "pt": {
+        "title": "IQSC recebe novos alunos de pós-graduação com programação de palestras sobre carreira e pesquisa",
+        "summary": "O IQSC recebeu os novos pós-graduandos com uma programação que incluiu uma palestra de Osvaldo Novais de Oliveira Jr. sobre carreira acadêmica e avaliação."
+      },
+      "en": {
+        "title": "IQSC welcomes graduate students with talks on research careers",
+        "summary": "IQSC welcomed incoming graduate students with a program that included a talk by Osvaldo Novais de Oliveira Jr. on academic careers and assessment."
+      }
+    },
+    {
+      "id": "boletim-da4502d0055b35",
+      "date": "2026-09-03",
+      "category": "bulletin",
+      "people": [
+        "Paula Cristina Rodrigues",
+        "Gregório Couto Faria"
+      ],
+      "source": "SBPMat",
+      "url": "https://www.sbpmat.org.br/pt/boletim-da-sbpmat-162a-edicao/",
+      "pt": {
+        "title": "Boletim da SBPMat: 162ª edição",
+        "summary": "Edição do boletim institucional com menções a pesquisadores da rede."
+      },
+      "en": {
+        "title": "SBPMat newsletter · Issue 162",
+        "summary": "An institutional newsletter issue that mentions network researchers."
+      }
+    },
+    {
+      "id": "noticia-f346a57b141696",
+      "date": "2026-08-26",
+      "category": "press",
+      "people": [
+        "Odemir Martinez Bruno"
+      ],
+      "source": "Portal IFSC",
+      "url": "https://www2.ifsc.usp.br/portal-ifsc/divulgacao-de-pesquisa-do-ifsc-usp-com-ultrassom-e-destaque-em-canal-de-tv-dos-eua/",
+      "pt": {
+        "title": "Divulgação de pesquisa do IFSC/USP com ultrassom é destaque em canal de TV dos EUA",
+        "summary": "O IFSC registrou a cobertura de um canal de televisão dos EUA sobre uma pesquisa de ultrassom liderada por Odemir Martinez Bruno."
+      },
+      "en": {
+        "title": "US television covers IFSC ultrasound research",
+        "summary": "IFSC reported that a US television station covered ultrasound research led by Odemir Martinez Bruno."
+      }
+    },
+    {
       "id": "cnpem-premio-icsm",
       "date": "2026-08-25",
       "category": "awards",
@@ -344,6 +763,61 @@
       "en": {
         "title": "Unesp expands campus visits in Presidente Prudente",
         "summary": "The new itinerary, coordinated by Clarissa de Almeida Olivati, connects the community with campus spaces for teaching, research, outreach, culture and sports."
+      }
+    },
+    {
+      "id": "noticia-73da102eef487b",
+      "date": "2026-08-24",
+      "category": "press",
+      "people": [
+        "Gregório Couto Faria"
+      ],
+      "source": "Portal IFSC",
+      "url": "https://www2.ifsc.usp.br/portal-ifsc/atraves-de-estrategia-simples-pesquisadores-do-ifsc-usp-democratizam-o-acesso-a-transistores-organicos-flexiveis/",
+      "pt": {
+        "title": "Através de estratégia simples – Pesquisadores do IFSC/USP democratizam o acesso a transistores orgânicos flexíveis",
+        "summary": "Gregório Couto Faria participou de uma pesquisa do IFSC sobre uma técnica de fabricação de transistores orgânicos flexíveis."
+      },
+      "en": {
+        "title": "IFSC researchers report a method for making flexible organic transistors",
+        "summary": "Gregório Couto Faria took part in IFSC research on a method for making flexible organic transistors."
+      }
+    },
+    {
+      "id": "boletim-0e6351e170cd51",
+      "date": "2026-08-18",
+      "category": "bulletin",
+      "people": [
+        "Ana Flávia Nogueira"
+      ],
+      "source": "CINE",
+      "url": "https://www.cine.org.br/pb/edicao-no-64-17-08-2026/",
+      "pt": {
+        "title": "Boletim do CINE · Edição nº 64 – 17/08/2026",
+        "summary": "Edição do boletim institucional com menções a pesquisadores da rede."
+      },
+      "en": {
+        "title": "CINE newsletter · Issue 64",
+        "summary": "An institutional newsletter issue that mentions network researchers."
+      }
+    },
+    {
+      "id": "noticia-4ca6648e7205b9",
+      "date": "2026-08-14",
+      "category": "awards",
+      "people": [
+        "Marco Cremona",
+        "Tommaso Del Rosso"
+      ],
+      "source": "Departamento de Física da PUC-Rio",
+      "url": "https://www.fis.puc-rio.br/pos-graduandos-do-departamento-de-fisica-da-puc-rio-recebem-reconhecimento-no-icsm-2026/",
+      "pt": {
+        "title": "Pós-graduandos do Departamento de Física da PUC-Rio recebem reconhecimento no ICSM 2026",
+        "summary": "A PUC-Rio registrou o reconhecimento de pós-graduandos da Física no ICSM 2026 e citou os pesquisadores Marco Cremona e Tommaso Del Rosso."
+      },
+      "en": {
+        "title": "PUC-Rio physics graduate researchers receive recognition at ICSM 2026",
+        "summary": "PUC-Rio reported recognition for its physics graduate researchers at ICSM 2026 and named Marco Cremona and Tommaso Del Rosso in its coverage."
       }
     },
     {
@@ -383,6 +857,61 @@
       }
     },
     {
+      "id": "boletim-b7cfbbffb69971",
+      "date": "2026-08-04",
+      "category": "bulletin",
+      "people": [
+        "Paula Cristina Rodrigues",
+        "Gregório Couto Faria"
+      ],
+      "source": "SBPMat",
+      "url": "https://www.sbpmat.org.br/pt/boletim-da-sbpmat-161a-edicao/",
+      "pt": {
+        "title": "Boletim da SBPMat: 161ª edição",
+        "summary": "Edição do boletim institucional com menções a pesquisadores da rede."
+      },
+      "en": {
+        "title": "SBPMat newsletter · Issue 161",
+        "summary": "An institutional newsletter issue that mentions network researchers."
+      }
+    },
+    {
+      "id": "noticia-b9ef2a0dc9563a",
+      "date": "2026-08-01",
+      "category": "events",
+      "people": [
+        "Eduard Westphal"
+      ],
+      "source": "GPM₃ UFSC",
+      "url": "https://gpm3.ufsc.br/2026/08/01/gpm%e2%82%83-participa-do-icsm-2026-no-rio-de-janeiro/",
+      "pt": {
+        "title": "GPM₃ participa do ICSM 2026 no Rio de Janeiro",
+        "summary": "O grupo GPM₃, da UFSC, registrou sua participação no ICSM no Rio de Janeiro. Eduard Westphal integrou o comitê organizador."
+      },
+      "en": {
+        "title": "UFSC research group takes part in ICSM 2026 in Rio de Janeiro",
+        "summary": "UFSC's GPM₃ research group reported its participation in ICSM in Rio de Janeiro. Eduard Westphal served on the organizing committee."
+      }
+    },
+    {
+      "id": "boletim-731ed3a63b0754",
+      "date": "2026-07-21",
+      "category": "bulletin",
+      "people": [
+        "Ana Flávia Nogueira"
+      ],
+      "source": "CINE",
+      "url": "https://www.cine.org.br/pb/edicao-no-63-20-07-2026/",
+      "pt": {
+        "title": "Boletim do CINE · Edição nº 63 – 20/07/2026",
+        "summary": "Edição do boletim institucional com menções a pesquisadores da rede."
+      },
+      "en": {
+        "title": "CINE newsletter · Issue 63",
+        "summary": "An institutional newsletter issue that mentions network researchers."
+      }
+    },
+    {
       "id": "icsm-2026-organizacao",
       "date": "2026-07-19",
       "category": "events",
@@ -410,6 +939,42 @@
       "en": {
         "title": "Network researchers organize ICSM 2026 in Rio de Janeiro",
         "summary": "Marco Cremona and Ivan Bechtold chaired the international conference on synthetic electronic materials, held July 19–24. Other INEO researchers served on the organizing committee. The program lists an oral presentation by Marília Caldas on columnar liquid crystals."
+      }
+    },
+    {
+      "id": "noticia-0b1c02de3a3c21",
+      "date": "2026-06-24",
+      "category": "press",
+      "people": [
+        "Douglas José Coutinho"
+      ],
+      "source": "Jornal do Oeste",
+      "url": "https://www.jornaldooeste.com.br/utfpt-contemplados-incentivo-pesquisa/",
+      "pt": {
+        "title": "Projetos da UTFPR Toledo são contemplados em editais e recebem incentivo à pesquisa",
+        "summary": "O Jornal do Oeste registrou Douglas José Coutinho entre os pesquisadores da UTFPR Toledo contemplados em chamadas de apoio à pesquisa."
+      },
+      "en": {
+        "title": "UTFPR Toledo projects receive research funding",
+        "summary": "Jornal do Oeste listed Douglas José Coutinho among researchers at UTFPR Toledo selected for research funding."
+      }
+    },
+    {
+      "id": "boletim-f4594c33682e44",
+      "date": "2026-06-18",
+      "category": "bulletin",
+      "people": [
+        "Ana Flávia Nogueira"
+      ],
+      "source": "CINE",
+      "url": "https://www.cine.org.br/pb/edicao-no-62-15-06-2026/",
+      "pt": {
+        "title": "Boletim do CINE · Edição nº 62 – 15/06/2026",
+        "summary": "Edição do boletim institucional com menções a pesquisadores da rede."
+      },
+      "en": {
+        "title": "CINE newsletter · Issue 62",
+        "summary": "An institutional newsletter issue that mentions network researchers."
       }
     },
     {
@@ -467,6 +1032,61 @@
       }
     },
     {
+      "id": "boletim-5ff4b2c088a5f1",
+      "date": "2026-05-21",
+      "category": "bulletin",
+      "people": [
+        "Ana Flávia Nogueira"
+      ],
+      "source": "CINE",
+      "url": "https://www.cine.org.br/pb/edicao-no-61-18-05-2026/",
+      "pt": {
+        "title": "Boletim do CINE · Edição nº 61 – 18/05/2026",
+        "summary": "Edição do boletim institucional com menções a pesquisadores da rede."
+      },
+      "en": {
+        "title": "CINE newsletter · Issue 61",
+        "summary": "An institutional newsletter issue that mentions network researchers."
+      }
+    },
+    {
+      "id": "noticia-902d36f0db5ce3",
+      "date": "2026-05-15",
+      "category": "press",
+      "people": [
+        "Ana Flávia Nogueira"
+      ],
+      "source": "CINE",
+      "url": "https://www.cine.org.br/pb/pesquisa-do-cine-otimiza-a-cristalizacao-de-perovskitas-2d-3d/",
+      "pt": {
+        "title": "Pesquisa do CINE otimiza a cristalização de perovskitas 2D/3D",
+        "summary": "O CINE apresentou uma pesquisa sobre a cristalização de perovskitas 2D/3D com participação de Ana Flávia Nogueira."
+      },
+      "en": {
+        "title": "CINE study improves the crystallization of 2D/3D perovskites",
+        "summary": "CINE presented research on the crystallization of 2D/3D perovskites involving Ana Flávia Nogueira."
+      }
+    },
+    {
+      "id": "noticia-438c30ebfe65f3",
+      "date": "2026-05-15",
+      "category": "press",
+      "people": [
+        "Bruna Bueno Postacchini",
+        "Thiago Cazati"
+      ],
+      "source": "Departamento de Física da UFOP",
+      "url": "https://fisica.ufop.br/news/pesquisadores-do-defis-destacam-artigo-na-journal-physical-chemistry-c",
+      "pt": {
+        "title": "Pesquisadores do DEFIS destacam artigo na The Journal of Physical Chemistry C",
+        "summary": "O Departamento de Física da UFOP destacou um artigo com participação de Bruna Bueno Postacchini e Thiago Cazati."
+      },
+      "en": {
+        "title": "UFOP Physics Department highlights a study in The Journal of Physical Chemistry C",
+        "summary": "UFOP's Physics Department highlighted a paper involving Bruna Bueno Postacchini and Thiago Cazati."
+      }
+    },
+    {
       "id": "filipe-dalmatti-foguetes-matao",
       "date": "2026-05-14",
       "category": "outreach",
@@ -482,6 +1102,24 @@
       "en": {
         "title": "Filipe Dalmatti helps organize a Brazilian Rocket Olympiad activity in Matão",
         "summary": "The researcher and Ana Carolina Gandini Panegossi organized the launch of rockets built by three technical high school teams at IFSP Matão."
+      }
+    },
+    {
+      "id": "noticia-5b5d0adfeb59c5",
+      "date": "2026-05-14",
+      "category": "press",
+      "people": [
+        "Ana Flávia Nogueira"
+      ],
+      "source": "CINE",
+      "url": "https://www.cine.org.br/pb/cine-anuncia-a-sua-nova-vice-diretora/",
+      "pt": {
+        "title": "CINE anuncia a sua nova vice-diretora",
+        "summary": "A diretora Ana Flávia Nogueira comentou a chegada de Pauline Boeira à vice-direção do CINE."
+      },
+      "en": {
+        "title": "CINE announces Pauline Boeira as its new deputy director",
+        "summary": "CINE director Ana Flávia Nogueira commented on Pauline Boeira taking office as deputy director."
       }
     },
     {
@@ -518,6 +1156,78 @@
       "en": {
         "title": "Osvaldo Novais discusses USP’s proposed quantum technologies center",
         "summary": "IFSC identified him as a member of the center announced for São Carlos. The proposal covers research infrastructure, training and international collaboration."
+      }
+    },
+    {
+      "id": "noticia-05a5c1bced55cc",
+      "date": "2026-05-08",
+      "category": "events",
+      "people": [
+        "Douglas Soares Galvão"
+      ],
+      "source": "Coordenadoria Geral da Unicamp",
+      "url": "https://cgu.unicamp.br/unicamp-participa-de-reuniao-internacional-do-programa-dune-nos-estados-unidos/",
+      "pt": {
+        "title": "Unicamp participa de reunião internacional do Programa DUNE nos Estados Unidos",
+        "summary": "Douglas Soares Galvão integrou a representação da Unicamp em uma reunião internacional do Programa DUNE nos Estados Unidos."
+      },
+      "en": {
+        "title": "Unicamp attends an international DUNE meeting in the United States",
+        "summary": "Douglas Soares Galvão was part of Unicamp's delegation to an international DUNE meeting in the United States."
+      }
+    },
+    {
+      "id": "noticia-0c32133080a7b2",
+      "date": "2026-05-07",
+      "category": "outreach",
+      "people": [
+        "Helena Maria Petrilli"
+      ],
+      "source": "Portal IFSC",
+      "url": "https://www2.ifsc.usp.br/portal-ifsc/pos-doutorado-no-instituto-de-fisica-da-usp-ifusp-em-fisica-de-materiais/",
+      "pt": {
+        "title": "Pós-doutorado no Instituto de Física da USP (IFUSP) em Física de Materiais",
+        "summary": "O IFSC divulgou uma oportunidade de pós-doutorado em física de materiais no Instituto de Física da USP, sob orientação de Helena Petrilli."
+      },
+      "en": {
+        "title": "USP advertises a postdoctoral opportunity in materials physics",
+        "summary": "IFSC announced a postdoctoral opportunity at USP's Institute of Physics under Helena Petrilli's supervision."
+      }
+    },
+    {
+      "id": "boletim-6b76bbc2d61a31",
+      "date": "2026-04-16",
+      "category": "bulletin",
+      "people": [
+        "Ana Flávia Nogueira"
+      ],
+      "source": "CINE",
+      "url": "https://www.cine.org.br/pb/edicao-no-60-15-04-2026/",
+      "pt": {
+        "title": "Boletim do CINE · Edição nº 60 – 15/04/2026",
+        "summary": "Edição do boletim institucional com menções a pesquisadores da rede."
+      },
+      "en": {
+        "title": "CINE newsletter · Issue 60",
+        "summary": "An institutional newsletter issue that mentions network researchers."
+      }
+    },
+    {
+      "id": "noticia-6c945f2e2f76be",
+      "date": "2026-04-09",
+      "category": "press",
+      "people": [
+        "Ana Flávia Nogueira"
+      ],
+      "source": "CINE",
+      "url": "https://www.cine.org.br/pb/artigo-com-participacao-do-cine-destaca-potencial-das-celulas-solares-de-perovskita-no-espaco/",
+      "pt": {
+        "title": "Artigo com autores do CINE destaca potencial das células de perovskita no espaço",
+        "summary": "O CINE divulgou um trabalho sobre o potencial e os desafios de células solares de perovskita no espaço, com participação de Ana Flávia Nogueira."
+      },
+      "en": {
+        "title": "CINE discusses the potential of perovskite solar cells in space",
+        "summary": "CINE covered work involving Ana Flávia Nogueira on the potential and challenges of using perovskite solar cells in space."
       }
     },
     {
@@ -599,6 +1309,42 @@
       }
     },
     {
+      "id": "noticia-dc56e5a7f0ee34",
+      "date": "2026-03-13",
+      "category": "events",
+      "people": [
+        "Douglas Soares Galvão"
+      ],
+      "source": "Coordenadoria Geral da Unicamp",
+      "url": "https://cgu.unicamp.br/sbu-recebe-6o-seminario-de-compartilhamento-de-experiencias-das-bibliotecas-da-usp-unicamp-e-unesp/",
+      "pt": {
+        "title": "SBU recebe 6º Seminário de Compartilhamento de Experiências das Bibliotecas da USP, Unicamp e Unesp",
+        "summary": "Douglas Soares Galvão representou a Coordenadoria Geral da Unicamp na abertura do seminário de intercâmbio entre bibliotecas de USP, Unicamp e Unesp."
+      },
+      "en": {
+        "title": "Unicamp hosts a seminar for university libraries",
+        "summary": "Douglas Soares Galvão represented Unicamp's General Coordination Office at the opening of a seminar bringing together libraries from USP, Unicamp and Unesp."
+      }
+    },
+    {
+      "id": "noticia-109caef0311ac2",
+      "date": "2026-02-26",
+      "category": "outreach",
+      "people": [
+        "Ana Flávia Nogueira"
+      ],
+      "source": "IQSC-USP",
+      "url": "https://www5.iqsc.usp.br/2026/energias-renovaveis-em-foco-no-podcast-fala-pet/",
+      "pt": {
+        "title": "Energias renováveis em foco no podcast Fala PET",
+        "summary": "O podcast Fala PET, do IQSC, apresentou um episódio sobre energias renováveis com participação de Ana Flávia Nogueira."
+      },
+      "en": {
+        "title": "Fala PET podcast discusses renewable energy",
+        "summary": "The IQSC podcast aired a renewable energy episode featuring Ana Flávia Nogueira."
+      }
+    },
+    {
       "id": "memorias-ifsc-yvonne-osvaldo",
       "date": "2026-02-24",
       "category": "outreach",
@@ -618,6 +1364,42 @@
       }
     },
     {
+      "id": "boletim-a4815992667969",
+      "date": "2026-02-19",
+      "category": "bulletin",
+      "people": [
+        "Ana Flávia Nogueira"
+      ],
+      "source": "CINE",
+      "url": "https://www.cine.org.br/pb/edicao-no-58-18-02-2026/",
+      "pt": {
+        "title": "Boletim do CINE · Edição nº 58 – 18/02/2026",
+        "summary": "Edição do boletim institucional com menções a pesquisadores da rede."
+      },
+      "en": {
+        "title": "CINE newsletter · Issue 58",
+        "summary": "An institutional newsletter issue that mentions network researchers."
+      }
+    },
+    {
+      "id": "noticia-7d1b0874b1f2a8",
+      "date": "2026-02-17",
+      "category": "events",
+      "people": [
+        "Ana Flávia Nogueira"
+      ],
+      "source": "CINE",
+      "url": "https://www.cine.org.br/pb/ultimo-workshop-da-trilha-de-transicao-energetica-cine-itau-e-realizado-na-unicamp/",
+      "pt": {
+        "title": "Último workshop da Trilha de Transição Energética CINE – Itaú é realizado na UNICAMP",
+        "summary": "Ana Flávia Nogueira participou da abertura do último workshop da Trilha de Transição Energética, realizado na Unicamp."
+      },
+      "en": {
+        "title": "CINE and Itaú hold their final energy transition workshop at Unicamp",
+        "summary": "Ana Flávia Nogueira took part in the opening of the final energy transition workshop at Unicamp."
+      }
+    },
+    {
       "id": "yvonne-mascarenhas-gwb",
       "date": "2026-02-04",
       "category": "outreach",
@@ -633,6 +1415,25 @@
       "en": {
         "title": "UFSCar announces a panel discussion with Yvonne Mascarenhas",
         "summary": "The USP professor was on the programme for the Global Women’s Breakfast in São Carlos, which included a discussion marking the International Day of Women and Girls in Science."
+      }
+    },
+    {
+      "id": "noticia-9bbed321081a88",
+      "date": "2026-01-27",
+      "category": "events",
+      "people": [
+        "Ivan Helmuth Bechtold",
+        "Lucas Fugikawa Santos"
+      ],
+      "source": "SBPMat",
+      "url": "https://www.sbpmat.org.br/pt/nova-diretoria-da-sbpmat-toma-posse-em-assembleia-online-2/",
+      "pt": {
+        "title": "Nova Diretoria da SBPMat toma posse em assembleia online",
+        "summary": "A SBPMat anunciou a posse da diretoria em assembleia on-line, com Ivan Helmuth Bechtold na presidência e participação de Lucas Fugikawa Santos."
+      },
+      "en": {
+        "title": "New B-MRS board takes office at an online assembly",
+        "summary": "B-MRS reported that its new board took office at an online assembly, with Ivan Helmuth Bechtold as president and Lucas Fugikawa Santos among those involved."
       }
     },
     {
@@ -673,6 +1474,24 @@
       }
     },
     {
+      "id": "noticia-28db1ae35dfa9b",
+      "date": "2026-01-15",
+      "category": "outreach",
+      "people": [
+        "Debora Goncalves"
+      ],
+      "source": "Portal IFSC",
+      "url": "https://www2.ifsc.usp.br/portal-ifsc/atividade-extensionista-em-educacao-ambiental-e-biodiversidade-oferece-60-horas-para-alunos-da-usp/",
+      "pt": {
+        "title": "Atividade extensionista em Educação Ambiental e Biodiversidade oferece 60 horas para alunos da USP",
+        "summary": "Débora Gonçalves comentou a atividade de extensão em educação ambiental e biodiversidade oferecida a estudantes da USP."
+      },
+      "en": {
+        "title": "USP offers an outreach activity on environmental education and biodiversity",
+        "summary": "Débora Gonçalves discussed an environmental education and biodiversity outreach activity for USP students."
+      }
+    },
+    {
       "id": "frank-crespilho-patente-niobio",
       "date": "2026-01-13",
       "category": "press",
@@ -691,6 +1510,97 @@
       }
     },
     {
+      "id": "boletim-9cd7df75392dae",
+      "date": "2026-01-13",
+      "category": "bulletin",
+      "people": [
+        "Paula Cristina Rodrigues",
+        "Gregório Couto Faria"
+      ],
+      "source": "SBPMat",
+      "url": "https://www.sbpmat.org.br/pt/boletim-da-sbpmat-154a-edicao/",
+      "pt": {
+        "title": "Boletim da SBPMat: 154ª edição",
+        "summary": "Edição do boletim institucional com menções a pesquisadores da rede."
+      },
+      "en": {
+        "title": "SBPMat newsletter · Issue 154",
+        "summary": "An institutional newsletter issue that mentions network researchers."
+      }
+    },
+    {
+      "id": "boletim-e1df317c9959db",
+      "date": "2026-01-13",
+      "category": "bulletin",
+      "people": [
+        "Ana Flávia Nogueira"
+      ],
+      "source": "CINE",
+      "url": "https://www.cine.org.br/pb/edicao-no-57-22-12-2025/",
+      "pt": {
+        "title": "Boletim do CINE · Edição nº 57 – 22/12/2025",
+        "summary": "Edição do boletim institucional com menções a pesquisadores da rede."
+      },
+      "en": {
+        "title": "CINE newsletter · Issue 57",
+        "summary": "An institutional newsletter issue that mentions network researchers."
+      }
+    },
+    {
+      "id": "noticia-a24329bfd68451",
+      "date": "2025-12-31",
+      "category": "press",
+      "people": [
+        "Frank nelson crespilho"
+      ],
+      "source": "Correio de Minas",
+      "url": "https://correiodeminas.com.br/2025/12/31/usp-desenvolve-primeira-bateria-de-niobio-recarregavel-do-mundo/",
+      "pt": {
+        "title": "Equipe da USP desenvolve bateria recarregável de nióbio",
+        "summary": "O Correio de Minas apresentou o desenvolvimento de uma bateria recarregável de nióbio por uma equipe da USP liderada por Frank Crespilho."
+      },
+      "en": {
+        "title": "USP team develops a rechargeable niobium battery",
+        "summary": "Correio de Minas reported on the development of a rechargeable niobium battery by a USP team led by Frank Crespilho."
+      }
+    },
+    {
+      "id": "boletim-7f1cc2bc09db0d",
+      "date": "2025-12-22",
+      "category": "bulletin",
+      "people": [
+        "Ana Flávia Nogueira"
+      ],
+      "source": "CINE",
+      "url": "https://www.cine.org.br/pb/edicao-no-56-18-12-2025/",
+      "pt": {
+        "title": "Boletim do CINE · Edição nº 56 – 18/12/2025",
+        "summary": "Edição do boletim institucional com menções a pesquisadores da rede."
+      },
+      "en": {
+        "title": "CINE newsletter · Issue 56",
+        "summary": "An institutional newsletter issue that mentions network researchers."
+      }
+    },
+    {
+      "id": "noticia-8b2c2b81bacf4b",
+      "date": "2025-12-17",
+      "category": "press",
+      "people": [
+        "Ana Flávia Nogueira"
+      ],
+      "source": "CINE",
+      "url": "https://www.cine.org.br/pb/pesquisadoras-do-cine-desenvolvem-modulos-solares-de-perovskita-para-uso-em-ambientes-internos/",
+      "pt": {
+        "title": "Pesquisadoras do CINE criam módulos solares de perovskita para ambientes internos",
+        "summary": "O CINE divulgou o desenvolvimento de módulos de perovskita para captar luz em ambientes internos. Ana Flávia Nogueira participou da orientação do trabalho."
+      },
+      "en": {
+        "title": "CINE reports perovskite solar modules designed for indoor light",
+        "summary": "CINE reported the development of perovskite modules to capture indoor light. Ana Flávia Nogueira helped supervise the work."
+      }
+    },
+    {
       "id": "ana-nogueira-zeferino",
       "date": "2025-12-12",
       "category": "awards",
@@ -706,6 +1616,98 @@
       "en": {
         "title": "Unicamp honors Ana Flávia Nogueira with the Zeferino Vaz Award",
         "summary": "The university’s 2025 awards list records the academic distinction for the Institute of Chemistry professor."
+      }
+    },
+    {
+      "id": "noticia-0d335c743295de",
+      "date": "2025-12-10",
+      "category": "events",
+      "people": [
+        "Ana Flávia Nogueira"
+      ],
+      "source": "CINE",
+      "url": "https://www.cine.org.br/pb/diretora-do-cine-participa-de-paineis-da-cop30-em-belem/",
+      "pt": {
+        "title": "Diretora do CINE participa de painéis da COP30 em Belém",
+        "summary": "O CINE registrou a participação de Ana Flávia Nogueira em painéis da COP30 em Belém."
+      },
+      "en": {
+        "title": "CINE director takes part in COP30 panels in Belém",
+        "summary": "CINE reported that Ana Flávia Nogueira took part in COP30 panels in Belém."
+      }
+    },
+    {
+      "id": "boletim-bbf7f9ac527793",
+      "date": "2025-12-08",
+      "category": "bulletin",
+      "people": [
+        "Paula Cristina Rodrigues",
+        "Gregório Couto Faria"
+      ],
+      "source": "SBPMat",
+      "url": "https://www.sbpmat.org.br/pt/boletim-da-sbpmat-153a-edicao/",
+      "pt": {
+        "title": "Boletim da SBPMat: 153ª edição",
+        "summary": "Edição do boletim institucional com menções a pesquisadores da rede."
+      },
+      "en": {
+        "title": "SBPMat newsletter · Issue 153",
+        "summary": "An institutional newsletter issue that mentions network researchers."
+      }
+    },
+    {
+      "id": "noticia-1359a4645fc8a9",
+      "date": "2025-12-04",
+      "category": "press",
+      "people": [
+        "Osvaldo Novais de Oliveira Jr"
+      ],
+      "source": "Portal IFSC",
+      "url": "https://www2.ifsc.usp.br/portal-ifsc/pesquisadores-do-ifsc-usp-e-do-inatel-mg-projetam-sensor-metassuperficie-capaz-de-detectar-ate-uma-unica-molecula/",
+      "pt": {
+        "title": "IFSC e Inatel projetam sensor baseado em metassuperfície",
+        "summary": "O IFSC divulgou um projeto de sensor baseado em metassuperfícies, desenvolvido em colaboração com o Inatel e com participação de Osvaldo Novais de Oliveira Jr."
+      },
+      "en": {
+        "title": "IFSC and Inatel design a metasurface sensor",
+        "summary": "IFSC reported on a metasurface sensor project with Inatel that involved Osvaldo Novais de Oliveira Jr."
+      }
+    },
+    {
+      "id": "noticia-c009cd89256e73",
+      "date": "2025-12-03",
+      "category": "events",
+      "people": [
+        "Ivan Helmuth Bechtold"
+      ],
+      "source": "SBPMat",
+      "url": "https://www.sbpmat.org.br/pt/convocacao-aos-socios-da-sbpmat-para-assembleia-geral-ordinaria/",
+      "pt": {
+        "title": "Convocação aos sócios da SBPMat para Assembleia Geral Ordinária",
+        "summary": "A SBPMat publicou a convocação da assembleia geral ordinária, representada pelo presidente Ivan Helmuth Bechtold."
+      },
+      "en": {
+        "title": "B-MRS calls its ordinary general assembly",
+        "summary": "B-MRS published the general assembly notice under its president, Ivan Helmuth Bechtold."
+      }
+    },
+    {
+      "id": "noticia-b4db2cf536ab5b",
+      "date": "2025-11-28",
+      "category": "press",
+      "people": [
+        "Luiz Henrique Capparelli Mattoso",
+        "Osvaldo Novais de Oliveira Jr"
+      ],
+      "source": "Portal IFSC",
+      "url": "https://www2.ifsc.usp.br/portal-ifsc/pesquisadores-criam-lingua-eletronica-feita-de-polimeros-com-enxofre-para-detectar-metais-pesados-na-agua/",
+      "pt": {
+        "title": "Pesquisadores criam língua eletrônica feita de polímeros com enxofre para detectar metais pesados na água",
+        "summary": "A reportagem destaca o desenvolvimento de um dispositivo para detectar metais em água, com participação de Luiz Henrique Capparelli Mattoso e Osvaldo Novais de Oliveira Jr."
+      },
+      "en": {
+        "title": "Researchers develop a sulfur-polymer sensor for metals in water",
+        "summary": "The story covers a sensor developed to detect metals in water, with participation from Luiz Henrique Capparelli Mattoso and Osvaldo Novais de Oliveira Jr."
       }
     },
     {
@@ -746,6 +1748,42 @@
       }
     },
     {
+      "id": "noticia-f5bb9e4ae17631",
+      "date": "2025-11-13",
+      "category": "press",
+      "people": [
+        "Carlos César Bof Bufon"
+      ],
+      "source": "Jornal da Unesp",
+      "url": "https://jornal.unesp.br/2025/11/13/pesquisa-de-docente-da-unesp-combina-areas-laureadas-com-os-premios-nobel-de-fisica-e-de-quimica-de-2025/",
+      "pt": {
+        "title": "Pesquisa de docente da Unesp combina áreas laureadas com os Prêmios Nobel de Física e de Química de 2025",
+        "summary": "O Jornal da Unesp apresentou pesquisas lideradas por Carlos César Bof Bufon na interface entre os temas dos prêmios Nobel de Física e de Química de 2025."
+      },
+      "en": {
+        "title": "Unesp research connects themes recognized by the 2025 Nobel Prizes",
+        "summary": "The Jornal da Unesp profiled work led by Carlos César Bof Bufon that connects themes recognized by the 2025 Nobel Prizes in Physics and Chemistry."
+      }
+    },
+    {
+      "id": "noticia-e8059bba5c0288",
+      "date": "2025-11-12",
+      "category": "outreach",
+      "people": [
+        "Carlos César Bof Bufon"
+      ],
+      "source": "SBPMat",
+      "url": "https://www.sbpmat.org.br/pt/bolsa-de-pos-doutorado-fapesp-em-dispositivos-baseados-em-materiais-hibridos/",
+      "pt": {
+        "title": "Bolsa de Pós-Doutorado FAPESP em Dispositivos baseados em Materiais Híbridos",
+        "summary": "A SBPMat divulgou uma oportunidade de pós-doutorado em materiais híbridos na Unesp de Rio Claro, sob supervisão de Carlos César Bof Bufon."
+      },
+      "en": {
+        "title": "B-MRS announces a postdoctoral opportunity in hybrid materials",
+        "summary": "B-MRS advertised a postdoctoral opportunity at Unesp in Rio Claro, under the supervision of Carlos César Bof Bufon."
+      }
+    },
+    {
       "id": "ana-nogueira-cop30-unicamp",
       "date": "2025-11-07",
       "category": "events",
@@ -761,6 +1799,27 @@
       "en": {
         "title": "Ana Flávia Nogueira is invited to join COP30 panels",
         "summary": "Unicamp announced that the CINE director would speak on and moderate panels at a climate solutions initiative in Belém, with a focus on the energy transition."
+      }
+    },
+    {
+      "id": "boletim-05f59a5982f7dd",
+      "date": "2025-11-07",
+      "category": "bulletin",
+      "people": [
+        "Paula Cristina Rodrigues",
+        "Ivan Helmuth Bechtold",
+        "Gregório Couto Faria",
+        "Lucas Fugikawa Santos"
+      ],
+      "source": "SBPMat",
+      "url": "https://www.sbpmat.org.br/pt/11213-2/",
+      "pt": {
+        "title": "Boletim da SBPMat: 152ª edição",
+        "summary": "Edição do boletim institucional com menções a pesquisadores da rede."
+      },
+      "en": {
+        "title": "SBPMat newsletter · Issue 152",
+        "summary": "An institutional newsletter issue that mentions network researchers."
       }
     },
     {
@@ -823,6 +1882,135 @@
       }
     },
     {
+      "id": "noticia-895b54ed4df0d0",
+      "date": "2025-10-31",
+      "category": "events",
+      "people": [
+        "Rafael Furlan de Oliveira",
+        "Luiza Amim Mercante",
+        "Daniel Souza Corrêa"
+      ],
+      "source": "SBPMat",
+      "url": "https://www.sbpmat.org.br/pt/xxiii-b-mrs-meeting-comentarios-sobre-os-simposios-e-minicursos/",
+      "pt": {
+        "title": "XXIII B-MRS Meeting: comentários sobre os simpósios e minicursos",
+        "summary": "A SBPMat reuniu relatos dos organizadores dos simpósios e minicursos do XXIII B-MRS Meeting. A cobertura registra Rafael Furlan de Oliveira, Luiza Amim Mercante e Daniel Souza Corrêa."
+      },
+      "en": {
+        "title": "Organizers reflect on symposia and short courses at the 23rd B-MRS Meeting",
+        "summary": "B-MRS collected reports from organizers of its 23rd meeting, including Rafael Furlan de Oliveira, Luiza Amim Mercante and Daniel Souza Corrêa."
+      }
+    },
+    {
+      "id": "noticia-c0e52d280d8772",
+      "date": "2025-10-29",
+      "category": "outreach",
+      "people": [
+        "Odemir Martinez Bruno",
+        "Osvaldo Novais de Oliveira Jr"
+      ],
+      "source": "Portal IFSC",
+      "url": "https://www2.ifsc.usp.br/portal-ifsc/ifsc-usp-lanca-projeto-protema-redefinindo-a-experiencia-de-mulheres-pos-mastectomia/",
+      "pt": {
+        "title": "IFSC/USP lança projeto “PROTEMA” – Redefinindo a experiência de mulheres pós-mastectomia",
+        "summary": "O IFSC apresentou o PROTEMA, projeto coordenado por Odemir Martinez Bruno voltado a mulheres pós-mastectomia. Osvaldo Novais de Oliveira Jr. foi citado na cobertura."
+      },
+      "en": {
+        "title": "IFSC launches the PROTEMA project for women after mastectomy",
+        "summary": "IFSC presented PROTEMA, a project coordinated by Odemir Martinez Bruno for women after mastectomy. The coverage also names Osvaldo Novais de Oliveira Jr."
+      }
+    },
+    {
+      "id": "boletim-40efdf87a62545",
+      "date": "2025-10-22",
+      "category": "bulletin",
+      "people": [
+        "Ana Flávia Nogueira"
+      ],
+      "source": "CINE",
+      "url": "https://www.cine.org.br/pb/edicao-no-54-20-10-2025/",
+      "pt": {
+        "title": "Boletim do CINE · Edição nº 54 – 20/10/2025",
+        "summary": "Edição do boletim institucional com menções a pesquisadores da rede."
+      },
+      "en": {
+        "title": "CINE newsletter · Issue 54",
+        "summary": "An institutional newsletter issue that mentions network researchers."
+      }
+    },
+    {
+      "id": "noticia-a81d46b131d97d",
+      "date": "2025-10-17",
+      "category": "outreach",
+      "people": [
+        "Osvaldo Novais de Oliveira Jr"
+      ],
+      "source": "Portal IFSC",
+      "url": "https://www2.ifsc.usp.br/portal-ifsc/um-mergulho-no-universo-cdcc-usp-inaugura-seu-planetario-teatro-virtual-imersivo/",
+      "pt": {
+        "title": "Um mergulho no universo – CDCC/USP inaugura seu planetário “Teatro Virtual Imersivo”",
+        "summary": "O Centro de Divulgação Científica e Cultural da USP inaugurou seu planetário em São Carlos. A reportagem registra o apoio de Osvaldo Novais de Oliveira Jr."
+      },
+      "en": {
+        "title": "USP science outreach center opens a planetarium in São Carlos",
+        "summary": "USP's Science and Culture Outreach Center opened a planetarium in São Carlos. The report records support from Osvaldo Novais de Oliveira Jr."
+      }
+    },
+    {
+      "id": "noticia-6f67278c458fa8",
+      "date": "2025-10-17",
+      "category": "events",
+      "people": [
+        "Ana Flávia Nogueira"
+      ],
+      "source": "CINE",
+      "url": "https://www.cine.org.br/pb/hidrogenio-de-baixo-carbono-foi-o-tema-do-terceiro-workshop-cine-cubo-itau/",
+      "pt": {
+        "title": "Hidrogênio de baixo carbono foi o tema do terceiro workshop CINE – Cubo Itaú",
+        "summary": "O terceiro workshop da Trilha de Transição Energética tratou de hidrogênio de baixo carbono, com participação da diretora do CINE, Ana Flávia Nogueira."
+      },
+      "en": {
+        "title": "CINE and Cubo Itaú workshop focuses on low-carbon hydrogen",
+        "summary": "The third energy transition workshop focused on low-carbon hydrogen and included CINE director Ana Flávia Nogueira."
+      }
+    },
+    {
+      "id": "noticia-f2c435e3a7de4f",
+      "date": "2025-10-15",
+      "category": "press",
+      "people": [
+        "Ana Flávia Nogueira"
+      ],
+      "source": "CINE",
+      "url": "https://www.cine.org.br/pb/estudo-computacional-resulta-em-dicas-para-otimizar-tecnologia-fotovoltaica-emergente/",
+      "pt": {
+        "title": "Pesquisa do CINE gera dicas para otimizar tecnologia fotovoltaica emergente",
+        "summary": "O CINE divulgou um estudo sobre como a espessura de filmes finos afeta o desempenho de células solares de perovskita. Ana Flávia Nogueira participou do trabalho."
+      },
+      "en": {
+        "title": "CINE study examines film thickness in perovskite solar cells",
+        "summary": "CINE covered a study of how thin-film thickness affects perovskite solar cells. Ana Flávia Nogueira contributed to the work."
+      }
+    },
+    {
+      "id": "noticia-8458d3777124ef",
+      "date": "2025-10-10",
+      "category": "press",
+      "people": [
+        "Ana Flávia Nogueira"
+      ],
+      "source": "Instituto de Química da Unicamp",
+      "url": "https://www.iqm.unicamp.br/noticias/docentes-do-iq-unicamp-estao-em-ranking-mundial-de-influencia-cientifica/",
+      "pt": {
+        "title": "Docentes do IQ-Unicamp estão em ranking mundial de influência científica",
+        "summary": "O Instituto de Química da Unicamp registrou Ana Flávia Nogueira entre os docentes incluídos em um levantamento internacional de impacto científico."
+      },
+      "en": {
+        "title": "Unicamp chemistry faculty included in an international research impact ranking",
+        "summary": "Unicamp's Institute of Chemistry listed Ana Flávia Nogueira among its faculty members included in an international research impact ranking."
+      }
+    },
+    {
       "id": "ivan-bechtold-manifesto-posdoc",
       "date": "2025-10-09",
       "category": "press",
@@ -838,6 +2026,79 @@
       "en": {
         "title": "Ivan Bechtold signs a statement on postdoctoral fellowships",
         "summary": "As president of B-MRS, he signed a statement calling for more junior postdoctoral fellowships to support the continuation of research training in Brazil."
+      }
+    },
+    {
+      "id": "noticia-ddee6bd1833751",
+      "date": "2025-10-06",
+      "category": "events",
+      "people": [
+        "Ana Flávia Nogueira"
+      ],
+      "source": "CINE",
+      "url": "https://www.cine.org.br/pb/cine-participa-de-bate-papo-em-evento-para-executivos-empreendedores-e-investidores/",
+      "pt": {
+        "title": "CINE participa de bate-papo em evento para executivos, empreendedores e investidores",
+        "summary": "Ana Flávia Nogueira participou de uma conversa sobre negócios e sustentabilidade com Luciana Nicola, do Itaú Unibanco."
+      },
+      "en": {
+        "title": "CINE takes part in a discussion for entrepreneurs and investors",
+        "summary": "Ana Flávia Nogueira joined a discussion about business and sustainability with Itaú Unibanco's Luciana Nicola."
+      }
+    },
+    {
+      "id": "noticia-b2ac254710259f",
+      "date": "2025-10-02",
+      "category": "press",
+      "people": [
+        "Frank nelson crespilho"
+      ],
+      "source": "IQSC-USP",
+      "url": "https://www5.iqsc.usp.br/2025/cientistas-da-usp-criam-protocolo-que-mostra-enzimas-em-acao-e-abre-caminho-para-energia-mais-limpa/",
+      "pt": {
+        "title": "Cientistas da USP criam protocolo que mostra enzimas em ação e abre caminho para energia mais limpa",
+        "summary": "O IQSC apresentou uma técnica para observar enzimas em atividade. Frank Crespilho comentou o estudo e sua relação com pesquisas em energia limpa."
+      },
+      "en": {
+        "title": "USP researchers develop a way to observe enzymes in action",
+        "summary": "IQSC presented a technique to observe enzymes in action. Frank Crespilho discussed the study and its relevance to clean energy research."
+      }
+    },
+    {
+      "id": "noticia-2fdacd0e69dd00",
+      "date": "2025-10-01",
+      "category": "events",
+      "people": [
+        "Paula Cristina Rodrigues",
+        "Gregório Couto Faria"
+      ],
+      "source": "Portal IFSC",
+      "url": "https://www2.ifsc.usp.br/portal-ifsc/curitiba-recebe-o-xxiv-encontro-da-sociedade-brasileira-de-materiais-2026-organizado-por-docentes-do-ifsc-usp-2-3/",
+      "pt": {
+        "title": "Curitiba recebe o “XXIV Encontro da Sociedade Brasileira de Materiais – 2026” organizado por docentes do IFSC/USP",
+        "summary": "O IFSC anunciou Curitiba como sede do XXIV B-MRS Meeting e identificou Paula Cristina Rodrigues e Gregório Couto Faria entre os coordenadores do encontro."
+      },
+      "en": {
+        "title": "Curitiba announced as host city for the 24th B-MRS Meeting",
+        "summary": "IFSC announced the host city and identified Paula Cristina Rodrigues and Gregório Couto Faria as meeting chairs."
+      }
+    },
+    {
+      "id": "noticia-cd19bc583ef605",
+      "date": "2025-10-01",
+      "category": "outreach",
+      "people": [
+        "Regina Lélis de Sousa"
+      ],
+      "source": "UFNT – Notícias",
+      "url": "https://ufnt.edu.br/2025/10/01/aula-inaugural-do-curso-de-especializacao-em-gestao-escolar-marca-a-estreia-da-ufnt-em-cursos-100-a-distancia/",
+      "pt": {
+        "title": "Aula inaugural do curso de Especialização em Gestão Escolar marca a estreia da UFNT em cursos 100% a distância",
+        "summary": "A UFNT inaugurou a especialização a distância em Gestão Escolar. A cerimônia contou com Regina Lélis de Sousa, da coordenação da Universidade Aberta do Brasil na UFNT."
+      },
+      "en": {
+        "title": "UFNT launches a distance-learning specialization in school management",
+        "summary": "UFNT opened its distance program in school management. Regina Lélis de Sousa took part on behalf of the university's Open University of Brazil program."
       }
     },
     {
@@ -859,6 +2120,63 @@
       }
     },
     {
+      "id": "noticia-d1f2d3910543bd",
+      "date": "2025-09-25",
+      "category": "press",
+      "people": [
+        "Gregório Couto Faria",
+        "Roberto Mendonça Faria",
+        "Paulo Miranda"
+      ],
+      "source": "Portal IFSC",
+      "url": "https://www2.ifsc.usp.br/portal-ifsc/a-utilizacao-de-nanoparticulas-de-prata-para-turbinar-a-eficiencia-de-celulas-solares-organicas/",
+      "pt": {
+        "title": "A utilização de nanopartículas de prata para turbinar a eficiência de células solares orgânicas",
+        "summary": "A reportagem destaca um estudo sobre nanopartículas de prata em células solares orgânicas, com participação de Gregório Couto Faria, Roberto Mendonça Faria e Paulo Barbeitas Miranda."
+      },
+      "en": {
+        "title": "IFSC reports on silver nanoparticles for organic solar cells",
+        "summary": "The story covers a study of silver nanoparticles in organic solar cells involving Gregório Couto Faria, Roberto Mendonça Faria and Paulo Barbeitas Miranda."
+      }
+    },
+    {
+      "id": "noticia-b9c5891d42ff5c",
+      "date": "2025-09-19",
+      "category": "press",
+      "people": [
+        "Rafael Furlan de Oliveira",
+        "Osvaldo Novais de Oliveira Jr"
+      ],
+      "source": "Portal IFSC",
+      "url": "https://www2.ifsc.usp.br/portal-ifsc/projeto-de-desenvolvimento-de-sensores-portateis-de-agrotoxicos-ganha-financiamento-em-chamada-conjunta-usp-cnpem/",
+      "pt": {
+        "title": "Projeto de desenvolvimento de sensores portáteis de agrotóxicos ganha financiamento em chamada conjunta USP-CNPEM",
+        "summary": "Uma chamada conjunta da USP e do CNPEM selecionou o projeto de Osvaldo Novais de Oliveira Jr. e Rafael Furlan de Oliveira para desenvolver sensores portáteis de agrotóxicos."
+      },
+      "en": {
+        "title": "USP and CNPEM fund a portable pesticide sensor project",
+        "summary": "A joint USP and CNPEM call selected a project led by Osvaldo Novais de Oliveira Jr. and Rafael Furlan de Oliveira to develop portable pesticide sensors."
+      }
+    },
+    {
+      "id": "boletim-2a89731b635077",
+      "date": "2025-09-17",
+      "category": "bulletin",
+      "people": [
+        "Ana Flávia Nogueira"
+      ],
+      "source": "CINE",
+      "url": "https://www.cine.org.br/pb/12233-2/",
+      "pt": {
+        "title": "Boletim do CINE · Edição nº 53 – 15/09/2025",
+        "summary": "Edição do boletim institucional com menções a pesquisadores da rede."
+      },
+      "en": {
+        "title": "CINE newsletter · Issue 53",
+        "summary": "An institutional newsletter issue that mentions network researchers."
+      }
+    },
+    {
       "id": "priscila-jornada-pesquisadoras-2025",
       "date": "2025-09-11",
       "category": "outreach",
@@ -874,6 +2192,207 @@
       "en": {
         "title": "Priscila Aléssio co-organizes the second Jornada de Pesquisadoras in Bauru",
         "summary": "She served on the organizing team for the September 11–12 meeting at Unesp, which featured research by women and fostered scientific collaboration."
+      }
+    },
+    {
+      "id": "noticia-202e91c9f33a92",
+      "date": "2025-09-11",
+      "category": "events",
+      "people": [
+        "Osvaldo Novais de Oliveira Jr"
+      ],
+      "source": "Portal IFSC",
+      "url": "https://www2.ifsc.usp.br/portal-ifsc/usp-inaugura-laboratorios-de-ensino-de-fisica-em-lorena-e-homenageia-colaboradores/",
+      "pt": {
+        "title": "Nos Laboratórios de Ensino de Física na Escola de Engenharia de Lorena (EEL/USP) – USP homenageia colaboradores",
+        "summary": "Osvaldo Novais de Oliveira Jr. participou de uma homenagem a colaboradores dos laboratórios de ensino de física da Escola de Engenharia de Lorena."
+      },
+      "en": {
+        "title": "USP honors contributors to its physics teaching laboratories in Lorena",
+        "summary": "Osvaldo Novais de Oliveira Jr. took part in a tribute to contributors to the Lorena School of Engineering's physics teaching laboratories."
+      }
+    },
+    {
+      "id": "noticia-e91801763becd8",
+      "date": "2025-09-09",
+      "category": "press",
+      "people": [
+        "Osvaldo Novais de Oliveira Jr"
+      ],
+      "source": "Portal IFSC",
+      "url": "https://www2.ifsc.usp.br/portal-ifsc/utilizando-luz-e-ouro-nova-tecnica-pode-eliminar-celulas-de-cancer-de-mama-com-mais-eficiencia/",
+      "pt": {
+        "title": "IFSC divulga estudo laboratorial sobre luz e ouro em células de câncer de mama",
+        "summary": "O IFSC destacou uma investigação sobre o uso de luz e ouro em células de câncer de mama que contou com a participação de Osvaldo Novais de Oliveira Jr."
+      },
+      "en": {
+        "title": "IFSC reports on a study of light and gold in breast cancer cells",
+        "summary": "IFSC covered a study of light and gold in breast cancer cells that involved Osvaldo Novais de Oliveira Jr."
+      }
+    },
+    {
+      "id": "noticia-ad4804fa1e1ae5",
+      "date": "2025-09-09",
+      "category": "press",
+      "people": [
+        "Cristiano Legnani"
+      ],
+      "source": "UFJF",
+      "url": "https://www2.ufjf.br/noticias/2025/09/09/pesquisadores-alcancam-resultados-importantes-com-metodologia-premiada-pela-petrobras/",
+      "pt": {
+        "title": "Metodologia premiada pela Petrobras demonstra resultados importantes",
+        "summary": "A UFJF apresentou avanços de uma metodologia premiada pela Petrobras e citou a colaboração de Cristiano Legnani no Departamento de Física."
+      },
+      "en": {
+        "title": "UFJF reports progress on a methodology recognized by Petrobras",
+        "summary": "UFJF reported progress on a methodology recognized by Petrobras and cited Cristiano Legnani's collaboration through its Department of Physics."
+      }
+    },
+    {
+      "id": "noticia-6edfdf609fa87f",
+      "date": "2025-09-08",
+      "category": "events",
+      "people": [
+        "Karen Wohnrath"
+      ],
+      "source": "UEPG",
+      "url": "https://www.uepg.br/workshop-napi-eo/",
+      "pt": {
+        "title": "UEPG sedia workshop sobre eletrônica orgânica",
+        "summary": "Karen Wohnrath coordenou um workshop sobre eletrônica orgânica na UEPG para discutir trabalhos em andamento e encaminhar as próximas etapas do projeto."
+      },
+      "en": {
+        "title": "UEPG hosts an organic electronics workshop",
+        "summary": "Karen Wohnrath coordinated a UEPG workshop on organic electronics that discussed ongoing work and the project's next steps."
+      }
+    },
+    {
+      "id": "noticia-b713875faf0c34",
+      "date": "2025-09-05",
+      "category": "press",
+      "people": [
+        "Osvaldo Novais de Oliveira Jr"
+      ],
+      "source": "Portal IFSC",
+      "url": "https://www2.ifsc.usp.br/portal-ifsc/com-participacao-do-ifsc-usp-pesquisadores-criam-teste-de-saliva-que-pode-acelerar-diagnostico-da-depressao-e-outras-doencas-mentais/",
+      "pt": {
+        "title": "IFSC divulga estudo sobre teste experimental de saliva",
+        "summary": "O IFSC divulgou uma pesquisa sobre um teste experimental de saliva, com participação de Osvaldo Novais de Oliveira Jr. e Luiz Henrique Capparelli Mattoso."
+      },
+      "en": {
+        "title": "IFSC reports on an experimental saliva test",
+        "summary": "IFSC covered research on an experimental saliva test involving Osvaldo Novais de Oliveira Jr. and Luiz Henrique Capparelli Mattoso."
+      }
+    },
+    {
+      "id": "boletim-9cb42f2510363e",
+      "date": "2025-09-03",
+      "category": "bulletin",
+      "people": [
+        "Luiza Amim Mercante",
+        "Daniel Souza Corrêa"
+      ],
+      "source": "SBPMat",
+      "url": "https://www.sbpmat.org.br/pt/11117-2/",
+      "pt": {
+        "title": "Boletim da SBPMat: 151ª edição",
+        "summary": "Edição do boletim institucional com menções a pesquisadores da rede."
+      },
+      "en": {
+        "title": "SBPMat newsletter · Issue 151",
+        "summary": "An institutional newsletter issue that mentions network researchers."
+      }
+    },
+    {
+      "id": "noticia-b6beb781b0161e",
+      "date": "2025-08-27",
+      "category": "events",
+      "people": [
+        "Ana Flávia Nogueira"
+      ],
+      "source": "CINE",
+      "url": "https://www.cine.org.br/pb/cine-participa-de-debate-na-sao-paulo-climate-week/",
+      "pt": {
+        "title": "CINE participa de debate na São Paulo Climate Week",
+        "summary": "Ana Flávia Nogueira representou o CINE em um debate sobre minerais estratégicos para a transição energética durante a São Paulo Climate Week."
+      },
+      "en": {
+        "title": "CINE joins a panel at São Paulo Climate Week",
+        "summary": "Ana Flávia Nogueira represented CINE in a discussion on strategic minerals for the energy transition."
+      }
+    },
+    {
+      "id": "noticia-ba78220f7e6bbc",
+      "date": "2025-08-22",
+      "category": "press",
+      "people": [
+        "Osvaldo Novais de Oliveira Jr"
+      ],
+      "source": "Portal IFSC",
+      "url": "https://www2.ifsc.usp.br/portal-ifsc/com-a-qualidade-de-aluno-de-pos-doutorado-ia-ja-produz-artigo-cientifico/",
+      "pt": {
+        "title": "IFSC discute o uso de inteligência artificial na escrita científica",
+        "summary": "Osvaldo Novais de Oliveira Jr. comentou ao Portal IFSC o uso de ferramentas de inteligência artificial na produção de artigos científicos."
+      },
+      "en": {
+        "title": "IFSC discusses the use of artificial intelligence in scientific writing",
+        "summary": "Osvaldo Novais de Oliveira Jr. spoke to the IFSC news portal about the use of artificial intelligence tools in preparing scientific articles."
+      }
+    },
+    {
+      "id": "boletim-61f653c408e2e1",
+      "date": "2025-08-22",
+      "category": "bulletin",
+      "people": [
+        "Ana Flávia Nogueira"
+      ],
+      "source": "CINE",
+      "url": "https://www.cine.org.br/pb/12091-2/",
+      "pt": {
+        "title": "Boletim do CINE · Edição nº 52 – 18/08/2025",
+        "summary": "Edição do boletim institucional com menções a pesquisadores da rede."
+      },
+      "en": {
+        "title": "CINE newsletter · Issue 52",
+        "summary": "An institutional newsletter issue that mentions network researchers."
+      }
+    },
+    {
+      "id": "noticia-6ef83d4d5b4847",
+      "date": "2025-08-14",
+      "category": "outreach",
+      "people": [
+        "Osvaldo Novais de Oliveira Jr",
+        "YvoneYvonne Primerano Mascarenhas"
+      ],
+      "source": "Portal IFSC",
+      "url": "https://www2.ifsc.usp.br/portal-ifsc/o-dia-em-que-eu-falei-com-as-bacterias-docente-do-ifsc-usp-lanca-terceiro-livro-dedicado-a-criancas/",
+      "pt": {
+        "title": "“O dia em que eu falei com as bactérias” – Docente do IFSC/USP lança terceiro livro dedicado a crianças",
+        "summary": "O Portal IFSC registrou a participação de Osvaldo Novais de Oliveira Jr. e Yvonne Primerano Mascarenhas no lançamento de um livro infantil de divulgação científica."
+      },
+      "en": {
+        "title": "IFSC professor launches a children's science book",
+        "summary": "The IFSC news portal reported that Osvaldo Novais de Oliveira Jr. and Yvonne Primerano Mascarenhas took part in the launch of a children's science book."
+      }
+    },
+    {
+      "id": "boletim-b9a61a773c422a",
+      "date": "2025-08-01",
+      "category": "bulletin",
+      "people": [
+        "Luiza Amim Mercante",
+        "Daniel Souza Corrêa"
+      ],
+      "source": "SBPMat",
+      "url": "https://www.sbpmat.org.br/pt/edicao-no-150/",
+      "pt": {
+        "title": "Boletim da SBPMat: 150ª edição",
+        "summary": "Edição do boletim institucional com menções a pesquisadores da rede."
+      },
+      "en": {
+        "title": "SBPMat newsletter · Issue 150",
+        "summary": "An institutional newsletter issue that mentions network researchers."
       }
     },
     {
@@ -897,6 +2416,60 @@
       }
     },
     {
+      "id": "boletim-aa74512cb7c585",
+      "date": "2025-07-23",
+      "category": "bulletin",
+      "people": [
+        "Ana Flávia Nogueira"
+      ],
+      "source": "CINE",
+      "url": "https://www.cine.org.br/pb/edicao-no-51-21-07-2025/",
+      "pt": {
+        "title": "Boletim do CINE · Edição nº 51 – 21/07/2025",
+        "summary": "Edição do boletim institucional com menções a pesquisadores da rede."
+      },
+      "en": {
+        "title": "CINE newsletter · Issue 51",
+        "summary": "An institutional newsletter issue that mentions network researchers."
+      }
+    },
+    {
+      "id": "noticia-1347e8587fdb90",
+      "date": "2025-07-20",
+      "category": "press",
+      "people": [
+        "Osvaldo Novais de Oliveira Jr"
+      ],
+      "source": "Portal IFSC",
+      "url": "https://www2.ifsc.usp.br/portal-ifsc/no-ifsc-usp-criado-o-centro-de-nanotecnologia-aplicada-ao-diagnostico-e-terapia-do-cancer-e-doencas-raras/",
+      "pt": {
+        "title": "No IFSC/USP – Criado o “Centro de Nanotecnologia Aplicada ao Diagnóstico e Terapia do Câncer e Doenças Raras”",
+        "summary": "O IFSC anunciou a criação de um centro de nanotecnologia aplicada ao diagnóstico e à terapia. Osvaldo Novais de Oliveira Jr. integra a equipe."
+      },
+      "en": {
+        "title": "IFSC announces a nanotechnology center for diagnosis and therapy",
+        "summary": "IFSC announced a nanotechnology center for diagnosis and therapy. Osvaldo Novais de Oliveira Jr. is part of the team."
+      }
+    },
+    {
+      "id": "noticia-94fe50e46ac54e",
+      "date": "2025-07-19",
+      "category": "press",
+      "people": [
+        "Ana Flávia Nogueira"
+      ],
+      "source": "CINE",
+      "url": "https://www.cine.org.br/pb/abordagem-inedita-de-pesquisadores-do-cine-melhora-a-estabilidade-de-celulas-solares-de-perovskita/",
+      "pt": {
+        "title": "Abordagem inédita do CINE melhora a estabilidade de células solares de perovskita",
+        "summary": "O CINE apresentou um trabalho, com coautoria de Ana Flávia Nogueira, sobre estratégias para melhorar a estabilidade de células solares de perovskita."
+      },
+      "en": {
+        "title": "CINE reports a strategy for more stable perovskite solar cells",
+        "summary": "CINE highlighted a study co-authored by Ana Flávia Nogueira on strategies to improve the stability of perovskite solar cells."
+      }
+    },
+    {
       "id": "ana-nogueira-ct-energ",
       "date": "2025-07-18",
       "category": "press",
@@ -912,6 +2485,61 @@
       "en": {
         "title": "Ana Flávia Nogueira joins the Energy Sector Fund management committee",
         "summary": "The Unicamp researcher was appointed to a two-year term on CT-Energ, the committee that sets the fund’s annual investment plans under Brazil’s science ministry."
+      }
+    },
+    {
+      "id": "noticia-1076159499b49f",
+      "date": "2025-07-16",
+      "category": "events",
+      "people": [
+        "Ana Flávia Nogueira"
+      ],
+      "source": "CINE",
+      "url": "https://www.cine.org.br/pb/cine-participa-de-cupula-internacional-sobre-o-futuro-da-energia/",
+      "pt": {
+        "title": "CINE participa de cúpula internacional sobre o futuro da energia",
+        "summary": "Ana Flávia Nogueira e Hudson Zanin representaram o CINE em uma cúpula internacional sobre o futuro da energia."
+      },
+      "en": {
+        "title": "CINE takes part in an international summit on the future of energy",
+        "summary": "Ana Flávia Nogueira and Hudson Zanin represented CINE at an international energy summit."
+      }
+    },
+    {
+      "id": "noticia-b28d9cb8e9c8ff",
+      "date": "2025-07-11",
+      "category": "events",
+      "people": [
+        "Ana Flávia Nogueira"
+      ],
+      "source": "CINE",
+      "url": "https://www.cine.org.br/pb/workshop-cine-cubo-itau-aborda-energia-nuclear-e-materias-primas-para-a-transicao-energetica/",
+      "pt": {
+        "title": "Workshop CINE – Cubo Itaú aborda energia nuclear e matérias-primas para a transição energética",
+        "summary": "O encontro da Trilha de Transição Energética discutiu energia nuclear e matérias-primas. Ana Flávia Nogueira comentou os desafios de mercado."
+      },
+      "en": {
+        "title": "CINE and Cubo Itaú workshop discusses nuclear energy and raw materials",
+        "summary": "The energy transition workshop discussed nuclear energy and raw materials. Ana Flávia Nogueira commented on market challenges."
+      }
+    },
+    {
+      "id": "boletim-335aec9d863fcf",
+      "date": "2025-07-09",
+      "category": "bulletin",
+      "people": [
+        "Luiza Amim Mercante",
+        "Daniel Souza Corrêa"
+      ],
+      "source": "SBPMat",
+      "url": "https://www.sbpmat.org.br/pt/boletim-da-sbpmat-149a-edicao/",
+      "pt": {
+        "title": "Boletim da SBPMat: 149ª edição",
+        "summary": "Edição do boletim institucional com menções a pesquisadores da rede."
+      },
+      "en": {
+        "title": "SBPMat newsletter · Issue 149",
+        "summary": "An institutional newsletter issue that mentions network researchers."
       }
     },
     {
@@ -933,6 +2561,43 @@
       }
     },
     {
+      "id": "boletim-58585232198517",
+      "date": "2025-06-18",
+      "category": "bulletin",
+      "people": [
+        "Ana Flávia Nogueira"
+      ],
+      "source": "CINE",
+      "url": "https://www.cine.org.br/pb/11818-2/",
+      "pt": {
+        "title": "Boletim do CINE · Edição nº 50 – 16/06/2025",
+        "summary": "Edição do boletim institucional com menções a pesquisadores da rede."
+      },
+      "en": {
+        "title": "CINE newsletter · Issue 50",
+        "summary": "An institutional newsletter issue that mentions network researchers."
+      }
+    },
+    {
+      "id": "noticia-e4eec7e45d00e6",
+      "date": "2025-06-17",
+      "category": "press",
+      "people": [
+        "Pedro Henrique Benites Aoki",
+        "Osvaldo Novais de Oliveira Jr"
+      ],
+      "source": "Portal IFSC",
+      "url": "https://www2.ifsc.usp.br/portal-ifsc/com-participacao-do-ifsc-usp-e-fcl-unesp-planta-da-medicina-tradicional-chinesa-mostra-potencial-para-proteger-as-celulas-contra-virus-respiratorios/",
+      "pt": {
+        "title": "IFSC e Unesp estudam proteção celular em resposta a vírus respiratórios",
+        "summary": "O IFSC destacou a participação de Pedro Henrique Benites Aoki e Osvaldo Novais de Oliveira Jr. em um estudo laboratorial sobre proteção celular diante de vírus respiratórios."
+      },
+      "en": {
+        "title": "IFSC and Unesp researchers study cellular protection against respiratory viruses",
+        "summary": "IFSC reported that Pedro Henrique Benites Aoki and Osvaldo Novais de Oliveira Jr. took part in a laboratory study on cellular protection against respiratory viruses."
+      }
+    },
+    {
       "id": "cine-missao-hidrogenio-paises-baixos",
       "date": "2025-06-13",
       "category": "events",
@@ -951,6 +2616,24 @@
       }
     },
     {
+      "id": "noticia-39e648b100bc13",
+      "date": "2025-06-09",
+      "category": "press",
+      "people": [
+        "Ana Flávia Nogueira"
+      ],
+      "source": "CINE",
+      "url": "https://www.cine.org.br/pb/membros-do-cine-estao-entre-os-melhores-cientistas-do-brasil-nas-suas-areas/",
+      "pt": {
+        "title": "Membros do CINE estão entre os melhores cientistas do Brasil nas suas áreas",
+        "summary": "O CINE destacou a presença de Ana Flávia Nogueira em um ranking de pesquisadores brasileiros na sua área."
+      },
+      "en": {
+        "title": "CINE researchers featured in a ranking of Brazilian scientists",
+        "summary": "CINE highlighted Ana Flávia Nogueira's inclusion in a ranking of Brazilian researchers in her field."
+      }
+    },
+    {
       "id": "leonardo-furini-lamaf-ufsc",
       "date": "2025-06-06",
       "category": "press",
@@ -966,6 +2649,43 @@
       "en": {
         "title": "Leonardo Furini collaborates with UFSC’s soil analysis laboratory",
         "summary": "NSC Total reported the researcher’s involvement with UFSC’s Multiuser Agrophotonics Laboratory, which uses spectroscopy to analyze soils, plants and other materials."
+      }
+    },
+    {
+      "id": "noticia-1a0b8fe5ba51b5",
+      "date": "2025-06-06",
+      "category": "events",
+      "people": [
+        "Ana Flávia Nogueira"
+      ],
+      "source": "CINE",
+      "url": "https://www.cine.org.br/pb/cine-e-cubo-itau-realizam-primeiro-workshop-da-trilha-de-transicao-energetica/",
+      "pt": {
+        "title": "CINE e Cubo Itaú realizam primeiro workshop da Trilha de Transição Energética",
+        "summary": "O primeiro encontro da Trilha de Transição Energética reuniu CINE e Cubo Itaú para discutir desafios de mercado. Ana Flávia Nogueira participou da programação."
+      },
+      "en": {
+        "title": "CINE and Cubo Itaú hold their first energy transition workshop",
+        "summary": "The first workshop brought CINE and Cubo Itaú together to discuss market challenges. Ana Flávia Nogueira took part."
+      }
+    },
+    {
+      "id": "boletim-25fcd6aca9943c",
+      "date": "2025-06-04",
+      "category": "bulletin",
+      "people": [
+        "Luiza Amim Mercante",
+        "Daniel Souza Corrêa"
+      ],
+      "source": "SBPMat",
+      "url": "https://www.sbpmat.org.br/pt/boletim-da-sbpmat-148a-edicao/",
+      "pt": {
+        "title": "Boletim da SBPMat: 148ª edição",
+        "summary": "Edição do boletim institucional com menções a pesquisadores da rede."
+      },
+      "en": {
+        "title": "SBPMat newsletter · Issue 148",
+        "summary": "An institutional newsletter issue that mentions network researchers."
       }
     },
     {
@@ -1020,6 +2740,134 @@
       "en": {
         "title": "Paulo Miranda speaks to incoming IFSC students about theory and experiments in physics",
         "summary": "As part of the IFSC Academic Orientation program, the researcher showed students who enrolled in 2025 how theoretical models and experiments inform each other."
+      }
+    },
+    {
+      "id": "boletim-d5c9ce36bbd567",
+      "date": "2025-05-21",
+      "category": "bulletin",
+      "people": [
+        "Ana Flávia Nogueira"
+      ],
+      "source": "CINE",
+      "url": "https://www.cine.org.br/pb/edicao-no-49-19-05-2025/",
+      "pt": {
+        "title": "Boletim do CINE · Edição nº 49 – 19/05/2025",
+        "summary": "Edição do boletim institucional com menções a pesquisadores da rede."
+      },
+      "en": {
+        "title": "CINE newsletter · Issue 49",
+        "summary": "An institutional newsletter issue that mentions network researchers."
+      }
+    },
+    {
+      "id": "noticia-2b9ce551624d78",
+      "date": "2025-05-16",
+      "category": "press",
+      "people": [
+        "Frank nelson crespilho",
+        "Osvaldo Novais de Oliveira Jr"
+      ],
+      "source": "Portal IFSC",
+      "url": "https://www2.ifsc.usp.br/portal-ifsc/biossensor-para-diagnostico-da-covid-19-tecnologia-sustentavel-para-democratizar-diagnosticos-moleculares-no-mundo/",
+      "pt": {
+        "title": "Pesquisadores da USP desenvolvem biossensor de baixo custo para diagnóstico da COVID-19",
+        "summary": "Frank Crespilho e Osvaldo Novais de Oliveira Jr. participaram do desenvolvimento de um biossensor portátil de baixo custo para o diagnóstico da COVID-19."
+      },
+      "en": {
+        "title": "USP researchers develop a low-cost COVID-19 biosensor",
+        "summary": "Frank Crespilho and Osvaldo Novais de Oliveira Jr. took part in developing a low-cost portable biosensor for COVID-19 diagnosis."
+      }
+    },
+    {
+      "id": "noticia-609c0afeae0ed4",
+      "date": "2025-05-16",
+      "category": "press",
+      "people": [
+        "Ana Flávia Nogueira"
+      ],
+      "source": "CINE",
+      "url": "https://www.cine.org.br/pb/colecao-de-artigos-sobre-transicao-energetica-tem-ampla-participacao-do-cine/",
+      "pt": {
+        "title": "Coleção de artigos sobre transição energética tem ampla participação do CINE",
+        "summary": "Ana Flávia Nogueira foi uma das editoras da coleção temática sobre transição energética publicada pela Royal Society of Chemistry."
+      },
+      "en": {
+        "title": "CINE researchers edit a collection on the energy transition",
+        "summary": "Ana Flávia Nogueira was one of the editors of the Royal Society of Chemistry's collection on the energy transition."
+      }
+    },
+    {
+      "id": "noticia-7ce490b1812b8c",
+      "date": "2025-05-16",
+      "category": "events",
+      "people": [
+        "Ana Flávia Nogueira"
+      ],
+      "source": "CINE",
+      "url": "https://www.cine.org.br/pb/diretora-do-cine-organiza-evento-internacional-de-desenvolvimento-sustentavel/",
+      "pt": {
+        "title": "Diretora do CINE organiza evento internacional de desenvolvimento sustentável",
+        "summary": "Ana Flávia Nogueira integrou a organização da conferência Materials for Sustainable Development."
+      },
+      "en": {
+        "title": "Ana Flávia Nogueira helps organize a sustainable development conference",
+        "summary": "Ana Flávia Nogueira helped organize the Materials for Sustainable Development Conference."
+      }
+    },
+    {
+      "id": "noticia-a9e77ea3876fbe",
+      "date": "2025-05-16",
+      "category": "events",
+      "people": [
+        "Liliana Yolanda Ancalla Dávila"
+      ],
+      "source": "UFNT – Notícias",
+      "url": "https://ufnt.edu.br/2025/05/16/sao-empossados-os-novos-coordenadores-e-coordenadoras-dos-cursos-de-graduacao-da-ufnt/",
+      "pt": {
+        "title": "São empossados os novos coordenadores e coordenadoras dos cursos de graduação da UFNT",
+        "summary": "A UFNT registrou Liliana Yolanda Ancalla Dávila como coordenadora na gestão anterior, ao anunciar a posse das novas coordenações de graduação."
+      },
+      "en": {
+        "title": "UFNT announces its new undergraduate program coordinators",
+        "summary": "In reporting the inauguration of its new program coordinators, UFNT identified Liliana Yolanda Ancalla Dávila as a coordinator in the previous term."
+      }
+    },
+    {
+      "id": "boletim-668e2ca59a19dd",
+      "date": "2025-05-07",
+      "category": "bulletin",
+      "people": [
+        "Luiza Amim Mercante",
+        "Daniel Souza Corrêa"
+      ],
+      "source": "SBPMat",
+      "url": "https://www.sbpmat.org.br/pt/boletim-da-sbpmat-147a-edicao/",
+      "pt": {
+        "title": "Boletim da SBPMat: 147ª edição",
+        "summary": "Edição do boletim institucional com menções a pesquisadores da rede."
+      },
+      "en": {
+        "title": "SBPMat newsletter · Issue 147",
+        "summary": "An institutional newsletter issue that mentions network researchers."
+      }
+    },
+    {
+      "id": "noticia-f0630f8eda6ead",
+      "date": "2025-05-05",
+      "category": "outreach",
+      "people": [
+        "Osvaldo Novais de Oliveira Jr"
+      ],
+      "source": "Portal IFSC",
+      "url": "https://www2.ifsc.usp.br/portal-ifsc/ifsc-usp-inicia-direcionamento-academico-e-homenageia-prof-dr-luiz-nunes-de-oliveira/",
+      "pt": {
+        "title": "IFSC/USP inicia “Direcionamento Acadêmico-2025” e homenageia Prof. Dr. Luiz Nunes de Oliveira",
+        "summary": "Na abertura da programação para ingressantes, Osvaldo Novais de Oliveira Jr. participou da homenagem do IFSC ao professor Luiz Nunes de Oliveira."
+      },
+      "en": {
+        "title": "IFSC welcomes incoming students and honors Luiz Nunes de Oliveira",
+        "summary": "Osvaldo Novais de Oliveira Jr. took part in IFSC's tribute to Luiz Nunes de Oliveira during the opening of its student orientation program."
       }
     }
   ]

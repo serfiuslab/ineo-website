@@ -183,4 +183,4 @@ The standalone international coauthorship map and its link under the Observatory
 
 ## Public Network News (December 2026)
 
-Filipe approved publishing the reviewed researcher activity catalogue on `noticias.html`, accessible from both main menus. Coverage starts May 1, 2025 and includes awards, outreach, events and press coverage. The page filters by researcher, hub, year, date range and activity type, and exports the filtered reviewed records as CSV. The beta collector and its review queue operate locally.
+Filipe approved publishing the reviewed researcher activity catalogue on `noticias.html`, accessible from both main menus. Coverage starts May 1, 2025 and includes awards, outreach, events and press coverage. The page filters by researcher, hub, year, date range and activity type, and exports the filtered reviewed records as CSV. The public catalogue also includes institutional newsletter issues that mention INEO researchers. The beta collector and its review queue operate locally.

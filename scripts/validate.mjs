@@ -80,7 +80,7 @@ assert.equal(new Set(news.items.map(item => item.url)).size, news.items.length, 
 for (const item of news.items) {
   assert.ok(item.id && /^\d{4}-\d{2}-\d{2}$/.test(item.date) && item.date >= news.periodStart, `Invalid news date for ${item.id}`);
   assert.ok(item.source && new URL(item.url).protocol === 'https:', `Invalid news source for ${item.id}`);
-  assert.ok(['awards', 'outreach', 'events', 'press'].includes(item.category), `Invalid news category for ${item.id}`);
+  assert.ok(['awards', 'outreach', 'events', 'press', 'bulletin'].includes(item.category), `Invalid news category for ${item.id}`);
   assert.ok(item.people.length && item.people.every(name => rosterNames.has(name)), `Unknown news researcher for ${item.id}`);
   assert.ok(item.pt?.title && item.pt?.summary && item.en?.title && item.en?.summary, `Missing bilingual news copy for ${item.id}`);
 }

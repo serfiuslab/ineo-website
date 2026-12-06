@@ -8,13 +8,13 @@ const fields = ['q', 'hub', 'year', 'category', 'from', 'to'];
 const labels = {
   pt: {
     all: 'Todos', awards: 'Premiações e homenagens', outreach: 'Extensão e divulgação',
-    events: 'Eventos', press: 'Reportagens', empty: 'Nenhuma notícia encontrada para esses filtros.',
+    events: 'Eventos', press: 'Reportagens', bulletin: 'Boletins institucionais', empty: 'Nenhuma notícia encontrada para esses filtros.',
     singular: 'notícia encontrada', plural: 'notícias encontradas', loading: 'Carregando notícias…',
     error: 'Não foi possível carregar a seleção de notícias.', source: 'Ler na fonte'
   },
   en: {
     all: 'All', awards: 'Awards and honors', outreach: 'Outreach', events: 'Events',
-    press: 'Press coverage', empty: 'No news matches these filters.',
+    press: 'Press coverage', bulletin: 'Institutional newsletters', empty: 'No news matches these filters.',
     singular: 'story found', plural: 'stories found', loading: 'Loading news…',
     error: 'The news selection could not be loaded.', source: 'Read at source'
   }
@@ -22,6 +22,7 @@ const labels = {
 const query = new URLSearchParams(location.search);
 const aliases = new Map([
   ['Frank nelson crespilho', 'Frank Nelson Crespilho'],
+  ['Paulo Miranda', 'Paulo Barbeitas Miranda'],
   ['YvoneYvonne Primerano Mascarenhas', 'Yvonne Primerano Mascarenhas']
 ]);
 let selected = [];
@@ -87,7 +88,7 @@ function render() {
     : copy().empty;
   exportButton.disabled = !selected.length;
   const params = new URLSearchParams(Object.entries(filters).filter(([, value]) => value));
-  history.replaceState(null, '', location.pathname + (params.size ? '?' + params : ''));
+  history.replaceState(null, '', location.pathname + (params.size ? '?' + params : '') + location.hash);
 }
 async function read(path) {
   const response = await fetch(path);
