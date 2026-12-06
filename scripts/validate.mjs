@@ -2,9 +2,10 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
 import vm from 'node:vm';
+import { degreeLevels, filterTheses, isEligibleDefense, researcherRoles, thesesCsv } from '../teses.js';
 
 const root = path.resolve(import.meta.dirname, '..');
-const htmlFiles = ['index.html', 'pesquisa.html', 'publicacoes.html', 'observatorio.html', 'ineo-global.html', 'faq.html', 'noticias.html', 'historia.html', 'galeria.html', 'galeria-2023.html', 'galeria-2024.html', 'galeria-2026.html', 'encontro.html', 'laboratorio.html'];
+const htmlFiles = ['index.html', 'pesquisa.html', 'publicacoes.html', 'teses.html', 'observatorio.html', 'ineo-global.html', 'faq.html', 'noticias.html', 'historia.html', 'galeria.html', 'galeria-2023.html', 'galeria-2024.html', 'galeria-2026.html', 'encontro.html', 'laboratorio.html'];
 const htmlSources = Object.fromEntries(htmlFiles.map(file => [file, fs.readFileSync(path.join(root, file), 'utf8')]));
 const html = htmlSources['index.html'];
 const researchHtml = htmlSources['pesquisa.html'];
@@ -261,4 +262,54 @@ for (const item of publications.publications) {
   assert.ok(Number.isInteger(item.year), 'Every publication needs an integer year');
 }
 
-console.log(`INEO validation passed: ${htmlFiles.length} pages, ${pt.length} bilingual strings, ${ids.size} homepage IDs, ${galleryPhotos.length} gallery photographs, ${network.researchers.length} network members in ${hubIds.length} hubs, ${researchers.researchers.length} OpenAlex ORCID profiles and ${researchers.pendingOrcids.length} pending, ${publications.publications.length} curated records.`);
+assert.ok(publicationsHtml.includes('href="teses.html"'), 'Theses page must be reachable from Publications');
+const theses = JSON.parse(fs.readFileSync(path.join(root, 'content/theses.json'), 'utf8')).records;
+const thesisUrls = new Set();
+const thesisIdentities = new Set();
+for (const record of theses) {
+  assert.ok(isEligibleDefense(record.defenseDate), `Invalid or out-of-period defense: ${record.title}`);
+  assert.ok([record.title, record.author, record.institution].every(value => typeof value === 'string' && value.trim()));
+  assert.ok(record.program === undefined || (typeof record.program === 'string' && record.program.trim()));
+  assert.ok(degreeLevels.includes(record.level), `Unknown degree level: ${record.title}`);
+  const url = new URL(record.url);
+  const canonicalUrl = url.origin + url.pathname.replace(/\/$/u, '');
+  assert.equal(url.protocol, 'https:');
+  assert.ok(!thesisUrls.has(canonicalUrl), `Duplicate thesis URL: ${record.url}`);
+  thesisUrls.add(canonicalUrl);
+  const identity = [record.title, record.author].join('|').normalize('NFKC').toLocaleLowerCase('pt-BR');
+  assert.ok(!thesisIdentities.has(identity), `Duplicate thesis: ${record.title}`);
+  thesisIdentities.add(identity);
+  assert.ok(Array.isArray(record.links) && record.links.length, `Missing network links: ${record.title}`);
+  const links = new Set();
+  for (const link of record.links) {
+    assert.ok(rosterNames.has(link.name) && researcherRoles.includes(link.role), `Unrecognized network link: ${link.name} (${link.role})`);
+    assert.ok(link.displayName === undefined || (typeof link.displayName === 'string' && link.displayName.trim()));
+    const key = `${link.name}|${link.role}`;
+    assert.ok(!links.has(key), `Duplicate researcher role: ${key}`);
+    links.add(key);
+  }
+}
+assert.deepEqual(filterTheses(theses), theses, 'Theses must be sorted by defense date, newest first');
+
+const thesisSample = {
+  title: 'Título com acento e "aspas"', author: 'Érica', level: 'masters', institution: 'Instituição',
+  links: [{ name: 'Pesquisador A', role: 'advisor' }, { name: 'Pesquisador B', role: 'coadvisor' }],
+  url: 'https://example.org/thesis',
+};
+const thesisBoundary = [
+  { ...thesisSample, defenseDate: '2025-04-30' },
+  { ...thesisSample, defenseDate: '2025-05-01' },
+  { ...thesisSample, defenseDate: '2025-05-02', level: 'doctorate' },
+  { ...thesisSample, defenseDate: '2025-06-31' },
+];
+assert.deepEqual(filterTheses(thesisBoundary), [thesisBoundary[2], thesisBoundary[1]], 'The cutoff is inclusive and requires a valid defense date');
+const cutoffResults = filterTheses(thesisBoundary, { search: 'erica', level: 'masters', researcher: 'Pesquisador B' });
+assert.deepEqual(cutoffResults, [thesisBoundary[1]]);
+const filteredThesisCsv = thesesCsv(cutoffResults);
+assert.ok(filteredThesisCsv.startsWith('\uFEFF'));
+assert.equal(filteredThesisCsv.split('\r\n').length, 3);
+assert.ok(filteredThesisCsv.includes('"Título com acento e ""aspas"""') && filteredThesisCsv.includes('"2025-05-01"'));
+assert.ok(filteredThesisCsv.includes('Pesquisador A (Orientação) | Pesquisador B (Coorientação)'));
+assert.ok(filteredThesisCsv.includes(thesisSample.url));
+
+console.log(`INEO validation passed: ${htmlFiles.length} pages, ${pt.length} bilingual strings, ${ids.size} homepage IDs, ${galleryPhotos.length} gallery photographs, ${network.researchers.length} network members in ${hubIds.length} hubs, ${researchers.researchers.length} OpenAlex ORCID profiles and ${researchers.pendingOrcids.length} pending, ${publications.publications.length} curated publications and ${theses.length} verified theses and dissertations.`);

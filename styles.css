@@ -586,3 +586,16 @@ p { line-height: 1.75; }
 
 .global-feature { background:#eef8f5; border-inline-start-color:#167866; }
 .global-feature .button { color:#fff; }
+
+.theses-section-nav { display: flex; flex-wrap: wrap; gap: 8px; color: var(--muted); font-size: 14px; margin-bottom: 24px; }
+.theses-section-nav a { color: var(--blue); text-decoration: underline; text-underline-offset: 3px; }
+.theses-note { margin: 0; }
+#theses-export:disabled { opacity: .55; cursor: default; }
+.thesis-record h2 { font-size: 19px; line-height: 1.4; margin-bottom: 10px; overflow-wrap: anywhere; }
+.thesis-record dl { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px 22px; margin: 0 0 13px; font-size: 14px; }
+.thesis-record dt { color: var(--muted); font-size: 12px; font-weight: 700; }
+.thesis-record dd { margin: 0; overflow-wrap: anywhere; }
+.thesis-record ul { margin: 0; padding-left: 18px; }
+@media (max-width: 560px) {
+  .thesis-record dl { grid-template-columns: 1fr; }
+}

@@ -14,7 +14,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="styles.css?v=20261204-ineo-global-publico" />
-    <script src="app.js?v=20261204-noticias-oficial" defer></script>
+    <script src="app.js?v=20261206-teses-oficial" defer></script>
   </head>
   <body data-page="publications">
     <a class="skip-link" href="#main" data-i18n="skip">Pular para o conteúdo</a>
@@ -73,6 +73,13 @@
           </div>
           <a class="button button-primary" href="ineo-global.html" data-i18n="openGlobal">Explorar o INEO Global</a>
         </section>
+        <nav class="observatory-feature" aria-label="Navegação de Publicações" data-i18n-aria="thesesNavigation">
+          <div>
+            <h2 data-i18n="thesesTitle">Teses e dissertações</h2>
+            <p data-i18n="thesesFeature">Consulte os trabalhos de mestrado e doutorado defendidos desde 1º de maio de 2025 com vínculo a pesquisadores da rede.</p>
+          </div>
+          <a class="button button-primary" href="teses.html" data-i18n="thesesOpen">Ver teses e dissertações</a>
+        </nav>
         <div class="publication-trend" aria-labelledby="trend-heading">
           <div class="trend-heading"><div><p class="section-kicker" data-i18n="trendKicker">2000 ATÉ HOJE · OPENALEX</p><h3 id="trend-heading" data-i18n="trendTitle">A trajetória da produção científica</h3><p data-i18n="trendLead">Explore os artigos e revisões dos pesquisadores consultados, ano a ano. Os marcos históricos mostram as fases do IMMP e do INEO.</p></div><div class="trend-actions"><div class="trend-view" role="group" aria-label="Visualização do gráfico" data-i18n-aria="trendViewLabel"><button type="button" data-trend-mode="annual" class="is-selected" aria-pressed="true" data-i18n="trendAnnual">Por ano</button><button type="button" data-trend-mode="cumulative" aria-pressed="false" data-i18n="trendCumulative">Acumulado</button></div><button type="button" class="trend-replay" id="trend-replay" data-i18n="trendReplay">Reproduzir evolução</button></div></div>
           <div class="trend-highlights" aria-live="polite"><div class="trend-highlight"><span data-i18n="trendYearLabel">Ano selecionado</span><strong id="trend-focus-year">...</strong></div><div class="trend-highlight"><span data-i18n="trendAnnualLabel">Publicações no ano</span><strong id="trend-focus-annual">...</strong></div><div class="trend-highlight"><span data-i18n="trendSumLabel">Acumulado até o ano</span><strong id="trend-focus-total">...</strong></div></div>

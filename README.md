@@ -167,3 +167,7 @@ The module matches roster authors by ORCID or OpenAlex Author ID, and counts a f
 ## Network news
 
 The bilingual `noticias.html` page lists reviewed public-source coverage of researcher activities from May 1, 2025 onward. To add a story, confirm its date, the researchers' roles and the source, then update `content/news.json` with Portuguese and English titles and summaries. Use the exact roster names from `content/network.json` to link a story to its hubs and institutions. Numbered newsletters that mention INEO researchers are available under Institutional newsletters. The page exports reviewed records matching the active filters as CSV. Run `node scripts/validate.mjs` to check the catalogue before publishing.
+
+## Theses and dissertations
+
+Use `content/theses.json` to add a work to `teses.html`. Verify the exact defense date and each credited INEO role in the official repository or defense record. Use `defenseDate` in ISO format starting with `2025-05-01` (inclusive), `level` as `masters` or `doctorate`, and include `title`, `author`, `institution`, `program` when confirmed, and the official `url`. Store each work once and list all documented links in `links` using the exact directory `name` and the corresponding `role` (`author`, `advisor` or `coadvisor`). An optional `displayName` may reproduce a confirmed name variant from the official source. Preserve newest-first order and run `node scripts/validate.mjs`. The CSV uses the full filtered result set.

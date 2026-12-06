@@ -1,0 +1,428 @@
+{
+  "records": [
+    {
+      "title": "Detecção da lactose utilizando língua eletrônica",
+      "author": "Leandro de Oliveira",
+      "level": "masters",
+      "defenseDate": "2026-08-17",
+      "institution": "Universidade de São Paulo (USP)",
+      "program": "Ciência e Engenharia de Materiais",
+      "links": [
+        {
+          "name": "Osvaldo Novais de Oliveira Jr",
+          "role": "advisor"
+        }
+      ],
+      "url": "https://teses.usp.br/teses/disponiveis/18/18158/tde-01122026-163918/pt-br.html"
+    },
+    {
+      "title": "Caracterização e avaliação do enriquecimento da casca da pitaia (Hylocereus polyrhizus) com íons amônio na liberação de nutrientes",
+      "author": "Ana Beatriz Ribeiro Nobre",
+      "level": "masters",
+      "defenseDate": "2026-07-30",
+      "institution": "Universidade Estadual Paulista (Unesp)",
+      "program": "Ciência dos Materiais",
+      "links": [
+        {
+          "name": "Cibely da Silva Martin Sonvesso",
+          "role": "advisor"
+        }
+      ],
+      "url": "https://repositorio.unesp.br/entities/publication/375d11bc-f789-42f0-83b6-3a81695bac7b"
+    },
+    {
+      "title": "Efeitos da incorporação de ftalocianina tetrasulfonada de níquel em filmes automontados de borracha natural para aplicação como sensores eletroquímicos",
+      "author": "Azeneth de los Angeles Borja Brochero",
+      "level": "masters",
+      "defenseDate": "2026-07-30",
+      "institution": "Universidade Estadual Paulista (Unesp)",
+      "program": "Ciência dos Materiais",
+      "links": [
+        {
+          "name": "Cibely da Silva Martin Sonvesso",
+          "role": "advisor"
+        }
+      ],
+      "url": "https://repositorio.unesp.br/entities/publication/ce3a7230-d421-4aaf-9eb8-721be6fb68d9"
+    },
+    {
+      "title": "Síntese de nanomateriais para detecção de poluentes orgânicos persistentes através da espectroscopia de espalhamento Raman amplificado em superfície",
+      "author": "Caroline de Marcelo Prata Nascimento",
+      "level": "masters",
+      "defenseDate": "2026-06-26",
+      "institution": "Universidade Estadual Paulista (Unesp)",
+      "program": "Ciência e Tecnologia de Materiais",
+      "links": [
+        {
+          "name": "Wallance Moreira Pazin",
+          "role": "advisor"
+        }
+      ],
+      "url": "https://repositorio.unesp.br/entities/publication/a9c8eeca-34e4-4bc1-af0d-69fc3f20a514"
+    },
+    {
+      "title": "Preparação, nanoestruturação e caracterização de filmes finos de derivados de perileno em substratos de papel",
+      "author": "Vitória Barossi",
+      "level": "masters",
+      "defenseDate": "2026-05-15",
+      "institution": "Universidade Estadual Paulista (Unesp)",
+      "program": "Ciência e Tecnologia de Materiais",
+      "links": [
+        {
+          "name": "Priscila Alessio Constantino",
+          "role": "advisor"
+        }
+      ],
+      "url": "https://repositorio.unesp.br/entities/publication/ddd655cc-7fea-42b7-a7b0-57150a6c1f09"
+    },
+    {
+      "title": "Efeitos de interdifusão atômica em heteroestruturas nanomagnéticas",
+      "author": "Juan German Cornelio Palma",
+      "level": "masters",
+      "defenseDate": "2026-04-24",
+      "institution": "Universidade de São Paulo (USP)",
+      "program": "Física",
+      "links": [
+        {
+          "name": "Helena Maria Petrilli",
+          "role": "advisor"
+        }
+      ],
+      "url": "https://teses.usp.br/teses/disponiveis/43/43134/tde-15052026-140957/pt-br.html"
+    },
+    {
+      "title": "Engenharia de microambientes catalíticos em sistemas bioeletroquímicos para oxidação seletiva da água e redução eletrocatalítica de CO₂",
+      "author": "Jessica Crivelaro Pacheco",
+      "level": "doctorate",
+      "defenseDate": "2026-04-15",
+      "institution": "Universidade de São Paulo (USP)",
+      "program": "Química",
+      "links": [
+        {
+          "name": "Frank nelson crespilho",
+          "role": "advisor",
+          "displayName": "Frank Nelson Crespilho"
+        }
+      ],
+      "url": "https://teses.usp.br/teses/disponiveis/75/75136/tde-17062026-164907/pt-br.html"
+    },
+    {
+      "title": "Aprendizado de representações de textura com redes neurais randomizadas para análise de imagens de biossensores",
+      "author": "Ricardo Trivizan Fares",
+      "level": "masters",
+      "defenseDate": "2026-04-10",
+      "institution": "Universidade Estadual Paulista (Unesp)",
+      "program": "Ciência da Computação",
+      "links": [
+        {
+          "name": "Lucas Correia Ribas",
+          "role": "advisor"
+        }
+      ],
+      "url": "https://repositorio.unesp.br/entities/publication/62e03d34-e935-41ee-a56b-1ac6d9b8a50d"
+    },
+    {
+      "title": "Detecção de pesticidas e efeitos de suas misturas sobre sistemas miméticos da membrana celular",
+      "author": "Luis Fernando do Carmo Morato",
+      "level": "doctorate",
+      "defenseDate": "2026-03-27",
+      "institution": "Universidade Estadual Paulista (Unesp)",
+      "program": "Ciência e Tecnologia de Materiais",
+      "links": [
+        {
+          "name": "Carlos JosÉ Leopoldo Constantino",
+          "role": "advisor",
+          "displayName": "Carlos José Leopoldo Constantino"
+        },
+        {
+          "name": "Wallance Moreira Pazin",
+          "role": "coadvisor"
+        }
+      ],
+      "url": "https://repositorio.unesp.br/entities/publication/b02039f9-1f1a-4253-8d64-11a7b0d3a6fd"
+    },
+    {
+      "title": "Estratégias de otimização de regras do LLNA para problemas de classificação de redes",
+      "author": "Lucas Caldeira de Oliveira",
+      "level": "masters",
+      "defenseDate": "2026-03-19",
+      "institution": "Universidade de São Paulo (USP)",
+      "program": "Ciências de Computação e Matemática Computacional",
+      "links": [
+        {
+          "name": "Odemir Martinez Bruno",
+          "role": "advisor"
+        }
+      ],
+      "url": "https://teses.usp.br/teses/disponiveis/55/55134/tde-28072026-135958/pt-br.html"
+    },
+    {
+      "title": "Estudos eletroquímicos em filmes de polianilina",
+      "author": "Rômulo Ribas de Campos",
+      "level": "masters",
+      "defenseDate": "2026-02-27",
+      "institution": "Universidade Tecnológica Federal do Paraná (UTFPR)",
+      "program": "Química",
+      "links": [
+        {
+          "name": "Paula Cristina Rodrigues",
+          "role": "advisor"
+        }
+      ],
+      "url": "https://repositorio.utfpr.edu.br/items/b871b262-200f-4142-acd5-9008baf48e73"
+    },
+    {
+      "title": "Influência da arquitetura porosa e da cinética interfacial no desempenho de eletrodos de carbono: das baterias de fluxo redox aos dispositivos em estado gel",
+      "author": "Luana Cristina Italiano Faria",
+      "level": "doctorate",
+      "defenseDate": "2026-02-25",
+      "institution": "Universidade de São Paulo (USP)",
+      "program": "Química",
+      "links": [
+        {
+          "name": "Frank nelson crespilho",
+          "role": "advisor",
+          "displayName": "Frank Nelson Crespilho"
+        }
+      ],
+      "url": "https://teses.usp.br/teses/disponiveis/75/75136/tde-29042026-150317/pt-br.html"
+    },
+    {
+      "title": "Caracterização fotofísica dos derivados de Carbazol e Tetrazina para sensoriamento de radiação ultravioleta",
+      "author": "Caroline Marxs Nascimento Coutinho",
+      "level": "masters",
+      "defenseDate": "2026-02-23",
+      "institution": "Universidade Federal de Uberlândia (UFU)",
+      "program": "Física",
+      "links": [
+        {
+          "name": "Alexandre Marletta",
+          "role": "advisor"
+        }
+      ],
+      "url": "https://repositorio.ufu.br/handle/123456789/49359"
+    },
+    {
+      "title": "Desenvolvimento de transistores verticais de efeito de campo com eletrólito no gate para fotodetectores UV",
+      "author": "Douglas Henrique Vieira",
+      "level": "doctorate",
+      "defenseDate": "2026-02-12",
+      "institution": "Universidade Estadual Paulista (Unesp)",
+      "program": "Ciência e Tecnologia de Materiais",
+      "links": [
+        {
+          "name": "Neri Alves",
+          "role": "advisor"
+        }
+      ],
+      "url": "https://repositorio.unesp.br/entities/publication/81e2f08a-633e-4347-8607-12b92fb6cfff"
+    },
+    {
+      "title": "Espectroscopia Vibracional por Soma de Frequência (SFG) aplicada a modelos de membranas celulares fluidas",
+      "author": "Bruna Borges Freri Leal",
+      "level": "masters",
+      "defenseDate": "2026-01-22",
+      "institution": "Universidade de São Paulo (USP)",
+      "program": "Ciência e Engenharia de Materiais",
+      "links": [
+        {
+          "name": "Paulo Miranda",
+          "role": "advisor",
+          "displayName": "Paulo Barbeitas Miranda"
+        }
+      ],
+      "url": "https://teses.usp.br/teses/disponiveis/18/18158/tde-09042026-102944/pt-br.html"
+    },
+    {
+      "title": "Luminóforo de composição SrAl₁₂O₁₉:Mn preparado pelo método de co-precipitação e tratamento hidrotermal: síntese, caracterização estrutural e óptica",
+      "author": "Thiago Ardana Chaim",
+      "level": "masters",
+      "defenseDate": "2025-12-05",
+      "institution": "Universidade Estadual Paulista (Unesp)",
+      "program": "Física",
+      "links": [
+        {
+          "name": "Florian Steffen Günther",
+          "role": "coadvisor"
+        }
+      ],
+      "url": "https://repositorio.unesp.br/entities/publication/97aaace4-dfc6-42d2-ba34-43d5cbe508af"
+    },
+    {
+      "title": "Um framework de visualização de dados ambientais coletados via monitoramento acústico passivo",
+      "author": "Caio Ferreira Bernardo",
+      "level": "masters",
+      "defenseDate": "2025-11-18",
+      "institution": "Universidade de São Paulo (USP)",
+      "program": "Ciências de Computação e Matemática Computacional",
+      "links": [
+        {
+          "name": "Maria Cristina Ferreira de Oliveira",
+          "role": "advisor"
+        }
+      ],
+      "url": "https://teses.usp.br/teses/disponiveis/55/55134/tde-03092026-125041/pt-br.html"
+    },
+    {
+      "title": "Análise do comportamento dinâmico de sistemas complexos e redes neurais artificiais em tarefas de visão computacional e inteligência artificial",
+      "author": "Kallil Miguel Caparroz Zielinski",
+      "level": "doctorate",
+      "defenseDate": "2025-10-31",
+      "institution": "Universidade de São Paulo (USP)",
+      "program": "Física",
+      "links": [
+        {
+          "name": "Odemir Martinez Bruno",
+          "role": "advisor"
+        }
+      ],
+      "url": "https://teses.usp.br/teses/disponiveis/76/76135/tde-26012026-110752/pt-br.html"
+    },
+    {
+      "title": "Dispositivos funcionais baseados em nanomembranas auto-enroladas de ZnO derivado de ZIF-8",
+      "author": "Carlos Vinícius Santos Batista",
+      "level": "doctorate",
+      "defenseDate": "2025-10-30",
+      "institution": "Universidade Estadual Paulista (Unesp)",
+      "program": "Ciência e Tecnologia de Materiais",
+      "links": [
+        {
+          "name": "Carlos César Bof Bufon",
+          "role": "advisor"
+        }
+      ],
+      "url": "https://repositorio.unesp.br/entities/publication/42cc50c0-b91d-4994-9c1a-54f01fe8bdb9"
+    },
+    {
+      "title": "Fibra flexível de carbono: inovação em biodispositivos para o diagnóstico de COVID-19",
+      "author": "Steffane Quaresma Nascimento",
+      "level": "doctorate",
+      "defenseDate": "2025-10-14",
+      "institution": "Universidade de São Paulo (USP)",
+      "program": "Química",
+      "links": [
+        {
+          "name": "Frank nelson crespilho",
+          "role": "advisor",
+          "displayName": "Frank Nelson Crespilho"
+        }
+      ],
+      "url": "https://teses.usp.br/teses/disponiveis/75/75136/tde-16012026-155646/pt-br.html"
+    },
+    {
+      "title": "Um estudo sobre o impacto de redução de ruído e identificação de ruído de label no aprendizado de classificadores em registros acústicos",
+      "author": "Gustavo Lima Lopes",
+      "level": "masters",
+      "defenseDate": "2025-09-16",
+      "institution": "Universidade de São Paulo (USP)",
+      "program": "Ciências de Computação e Matemática Computacional",
+      "links": [
+        {
+          "name": "Maria Cristina Ferreira de Oliveira",
+          "role": "advisor"
+        }
+      ],
+      "url": "https://teses.usp.br/teses/disponiveis/55/55134/tde-25062026-200904/pt-br.html"
+    },
+    {
+      "title": "Microbaterias bioinspiradas baseadas em quinonas",
+      "author": "Thiago Bertaglia",
+      "level": "doctorate",
+      "defenseDate": "2025-08-26",
+      "institution": "Universidade de São Paulo (USP)",
+      "program": "Química",
+      "links": [
+        {
+          "name": "Frank nelson crespilho",
+          "role": "advisor",
+          "displayName": "Frank Nelson Crespilho"
+        }
+      ],
+      "url": "https://teses.usp.br/teses/disponiveis/75/75134/tde-24112025-163314/pt-br.html"
+    },
+    {
+      "title": "Formação e estabilidade de nanoestruturas magnéticas complexas via abordagens de primeiros princípios e dinâmicas de spins",
+      "author": "Pamela Costa Carvalho",
+      "level": "doctorate",
+      "defenseDate": "2025-08-15",
+      "institution": "Universidade de São Paulo (USP)",
+      "program": "Física",
+      "links": [
+        {
+          "name": "Helena Maria Petrilli",
+          "role": "advisor"
+        }
+      ],
+      "url": "https://teses.usp.br/teses/disponiveis/43/43134/tde-15092025-111618/pt-br.html"
+    },
+    {
+      "title": "Mantas eletrofiadas de poli(ε-caprolactona) e poli(N-vinil-2-pirrolidona) com bioativos de própolis vermelha e Curcuma longa L.",
+      "author": "Higor de Souza Silva",
+      "level": "masters",
+      "defenseDate": "2025-08-14",
+      "institution": "Universidade Estadual Paulista (Unesp)",
+      "program": "Ciência dos Materiais",
+      "links": [
+        {
+          "name": "Fernando Rogério de Paula",
+          "role": "advisor"
+        }
+      ],
+      "url": "https://repositorio.unesp.br/entities/publication/c7686cd8-e12d-4b94-aa3b-4122445699fd"
+    },
+    {
+      "title": "Sistema de reconhecimento web open-source: classificação, detecção e explicabilidade automatizadas com um estudo de caso em grãos de pólen",
+      "author": "Emanuel Ferreira Furtado",
+      "level": "masters",
+      "defenseDate": "2025-07-15",
+      "institution": "Universidade de São Paulo (USP)",
+      "program": "Física",
+      "links": [
+        {
+          "name": "Odemir Martinez Bruno",
+          "role": "advisor"
+        },
+        {
+          "name": "Lucas Correia Ribas",
+          "role": "coadvisor"
+        }
+      ],
+      "url": "https://teses.usp.br/teses/disponiveis/76/76135/tde-18092025-083228/pt-br.html"
+    },
+    {
+      "title": "Estudo sobre impactos de microfibras eletrofiadas de resíduos de poliestireno em tijolo de geopolímero baseado em caulim do Amazonas, tratado termicamente",
+      "author": "Luz Marina Andrade Maruoka",
+      "level": "doctorate",
+      "defenseDate": "2025-05-21",
+      "institution": "Universidade Estadual Paulista (Unesp)",
+      "program": "Ciência e Tecnologia de Materiais",
+      "links": [
+        {
+          "name": "Deuber Lincon da Silva Agostini",
+          "role": "coadvisor"
+        }
+      ],
+      "url": "https://repositorio.unesp.br/entities/publication/12efb8d1-661e-4a71-aeb2-a71c36886bf0"
+    },
+    {
+      "title": "Estrutura molecular e morfologia de microesferas automontadas em um copolímero conjugado à base de fluoreno por difração e espalhamento de raios-X",
+      "author": "Érick Henrique Agnolin",
+      "level": "masters",
+      "defenseDate": "2025-05-08",
+      "institution": "Universidade de São Paulo (USP)",
+      "program": "Ciência e Engenharia de Materiais",
+      "links": [
+        {
+          "name": "YvoneYvonne Primerano Mascarenhas",
+          "role": "advisor",
+          "displayName": "Yvonne Primerano Mascarenhas"
+        },
+        {
+          "name": "Paula Cristina Rodrigues",
+          "role": "coadvisor"
+        }
+      ],
+      "url": "https://teses.usp.br/teses/disponiveis/18/18158/tde-30062025-153329/pt-br.html"
+    }
+  ]
+}
