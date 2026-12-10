@@ -228,7 +228,9 @@ p { line-height: 1.75; }
 .home-map-pin-anchor { fill: #0b965e; stroke: #fff; stroke-width: 2; }
 .home-map-pin-stem { stroke: #11a96e; stroke-width: 4; stroke-linecap: round; }
 .home-map-pin-head { fill: #12be78; stroke: #f7fffd; stroke-width: 4; filter: drop-shadow(0 2px 5px #237f6d66); }
-.home-map-pin-label { font: 800 18px 'DM Sans',sans-serif; paint-order: stroke fill; fill: #124c68; stroke: #fff; stroke-width: 5px; stroke-linejoin: round; }
+.home-map-pin-label { font: 800 17px 'DM Sans', sans-serif; fill: #102a25; }
+.network-map-cities { display: flex; flex-wrap: wrap; gap: 4px 28px; padding-left: 22px; margin: 12px 0 0; color: var(--ink); font-size: 13px; }
+.network-map-cities li::marker { color: #086747; font-weight: 800; }
 .network-copy > .home-map-caveat { color: #668599; font-size: 12px; line-height: 1.6; margin: 6px 0 0; }
 @keyframes home-map-enter { from { opacity: 0; transform: translateY(-25px) scale(.75); } to { opacity: 1; transform: translateY(0) scale(1); } }
 @keyframes home-map-pulse { 0%,100% { transform: scale(.8); opacity: .6; } 55% { transform: scale(1.6); opacity: .15; } }
@@ -599,3 +601,8 @@ p { line-height: 1.75; }
 @media (max-width: 560px) {
   .thesis-record dl { grid-template-columns: 1fr; }
 }
+
+.network-coordination { margin: 12px 0; padding: 12px 14px; border-left: 3px solid var(--blue); background: #edf6fc; border-radius: 0 8px 8px 0; }
+.network-coordination h4, .network-coordination-general span { display: block; color: #34576f; font-size: 13px; font-weight: 700; margin: 0 0 3px; }
+.network-coordination ul { margin: 0; padding-left: 18px; }
+.network-coordination li, .network-coordination-general strong { color: var(--navy); font-size: 15px; font-weight: 800; }

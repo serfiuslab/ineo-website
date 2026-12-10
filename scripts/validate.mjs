@@ -97,7 +97,19 @@ assert.ok(js.includes("renewedIneoStartDate = '2025-05-01'"), 'Browser must enfo
 assert.ok(publicationsHtml.includes('id="trend-chart"') && publicationsHtml.includes('data-trend-mode="cumulative"'), 'Interactive historical publication trend must exist');
 assert.ok(!html.includes('id="trend-chart"') && !html.includes('id="publication-results"'), 'Detailed bibliography must not burden the homepage');
 assert.ok(html.includes('id="inicio"') && html.includes('class="home-focus section-space"') && html.includes('id="rede"'), 'Homepage must retain the three primary areas');
-assert.equal((html.match(/class="home-map-state" data-uf=/g) ?? []).length, 27, 'Homepage map needs all 27 federal units');
+const coordinators = vm.runInNewContext(`(${js.match(/const regionalCoordinators = (\{[\s\S]+?\});/)[1]})`);
+assert.deepEqual(Object.keys(coordinators).sort(), [...hubIds].sort(), 'Every hub needs its coordinator list');
+for (const [hub, names] of Object.entries(coordinators)) {
+  assert.ok(names.length, `Missing coordinators for ${hub}`);
+  for (const name of names) {
+    assert.ok(network.researchers.some(person => person.name === name && person.hub === hub), `Coordinator ${name} is missing from the ${hub} roster`);
+  }
+}
+const mapStates = new Set([...html.matchAll(/class="home-map-state" data-uf="([A-Z]{2})"/g)].map(match => match[1]));
+assert.equal(mapStates.size, 27, 'Homepage map needs all 27 federal units');
+for (const { name, state } of network.researchers) {
+  assert.ok(mapStates.has(state), `No map shape for ${name}'s state: ${state}`);
+}
 assert.ok(html.includes('id="network-search"') && html.includes('id="network-hub-count"') && html.includes('id="network-detail"'), 'Searchable network directory is missing');
 assert.ok(js.includes("{ id: 'prudente', pt: 'Presidente Prudente'") && js.includes('function loadNetwork('), 'Presidente Prudente and the live network directory must be present');
 assert.ok(js.includes("historical?.periodStart === '2000-01-01'"), 'Historical cohort series must be validated before rendering');

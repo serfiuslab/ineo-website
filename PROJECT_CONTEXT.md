@@ -188,3 +188,11 @@ Filipe approved publishing the reviewed researcher activity catalogue on `notici
 ### Theses and dissertations
 
 Publications includes a bilingual theses catalogue with a source-verified selection. It uses the defense date from May 1, 2025 inclusive and the existing network roster to document authorship, supervision or co-supervision. Repository deposit dates and committee membership do not establish eligibility. Keep one entry per work in the curated data, retain the official link and list all documented network roles. The browser and CSV use the same filtered records.
+
+### Network map coverage
+
+The selected hub highlights every institutional state represented by its roster, including out-of-state affiliations. The map legend and the hub summary use the same states. Numbered pins and their legend use the cities identified for each hub in the supplementary researcher directory. Coordinates represent city centers.
+
+### Network coordination
+
+The network overview presents the general coordinator. Each hub panel highlights the regional coordinators supplied by Filipe, including shared coordination in São Paulo and Rio-Minas.

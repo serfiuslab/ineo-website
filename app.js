@@ -133,6 +133,7 @@ const translations = {
     discoveryCaveat: 'Um material orgânico não é automaticamente sustentável. O INEO investiga síntese mais verde, reuso, biodegradabilidade e impactos ao longo do ciclo de vida dos dispositivos.',
     networkKicker: 'UMA REDE, MUITAS PERSPECTIVAS', networkTitle: 'A ciência avança <em>em conexão.</em>',
     networkLead: 'O cadastro recebido reúne pesquisadores de oito polos, conectando universidades, institutos e centros de pesquisa de diferentes regiões do Brasil. Explore os vínculos e descubra quem compõe cada polo.',
+    networkRegionalCoordination: 'Coordenação regional', networkGeneralCoordinator: 'Coordenador geral',
     networkFullList: 'Consultar o acervo histórico da rede', networkSelectLabel: 'EXPLORE OS POLOS', networkDetailKicker: 'POLO SELECIONADO',
     networkDetailDesc: 'Cadastro de pesquisadores compartilhado para atualização do portal. Os vínculos informados ainda aguardam conferência institucional.',
     networkPeople: 'Pesquisadores', networkInstitutions: 'Instituições', networkHubs: 'Polos', networkStates: 'Estados de vínculo', networkSnapshotLabel: 'Panorama do cadastro de pesquisadores',
@@ -141,9 +142,10 @@ const translations = {
     networkRosterNote: 'Cadastro recebido em novembro de 2026. Nomes, vínculos e alocações por polo estão em revisão editorial; não representam coordenações confirmadas.',
     networkDirectoryTitle: 'Pessoas e instituições', networkDirectoryCount: '{shown} de {total} pesquisadores neste polo',
     networkNoResults: 'Nenhum nome ou instituição encontrado neste polo.', networkLoadError: 'Não foi possível carregar a lista da rede nesta visita.',
-    networkStateLabel: 'Abrangência exibida', networkMapHint: 'Escolha um polo para destacar sua localização.',
-    homeMapAria: 'Mapa ilustrativo dos polos no Brasil', homeMapTitle: 'Rede de polos no Brasil', homeMapDesc: 'Mapa dos estados do Brasil. Selecione um polo para iluminar a região geográfica relacionada.',
-    homeMapNote: 'Os estados destacados e pinos indicam áreas e cidades de referência dos polos, não sedes institucionais certificadas. O cadastro pode incluir pessoas vinculadas a estados fora do recorte geográfico do polo.',
+    networkStateLabel: 'Estados representados', networkMapHint: 'Escolha um polo para ver os estados onde seus pesquisadores atuam.',
+    networkMapLoading: 'Carregando os estados do polo…', networkMapEmpty: 'Nenhum estado cadastrado para este polo.',
+    homeMapAria: 'Mapa ilustrativo dos polos no Brasil', homeMapTitle: 'Rede de polos no Brasil', homeMapDesc: 'Mapa dos estados do Brasil. O destaque acompanha os estados das instituições dos pesquisadores do polo selecionado.',
+    homeMapNote: 'Os destaques usam os estados das instituições no cadastro do polo. Os pinos numerados mostram as cidades de atuação identificadas no cadastro complementar.',
     publicationsKicker: 'CONHECIMENTO COMPARTILHADO', publicationsTitle: 'A produção científica <em>em um só lugar.</em>',
     publicationsLead: 'Explore artigos e revisões publicados desde 1º de maio de 2025, início previsto da nova fase do INEO, recuperados pelo OpenAlex e organizados por ano. O vínculo de cada trabalho com o projeto requer validação.',
     trendKicker: '2000 ATÉ HOJE · OPENALEX', trendTitle: 'A trajetória da produção científica',
@@ -375,6 +377,7 @@ const translations = {
     discoveryCaveat: 'An organic material is not automatically sustainable. INEO investigates greener synthesis, reuse, biodegradability and environmental impacts across the device life cycle.',
     networkKicker: 'ONE NETWORK, MANY PERSPECTIVES', networkTitle: 'Science moves forward <em>through connections.</em>',
     networkLead: 'The supplied researcher roster lists eight hubs, connecting universities, institutes and research centers across Brazil. Explore affiliations and discover the people associated with each hub.',
+    networkRegionalCoordination: 'Regional coordination', networkGeneralCoordinator: 'General coordinator',
     networkFullList: 'Browse the historical network archive', networkSelectLabel: 'EXPLORE THE HUBS', networkDetailKicker: 'SELECTED HUB',
     networkDetailDesc: 'Researcher roster shared for the portal update. Reported affiliations still require institutional review.',
     networkPeople: 'Researchers', networkInstitutions: 'Institutions', networkHubs: 'Hubs', networkStates: 'Affiliation states', networkSnapshotLabel: 'Researcher roster overview',
@@ -383,9 +386,10 @@ const translations = {
     networkRosterNote: 'Roster received in November 2026. Names, affiliations and hub assignments remain under editorial review; no leadership roles are implied.',
     networkDirectoryTitle: 'People and institutions', networkDirectoryCount: '{shown} of {total} researchers in this hub',
     networkNoResults: 'No matching name or institution in this hub.', networkLoadError: 'The network roster could not be loaded during this visit.',
-    networkStateLabel: 'Highlighted coverage', networkMapHint: 'Choose a hub to highlight its location.',
-    homeMapAria: 'Illustrative map of INEO research hubs in Brazil', homeMapTitle: 'Brazil research hubs', homeMapDesc: 'Map of Brazilian states. Select a hub to highlight the corresponding geographical area.',
-    homeMapNote: 'Highlighted states and markers show reference areas and cities, not certified institutional headquarters. Some roster entries list affiliations in states outside their assigned hub’s geographical area.',
+    networkStateLabel: 'States represented', networkMapHint: 'Choose a hub to see the states where its researchers work.',
+    networkMapLoading: 'Loading the hub’s states…', networkMapEmpty: 'No states are listed for this hub.',
+    homeMapAria: 'Illustrative map of INEO research hubs in Brazil', homeMapTitle: 'Brazil research hubs', homeMapDesc: 'Map of Brazilian states. Highlights follow the institutional states of researchers in the selected hub.',
+    homeMapNote: 'Highlights follow the institutional states in the hub roster. Numbered pins show the cities identified in the supplementary directory.',
     publicationsKicker: 'KNOWLEDGE SHARED', publicationsTitle: 'Scientific output <em>in one place.</em>',
     publicationsLead: 'Explore articles and reviews published since May 1, 2025, the planned start of the renewed INEO, retrieved from OpenAlex and grouped by year. Project attribution for each work requires verification.',
     trendKicker: '2000 TO TODAY · OPENALEX', trendTitle: 'The journey of scientific publishing',
@@ -503,19 +507,28 @@ const regionNames = [
   { id: 'santa-catarina', pt: 'Santa Catarina', en: 'Santa Catarina' },
   { id: 'sao-paulo', pt: 'São Paulo', en: 'São Paulo' }
 ];
-// Illustrative hub reference locations, not certified individual institutional headquarters.
-// The highlighted regions follow the hub names/covered states, not every reported
-// affiliation: a few people are assigned to hubs outside their stated home state.
-const networkMapRegions = [
-  { states: ['SP'], cities: [['Campinas', -47.0608, -22.9056]] },
-  { states: ['PI','TO','MT','BA'], cities: [['Teresina', -42.8019, -5.092], ['Palmas', -48.3603, -10.184], ['Cuiabá', -56.0974, -15.601], ['Salvador', -38.5014, -12.971]] },
-  { states: ['PR'], cities: [['Curitiba', -49.2733, -25.4284]] },
-  { states: ['SP'], cities: [['Presidente Prudente', -51.3889, -22.1256]] },
-  { states: ['RJ','MG'], cities: [['Rio de Janeiro',-43.2096,-22.9035],['Belo Horizonte',-43.9378,-19.9208]] },
-  { states: ['SP'], cities: [['São Carlos', -47.8908, -22.0175]] },
-  { states: ['SC'], cities: [['Florianópolis', -48.5482, -27.5949]] },
-  { states: ['SP'], cities: [['São Paulo', -46.6333, -23.5505]] }
-];
+const regionalCoordinators = {
+  campinas: ['Marystela Ferreira'],
+  north: ['Ángel Alberto Hidalgo'],
+  parana: ['Karen Wohnrath'],
+  prudente: ['Clarissa de Almeida Olivati'],
+  'rio-minas': ['Marco Cremona', 'Melissa Fabíola Siqueira Savedra'],
+  'sao-carlos': ['Daniel Souza Corrêa'],
+  'santa-catarina': ['Ivan Helmuth Bechtold'],
+  'sao-paulo': ['Laura Oliveira Péres Philadelphi', 'Marilia Junqueira Caldas']
+};
+
+// City centers represented in the campus directory. Coordinates are longitude and latitude.
+const networkMapCities = {
+  campinas: [['Araras', -47.38, -22.36], ['Campinas', -47.06, -22.91], ['São José dos Campos', -45.89, -23.19], ['Sorocaba', -47.46, -23.50]],
+  north: [['Araguaína', -48.21, -7.19], ['Cuiabá', -56.10, -15.60], ['Salvador', -38.50, -12.97], ['Teresina', -42.80, -5.09], ['Uberlândia', -48.28, -18.92]],
+  parana: [['Curitiba', -49.27, -25.43], ['Londrina', -51.17, -23.31], ['Ponta Grossa', -50.16, -25.10], ['Toledo', -53.74, -24.71]],
+  prudente: [['Assis', -50.41, -22.66], ['Bauru', -49.06, -22.32], ['Ilha Solteira', -51.35, -20.43], ['Presidente Prudente', -51.39, -22.13]],
+  'rio-minas': [['Juiz de Fora', -43.35, -21.76], ['Lavras', -45.00, -21.25], ['Ouro Branco', -43.69, -20.52], ['Ouro Preto', -43.50, -20.39], ['Rio de Janeiro', -43.21, -22.90]],
+  'sao-carlos': [['Curitiba', -49.27, -25.43], ['Rio Claro', -47.56, -22.41], ['São Carlos', -47.89, -22.02], ['São José do Rio Preto', -49.38, -20.81]],
+  'santa-catarina': [['Florianópolis', -48.55, -27.59], ['Ouro Preto', -43.50, -20.39]],
+  'sao-paulo': [['Curitiba', -49.27, -25.43], ['Diadema', -46.62, -23.69], ['Matão', -48.37, -21.60], ['São Paulo', -46.63, -23.55], ['Uberaba', -47.93, -19.75]]
+};
 
 const state = {
   lang: localStorage.getItem('ineo-language') === 'en' ? 'en' : 'pt',
@@ -616,8 +629,11 @@ function renderRegions() {
     button.addEventListener('click', () => { state.region = index; renderRegions(); });
     list.appendChild(button);
   });
-  renderRegionDetail();
-  renderNetworkMap();
+  const selected = regionNames[state.region];
+  const people = roster.filter(person => person.hub === selected.id);
+  const states = [...new Set(people.map(person => person.state))].sort();
+  renderRegionDetail(selected, people, states);
+  renderNetworkMap(selected.id, states);
 }
 
 function renderNetworkStats() {
@@ -628,11 +644,9 @@ function renderNetworkStats() {
   $('#network-total-institutions').textContent = String(new Set(state.network.researchers.map(person => person.institution)).size);
 }
 
-function renderRegionDetail() {
+function renderRegionDetail(selected, people, states) {
   const detail = $('#network-detail');
   detail.replaceChildren();
-  const selected = regionNames[state.region];
-  const people = (state.network?.researchers ?? []).filter(person => person.hub === selected.id);
   const filtered = people.filter(person => !state.networkQuery ||
     normalize(`${person.name} ${person.institution} ${person.state}`).includes(normalize(state.networkQuery)));
   const kicker = document.createElement('small');
@@ -640,6 +654,18 @@ function renderRegionDetail() {
   const title = document.createElement('h3');
   title.textContent = selected[state.lang];
   detail.append(kicker, title);
+  const coordination = document.createElement('div');
+  coordination.className = 'network-coordination';
+  const coordinationTitle = document.createElement('h4');
+  coordinationTitle.textContent = t('networkRegionalCoordination');
+  const coordinatorList = document.createElement('ul');
+  for (const name of regionalCoordinators[selected.id]) {
+    const coordinator = document.createElement('li');
+    coordinator.textContent = name;
+    coordinatorList.append(coordinator);
+  }
+  coordination.append(coordinationTitle, coordinatorList);
+  detail.append(coordination);
   if (!state.network) {
     const message = document.createElement('p');
     message.textContent = state.networkLoading ? t('networkDetailDesc') : t('networkLoadError');
@@ -648,7 +674,6 @@ function renderRegionDetail() {
   }
 
   const institutions = [...new Set(people.map(person => person.institution))].sort((a, b) => a.localeCompare(b, 'pt-BR'));
-  const states = [...new Set(people.map(person => person.state))].sort();
   const summary = document.createElement('div');
   summary.className = 'network-detail-summary';
   for (const [count, label] of [[people.length, 'networkPeople'], [institutions.length, 'networkInstitutions'], [states.length, 'networkStates']]) {
@@ -736,13 +761,19 @@ async function loadNetwork() {
   }
 }
 
-function renderNetworkMap() {
+function renderNetworkMap(hub, states) {
   const markers = $('#home-map-pins');
   if (!markers) return;
-  const selected = networkMapRegions[state.region];
-  const activeStates = new Set(selected.states);
+  const activeStates = new Set(states);
   const stateLabel = $('#network-map-states');
-  if (stateLabel) stateLabel.textContent = `${t('networkStateLabel')}: ${selected.states.join(' · ')}`;
+  if (stateLabel) {
+    if (states.length) {
+      stateLabel.textContent = `${t('networkStateLabel')}: ${states.join(' · ')}`;
+    } else {
+      const message = state.networkLoading ? 'networkMapLoading' : state.network ? 'networkMapEmpty' : 'networkLoadError';
+      stateLabel.textContent = t(message);
+    }
+  }
   document.querySelectorAll('.home-map-state').forEach(path => {
     path.classList.toggle('is-highlighted', activeStates.has(path.dataset.uf));
   });
@@ -753,19 +784,31 @@ function renderNetworkMap() {
     for (const [key, value] of Object.entries(attrs)) node.setAttribute(key, value);
     return node;
   };
-  selected.cities.forEach(([city, lon, lat], index) => {
+  const cityList = $('#network-map-cities');
+  cityList.replaceChildren();
+  const pinHeads = [];
+  networkMapCities[hub].forEach(([city, lon, lat], index) => {
     const x = 100 + (lon + 73.9856) * 18.4;
     const y = 50 + (5.2673 - lat) * 18.4;
+    let headY = -24;
+    while (pinHeads.some(([prevX, prevY]) => Math.hypot(x - prevX, y + headY - prevY) < 30)) headY -= 30;
+    pinHeads.push([x, y + headY]);
+    const item = document.createElement('li');
+    item.textContent = city;
+    cityList.append(item);
     const marker = svg('g', { class: 'home-map-pin', transform: `translate(${x.toFixed(1)} ${y.toFixed(1)})` });
     const glyph = svg('g', { class: 'home-map-pin-glyph', style: `animation-delay:${index * 140}ms` });
     glyph.append(
       svg('circle', { class: 'home-map-pin-wave', cx: 0, cy: 0, r: 16 }),
       svg('circle', { class: 'home-map-pin-anchor', cx: 0, cy: 0, r: 7 }),
-      svg('line', { x1: 0, y1: -7, x2: 0, y2: -40, class: 'home-map-pin-stem' }),
-      svg('circle', { class: 'home-map-pin-head', cx: 0, cy: -46, r: 14 })
+      svg('line', { x1: 0, y1: -7, x2: 0, y2: headY, class: 'home-map-pin-stem' }),
+      svg('circle', { class: 'home-map-pin-head', cx: 0, cy: headY, r: 14 })
     );
-    const label = svg('text', { class: 'home-map-pin-label', x: 0, y: -72, 'text-anchor': 'middle' });
-    label.textContent = city;
+    const label = svg('text', { class: 'home-map-pin-label', x: 0, y: headY, 'text-anchor': 'middle', 'dominant-baseline': 'central' });
+    label.textContent = String(index + 1);
+    const title = svg('title', {});
+    title.textContent = city;
+    marker.append(title);
     glyph.append(label);
     marker.append(glyph);
     markers.append(marker);
