@@ -16,7 +16,7 @@ assert.deepEqual(
   network.researchers.map(researcherKey).sort(),
   'Every network researcher must belong to the OpenAlex cohort or the pending-ORCID list'
 );
-assert.deepEqual(registry.pendingOrcids.map(person => person.name), ['Helder Nunes da Cunha', 'Joao Mariz Guimaraes Neto']);
+assert.deepEqual(registry.pendingOrcids.map(person => person.name), ['Helder Nunes da Cunha', 'João Mariz Guimarães Neto']);
 assert.ok(!isValidOrcid('0000-0000-0000-0000'));
 
 const [one, two] = registry.researchers;
@@ -78,7 +78,7 @@ assert.ok(requestedSecondPage, 'Basic page-based pagination was not exercised');
 assert.equal(result.researchers.length, 2);
 assert.equal(result.coverage.rosterTotal, 4);
 assert.equal(result.coverage.queriedOrcids, 2);
-assert.deepEqual(result.coverage.pendingOrcids.map(person => person.name), ['Helder Nunes da Cunha', 'Joao Mariz Guimaraes Neto']);
+assert.deepEqual(result.coverage.pendingOrcids.map(person => person.name), ['Helder Nunes da Cunha', 'João Mariz Guimarães Neto']);
 assert.equal(result.publications.length, 101, 'Duplicate DOI and pre-start works must be excluded');
 assert.equal(result.publications[0].year, 2026);
 assert.equal(result.publications.at(-1).year, 2025);
