@@ -727,7 +727,7 @@ function renderRegionDetail(selected, people, states) {
       for (const person of groups.get(institution)) {
         const member = document.createElement('li');
         const name = document.createElement('span');
-        name.textContent = person.unit ? `${person.name} (${person.unit})` : person.name;
+        name.textContent = person.name;
         const stateCode = document.createElement('span');
         stateCode.className = 'network-member-state';
         stateCode.textContent = person.state;
