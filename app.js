@@ -515,7 +515,7 @@ const regionalCoordinators = {
   'rio-minas': ['Marco Cremona', 'Melissa Fabíola Siqueira Savedra'],
   'sao-carlos': ['Daniel Souza Corrêa'],
   'santa-catarina': ['Ivan Helmuth Bechtold'],
-  'sao-paulo': ['Laura Oliveira Péres Philadelphi', 'Marilia Junqueira Caldas']
+  'sao-paulo': ['Laura Oliveira Péres Philadelphi', 'Marília Junqueira Caldas']
 };
 
 // City centers represented in the campus directory. Coordinates are longitude and latitude.
