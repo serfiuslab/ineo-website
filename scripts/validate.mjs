@@ -69,7 +69,7 @@ assert.equal(new Set(network.researchers.map(person => person.institution)).size
 assert.equal(new Set(network.researchers.map(person => person.name.toLocaleLowerCase('pt-BR'))).size, network.researchers.length, 'Duplicate names in the public roster');
 for (const person of network.researchers) {
   assert.ok(person.name.length > 3 && person.institution.length > 1 && /^[A-Z]{2}$/.test(person.state) && hubIds.includes(person.hub), `Invalid directory record for ${person.name}`);
-  assert.deepEqual(Object.keys(person).sort(), ['hub', 'institution', 'name', 'state'], `Private fields must not be published for ${person.name}`);
+  assert.deepEqual(Object.keys(person).sort(), ['hub', 'institution', 'name', 'state', ...(person.unit ? ['unit'] : [])], `Private fields must not be published for ${person.name}`);
 }
 assert.ok(!JSON.stringify(network).includes('mailto:') && !JSON.stringify(network).includes('@'), 'Do not publish the roster email addresses');
 const news = JSON.parse(fs.readFileSync(path.join(root, 'content/news.json'), 'utf8'));

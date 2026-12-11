@@ -100,3 +100,17 @@ export function network(works, people, minimum = 1, cross = false) {
   const size = nodes.size;
   return { nodes, edges, matrix, components, density: size > 1 ? 2 * edges.length / (size * (size - 1)) : 0 };
 }
+
+// Update roster labels without changing the publication snapshot or its author IDs.
+export async function withCurrentRoster(people) {
+  try {
+    const response = await fetch('content/researchers.json', { cache: 'no-cache' });
+    if (!response.ok) throw new Error(`Roster HTTP ${response.status}`);
+    const { researchers } = await response.json();
+    const current = new Map(researchers.map(person => [person.orcid, person]));
+    return people.map(person => ({ ...person, ...current.get(person.orcid ?? person.id) }));
+  } catch (error) {
+    console.warn('Current roster unavailable:', error);
+    return people;
+  }
+}

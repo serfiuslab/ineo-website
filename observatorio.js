@@ -1,4 +1,4 @@
-import { counts, filteredWorks, network } from './observatorio-dados.js?v=20261204-revisoes';
+import { counts, filteredWorks, network, withCurrentRoster } from './observatorio-dados.js?v=20261211-cadastro';
 import { languages } from './observatorio-textos.js?v=20261204-revisoes';
 
 const $ = selector => document.querySelector(selector);
@@ -426,6 +426,7 @@ async function init() {
   try {
     const snapshot=await read('content/observatorio.json');
     if(snapshot.schemaVersion!==1||!snapshot.works?.length||!snapshot.people?.length) throw Error('Invalid observatory snapshot');
+    snapshot.people=await withCurrentRoster(snapshot.people);
     data=snapshot;
     people=[...data.people].sort((a,b)=>a.name.localeCompare(b.name,'pt'));
     hubs=[...new Set(data.people.map(person=>person.hub))];

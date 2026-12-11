@@ -1,5 +1,5 @@
 import { filterGlobal, summarize } from './global-data.js';
-import { normalize, counts } from './observatorio-dados.js';
+import { normalize, counts, withCurrentRoster } from './observatorio-dados.js?v=20261211-cadastro';
 import { copy } from './global-copy.js';
 const $=id=>document.getElementById(id);
 const form=$('global-filters');
@@ -503,6 +503,7 @@ async function init() {
   try {
     const [snapshot,geometry]=await Promise.all([read('content/global.json'),read('assets/global/world.json')]);
     if(snapshot.schemaVersion!==1||geometry.schemaVersion!==1||!snapshot.rows?.length)throw Error('Unknown schema');
+    snapshot.people=await withCurrentRoster(snapshot.people);
     data=snapshot;world=geometry;
     for(const feature of world.features)feature.path=boundary(feature);
     geo=Object.fromEntries(world.features.filter(feature=>feature.code).map(feature=>[feature.code,feature]));

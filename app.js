@@ -525,7 +525,7 @@ const networkMapCities = {
   parana: [['Curitiba', -49.27, -25.43], ['Londrina', -51.17, -23.31], ['Ponta Grossa', -50.16, -25.10], ['Toledo', -53.74, -24.71]],
   prudente: [['Assis', -50.41, -22.66], ['Bauru', -49.06, -22.32], ['Ilha Solteira', -51.35, -20.43], ['Presidente Prudente', -51.39, -22.13]],
   'rio-minas': [['Juiz de Fora', -43.35, -21.76], ['Lavras', -45.00, -21.25], ['Ouro Branco', -43.69, -20.52], ['Ouro Preto', -43.50, -20.39], ['Rio de Janeiro', -43.21, -22.90]],
-  'sao-carlos': [['Curitiba', -49.27, -25.43], ['Rio Claro', -47.56, -22.41], ['São Carlos', -47.89, -22.02], ['São José do Rio Preto', -49.38, -20.81]],
+  'sao-carlos': [['Rio Claro', -47.56, -22.41], ['São Carlos', -47.89, -22.02], ['São José do Rio Preto', -49.38, -20.81]],
   'santa-catarina': [['Florianópolis', -48.55, -27.59], ['Ouro Preto', -43.50, -20.39]],
   'sao-paulo': [['Curitiba', -49.27, -25.43], ['Diadema', -46.62, -23.69], ['Matão', -48.37, -21.60], ['São Paulo', -46.63, -23.55], ['Uberaba', -47.93, -19.75]]
 };
@@ -621,7 +621,7 @@ function renderRegions() {
     const count = document.createElement('span');
     count.className = 'network-item-count';
     const matching = roster.filter(person => person.hub === region.id &&
-      (!query || normalize(`${person.name} ${person.institution} ${person.state}`).includes(query)));
+      (!query || normalize(`${person.name} ${person.institution} ${person.unit ?? ''} ${person.state}`).includes(query)));
     count.textContent = state.network ? String(matching.length).padStart(2, '0') : '··';
     button.classList.toggle('has-no-matches', Boolean(query && !matching.length));
     button.append(label, count);
@@ -648,7 +648,7 @@ function renderRegionDetail(selected, people, states) {
   const detail = $('#network-detail');
   detail.replaceChildren();
   const filtered = people.filter(person => !state.networkQuery ||
-    normalize(`${person.name} ${person.institution} ${person.state}`).includes(normalize(state.networkQuery)));
+    normalize(`${person.name} ${person.institution} ${person.unit ?? ''} ${person.state}`).includes(normalize(state.networkQuery)));
   const kicker = document.createElement('small');
   kicker.textContent = t('networkDetailKicker');
   const title = document.createElement('h3');
@@ -727,7 +727,7 @@ function renderRegionDetail(selected, people, states) {
       for (const person of groups.get(institution)) {
         const member = document.createElement('li');
         const name = document.createElement('span');
-        name.textContent = person.name;
+        name.textContent = person.unit ? `${person.name} (${person.unit})` : person.name;
         const stateCode = document.createElement('span');
         stateCode.className = 'network-member-state';
         stateCode.textContent = person.state;
@@ -1061,8 +1061,8 @@ async function loadPublications() {
     if (!response.ok) throw new Error(`HTTP ${response.status} ${file}`);
     return response.json();
   };
-  const [curatedResult, openalexResult] = await Promise.allSettled([
-    readJson('content/publications.json'), readJson('content/openalex.json')
+  const [curatedResult, openalexResult, rosterResult] = await Promise.allSettled([
+    readJson('content/publications.json'), readJson('content/openalex.json'), readJson('content/researchers.json')
   ]);
   const curated = curatedResult.status === 'fulfilled' && Array.isArray(curatedResult.value.publications)
     ? curatedResult.value.publications.filter(item => item.verified === true && typeof item.title === 'string' && inRenewedPeriod(item)) : [];
@@ -1070,7 +1070,9 @@ async function loadPublications() {
   const candidates = Array.isArray(openalex.publications)
     ? openalex.publications.filter(item => item.source === 'openalex' && item.verified === false && typeof item.title === 'string' && inRenewedPeriod(item)) : [];
   if (openalexResult.status === 'rejected') console.warn('OpenAlex catalogue unavailable:', openalexResult.reason);
-  state.researchers = Array.isArray(openalex.researchers) ? openalex.researchers : [];
+  const roster = rosterResult.status === 'fulfilled' ? rosterResult.value.researchers : [];
+  const currentPeople = new Map((roster ?? []).map(person => [person.orcid, person]));
+  state.researchers = (openalex.researchers ?? []).map(person => ({ ...person, ...currentPeople.get(person.orcid) }));
   state.syncGeneratedAt = openalex.generatedAt ?? null;
   state.syncUnresolved = Array.isArray(openalex.unresolved) ? openalex.unresolved : [];
   const historical = openalex.historicalTrend;
@@ -1137,7 +1139,7 @@ function initInteractions() {
     const query = normalize(state.networkQuery);
     if (state.network && query) {
       const matches = regionNames.map((hub, index) => ({ index, count: state.network.researchers.filter(person =>
-        person.hub === hub.id && normalize(`${person.name} ${person.institution} ${person.state}`).includes(query)).length }));
+        person.hub === hub.id && normalize(`${person.name} ${person.institution} ${person.unit ?? ''} ${person.state}`).includes(query)).length }));
       if (!matches[state.region].count) state.region = matches.find(hub => hub.count > 0)?.index ?? state.region;
     }
     renderRegions();
