@@ -7,7 +7,7 @@ const root = path.resolve(import.meta.dirname, '..');
 const registry = JSON.parse(fs.readFileSync(path.join(root, 'content/researchers.json'), 'utf8'));
 const network = JSON.parse(fs.readFileSync(path.join(root, 'content/network.json'), 'utf8'));
 validateResearchers(registry.researchers);
-assert.equal(registry.researchers.length, 101);
+assert.equal(registry.researchers.length, 102);
 assert.equal(registry.pendingOrcids.length, 2);
 assert.equal(registry.researchers.length + registry.pendingOrcids.length, network.researchers.length);
 const researcherKey = person => [person.name.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase(), person.institution, person.hub].join('|');

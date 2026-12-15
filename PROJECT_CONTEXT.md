@@ -198,3 +198,5 @@ The selected hub highlights every institutional state represented by its roster,
 The network overview presents the general coordinator. Each hub panel highlights the regional coordinators supplied by Filipe, including shared coordination in São Paulo and Rio-Minas.
 
 On December 11, 2026, Filipe confirmed Roberto Mendonça Faria at IFSC-USP in São Carlos (SP). Keep USP as the parent institution and show IFSC-USP as his unit in the directory. Curitiba no longer belongs on the São Carlos hub map. The canonical roster name is Yvonne Primerano Mascarenhas.
+
+On December 14, 2026, Filipe added Paulo Augusto Raymundo-Pereira (USP, SP, São Carlos hub). ORCID 0000-0003-0379-1592 resolves to OpenAlex A5044005471. The roster has 104 members, 102 registered ORCIDs and 18 São Carlos members.

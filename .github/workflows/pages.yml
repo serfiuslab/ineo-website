@@ -67,13 +67,29 @@ jobs:
             const data = require("./dist/content/openalex.json");
             if (data.schemaVersion !== 1 || data.periodStart !== "2025-05-01" ||
                 data.historicalTrend?.periodStart !== "2000-01-01" ||
-                data.coverage?.queriedOrcids !== 101 ||
+                data.coverage?.queriedOrcids !== require("./content/researchers.json").researchers.length ||
                 !Array.isArray(data.historicalTrend.years) || !Array.isArray(data.publications) ||
                 !data.generatedAt) {
               throw new Error("The published OpenAlex data is missing or incompatible; deployment safely stopped.");
             }
             console.log(`Reused previously published OpenAlex catalogue from ${data.generatedAt}.`);
           '
+
+      - name: Refresh Scientific Observatory
+        env:
+          OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
+        run: |
+          set -euo pipefail
+          staging_file=$(mktemp)
+          if curl -fsSL --max-time 20             https://serfiuslab.github.io/ineo-website/content/observatorio.json -o "$staging_file" &&
+            node -e 'const d=JSON.parse(require("node:fs").readFileSync(process.argv[1])); if (d.schemaVersion !== 1 || !d.works?.length) process.exit(1)' "$staging_file"; then
+            cp "$staging_file" content/observatorio.json
+          fi
+          if ! timeout 120s node scripts/build-observatorio.mjs dist/content/openalex.json --enrich; then
+            echo "::warning::Using cached Observatory metadata for previously enriched works."
+            node scripts/build-observatorio.mjs dist/content/openalex.json
+          fi
+          cp content/observatorio.json dist/content/observatorio.json
 
       - name: Refresh INEO Global snapshot
         env:
