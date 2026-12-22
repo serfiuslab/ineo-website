@@ -200,3 +200,5 @@ The network overview presents the general coordinator. Each hub panel highlights
 On December 11, 2026, Filipe confirmed Roberto Mendonça Faria at IFSC-USP in São Carlos (SP). Keep USP as the parent institution and show IFSC-USP as his unit in the directory. Curitiba no longer belongs on the São Carlos hub map. The canonical roster name is Yvonne Primerano Mascarenhas.
 
 On December 14, 2026, Filipe added Paulo Augusto Raymundo-Pereira (USP, SP, São Carlos hub). ORCID 0000-0003-0379-1592 resolves to OpenAlex A5044005471. The roster has 104 members, 102 registered ORCIDs and 18 São Carlos members.
+
+The annual meeting navigation now prioritizes Workshop INEO 2027. Its page summarizes the Even3 dates, eligibility, rules, topics, preliminary program, guests, committee and venue, with official external operational links. Previous editions are grouped below with gallery and proceedings access. The Even3 text lists March 29 for registration closing, while the ticket metadata lists March 24; preserve the discrepancy until the organizer confirms the intended date. The PDF program was mentioned without an active download link. No API or Worker is used.

@@ -257,3 +257,45 @@
   .doping-carriers circle, .charge-flow { animation: none; }
   .timeline-figure *, .timeline-progress span, .timeline-tabs button { animation: none !important; transition: none !important; }
 }
+
+/* Event services reuse the institutional button and typography system. */
+.event-services { margin-bottom: 44px; }
+.event-services > h2 { font-size: clamp(28px, 3vw, 42px); letter-spacing: -.045em; margin: 12px 0; }
+.event-services > p:not(.section-kicker) { color: #526b80; }
+.event-service-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr)); gap: 16px; margin: 26px 0 16px; }
+.event-service { display: flex; flex-direction: column; align-items: flex-start; gap: 12px; padding: 24px; border: 1px solid #dbe8f1; border-radius: 16px; background: #fff; min-width: 0; }
+.event-service h3 { font-size: 20px; margin: 0; }
+.event-service p { color: #526b80; margin: 0; flex: 1; }
+.event-service .button { margin-top: 8px; white-space: normal; text-align: center; }
+.event-external-note { font-size: .92rem; }
+.event-widget-details { border: 1px solid #dbe8f1; border-radius: 16px; padding: 20px; margin-top: 24px; }
+.event-widget-details summary { cursor: pointer; font-weight: 700; color: #164b79; }
+.event-widget-details p { color: #526b80; }
+#even3-submission-widget iframe { width: 100%; height: 550px; border: 0; display: block; margin-top: 16px; }
+
+.workshop-hero {padding:clamp(40px, 6vw, 80px) 0 42px}
+.workshop-hero h1 {font-size:clamp(40px, 6vw, 74px);letter-spacing:-.055em;line-height:1.06;margin:12px 0 20px}
+.workshop-hero h1 em {font-style:normal;color:#12589b}
+.workshop-hero p:not(.section-kicker) {max-width:850px;color:#526b80}
+.workshop-hero .workshop-date {font-size:clamp(20px,3vw,29px);font-weight:800;color:#123b63}
+.workshop-actions {display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:20px 0}
+.workshop-section {padding:38px 0;border-top:1px solid #dbe8f1;scroll-margin-top:105px}
+.workshop-section h2 {font-size:clamp(27px,3vw,38px);letter-spacing:-.04em;margin:0 0 16px}
+.workshop-section p {color:#526b80;max-width:1000px}
+.workshop-dates,.workshop-topic-grid {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px;margin:20px 0}
+.workshop-dates>div,.workshop-topic-grid>article {border:1px solid #dbe8f1;border-radius:14px;padding:20px;min-width:0}
+.workshop-dates h3,.workshop-topic-grid h3 {font-size:18px;margin:0 0 10px}
+.workshop-dates strong {color:#12589b;font-size:18px}
+.workshop-day {border:1px solid #dbe8f1;border-radius:12px;margin-top:14px;overflow:hidden}
+.workshop-day>summary {padding:18px;background:#f3f8fc;cursor:pointer;color:#164b79;font-weight:700}
+.workshop-session {display:grid;grid-template-columns:120px 1fr;gap:14px;padding:15px 18px;border-top:1px solid #e1ebf2}
+.workshop-session time {font-size:14px;font-weight:700;color:#12589b}
+.workshop-session h3 {font-size:16px;margin:0 0 5px}
+.workshop-session p {margin:4px 0}
+.workshop-session details {margin-top:8px}
+.workshop-session summary {cursor:pointer;color:#12589b;font-size:14px;font-weight:700}
+.workshop-session li {margin:7px 0;color:#405b72}
+.workshop-committee {columns:2;column-gap:36px;padding-left:22px}
+.workshop-committee li {break-inside:avoid;margin:0 0 10px}
+#edicoes-anteriores .event-card {margin-top:25px}
+@media(max-width:600px){.workshop-session {grid-template-columns:1fr;gap:5px}.workshop-committee {columns:1}.workshop-hero .button {white-space:normal}}
